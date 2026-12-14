@@ -1,6 +1,8 @@
 #!/bin/bash
 set -eu
-cd "$(dirname "$0")"
+script=$0
+if [[ -L "$script" ]]; then script=$(readlink "$script"); fi
+cd "$(dirname "$script")"
 app=TheBardsTaleTrilogy.app
 data="$app/Contents/Resources/Data"
 link=TheBardsTaleTrilogy_Steam_Data

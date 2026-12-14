@@ -3,9 +3,10 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 work=$(mktemp -d)
-build_args=()
+trap 'rm -rf "$work"' EXIT
+build_args=("-p:UseSharedCompilation=false")
 if [[ $# -gt 0 ]]; then build_args+=("-p:GameDir=$1"); fi
-dotnet build -p:UseSharedCompilation=false ZHLocalizer.csproj -c Release "${build_args[@]}" -o "$work/out"
+dotnet build ZHLocalizer.csproj -c Release "${build_args[@]}" -o "$work/out"
 fetch() {
     if [[ -n "${ARCHIVE_DIR:-}" ]]; then
         cp "$ARCHIVE_DIR/$2" "$work/$2"
@@ -25,5 +26,10 @@ mkdir -p "$work/mod/BepInEx/config"
 cp BepInEx.cfg "$work/mod/BepInEx/config/"
 cp 繁體中文.command "$work/mod/"
 chmod +x "$work/mod/"{繁體中文.command,run_bepinex.sh}
-(cd "$work/mod" && zip -qr ../Bard-ZH-macOS.zip .)
-mv "$work/Bard-ZH-macOS.zip" .
+package="$work/Bard-ZH-macOS"
+mkdir "$package"
+mv "$work/mod" "$package/"
+cp 安裝繁體中文.command 移除繁體中文.command installer.sh "$package/"
+cp README.md "$package/使用說明.txt"
+ditto -c -k --norsrc --keepParent "$package" Bard-ZH-macOS.zip
+shasum -a 256 Bard-ZH-macOS.zip > Bard-ZH-macOS.zip.sha256

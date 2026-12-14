@@ -2,6 +2,8 @@
 
 這是一個專為《冰城傳奇三部曲》(The Bard's Tale Trilogy) 打造的繁體中文化開源專案。
 
+Steam macOS 版請參考 [繁體中文 ZIP 安裝、移除與打包說明](macos/README.md)，可雙擊「安裝繁體中文.command」或手動複製模組。
+
 因為遊戲底層架構的特殊性，傳統的翻譯工具無法起作用，因此本專案從零開始建立了一套基於 BepInEx 的動態文字替換外掛 (`ZHLocalizer`)，並搭配 Python 自動化腳本，達成完美的繁體中文化。
 
 ---
