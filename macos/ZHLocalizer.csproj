@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+    <LangVersion>latest</LangVersion>
+    <DefineConstants>MAC_GAME</DefineConstants>
+    <GameDir Condition="'$(GameDir)' == ''">$(HOME)/Library/Application Support/Steam/steamapps/common/The Bard's Tale Trilogy</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../ZHLocalizer/Plugin.cs" />
+    <Reference Include="$(GameDir)/dotnet/*.dll" Exclude="$(GameDir)/dotnet/lib*.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/core/*.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/interop/*.dll" Private="false" />
+  </ItemGroup>
+</Project>

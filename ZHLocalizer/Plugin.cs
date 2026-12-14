@@ -68,13 +68,66 @@ namespace ZHLocalizer
             Harmony.CreateAndPatchAll(typeof(Hooks));
             
             // Add font injection behaviour
+#if MAC_GAME
+            // The macOS IL2CPP runtime cannot register an injected MonoBehaviour.
+            Harmony.CreateAndPatchAll(typeof(FontInjectorBehaviour));
+#else
             AddComponent<FontInjectorBehaviour>();
+#endif
         }
     }
 
     // ==========================================================
     // 周期性字型掃描器 - 確保所有新生成的 TMP_Text 都會套用中文字型
     // ==========================================================
+#if MAC_GAME
+    [HarmonyPatch(typeof(SteamManager), "Update")]
+    public static class FontInjectorBehaviour
+    {
+        private static float nextScan;
+        private static bool logged;
+        private static bool resumePause;
+        private static float captureAt;
+        private static int captures;
+        [HarmonyPostfix]
+        static void Scan()
+        {
+            // Opt-in smoke test for a launch without window focus.
+            if (!logged && !resumePause && !Application.runInBackground &&
+                Environment.GetEnvironmentVariable("BARD_ZH_SMOKE") == "1")
+            {
+                Application.runInBackground = true;
+                resumePause = true;
+            }
+            if (Hooks.ChineseFont == null || Time.realtimeSinceStartup < nextScan) return;
+            nextScan = Time.realtimeSinceStartup + 0.2f;
+            if (logged && captures < 3 && Time.realtimeSinceStartup > captureAt &&
+                Environment.GetEnvironmentVariable("BARD_ZH_SMOKE") == "1")
+            {
+                ScreenCapture.CaptureScreenshot(Path.Combine(Paths.GameRootPath, $"menu{captures++}.png"));
+                captureAt = Time.realtimeSinceStartup + 4;
+                if (captures == 3 && resumePause) Application.runInBackground = false;
+            }
+            // Includes persistent UI objects in the DontDestroyOnLoad scene.
+            foreach (var label in UnityEngine.Object.FindObjectsOfType<TMP_Text>())
+            {
+                if (label == null) continue;
+                var text = label.text;
+                if (!string.IsNullOrEmpty(text) && !Regex.IsMatch(text, @"\p{IsCJKUnifiedIdeographs}")) continue;
+                if (label.font != Hooks.ChineseFont) label.font = Hooks.ChineseFont;
+                if (label.fontSharedMaterial != Hooks.ChineseFont.material)
+                    label.fontSharedMaterial = Hooks.ChineseFont.material;
+                if (!logged && !string.IsNullOrEmpty(text))
+                {
+                    logged = true;
+                    captureAt = Time.realtimeSinceStartup + 2;
+                    Plugin.Logger.LogInfo("Active Chinese TMP label detected on macOS. Shader supported: " +
+                        label.fontSharedMaterial.shader.isSupported);
+                }
+            }
+        }
+    }
+#else
     public class FontInjectorBehaviour : MonoBehaviour
     {
         private float _timer = 0f;
@@ -138,6 +191,7 @@ namespace ZHLocalizer
         }
     }
 
+#endif
     public class Hooks
     {
         public static TMP_FontAsset ChineseFont = null;
@@ -201,6 +255,27 @@ namespace ZHLocalizer
                         {
                             var obj = bundle.LoadAsset("ARIALUNI SDF");
                             ChineseFont = obj.Cast<TMP_FontAsset>();
+#if MAC_GAME
+                            // Keep the bundle's atlas and SDF settings, use the game's Metal shader.
+                            var original = __instance.fontSharedMaterial;
+                            var shader = original != null ? original.shader : null;
+                            if (shader == null || !shader.isSupported || !shader.name.Contains("Distance Field"))
+                                shader = Shader.Find("TextMeshPro/Distance Field");
+                            if (shader != null && shader.isSupported)
+                            {
+                                var atlas = ChineseFont.atlasTexture ?? ChineseFont.material.mainTexture;
+                                var native = new Material(shader);
+                                native.mainTexture = atlas;
+                                native.SetFloat("_TextureWidth", atlas.width);
+                                native.SetFloat("_TextureHeight", atlas.height);
+                                native.SetFloat("_GradientScale", ChineseFont.atlasPadding + 1);
+                                native.SetColor("_FaceColor", Color.white);
+                                ChineseFont.material = native;
+                                Plugin.Logger.LogInfo($"Atlas {atlas.width}x{atlas.height}, padding {ChineseFont.atlasPadding}");
+                                Plugin.Logger.LogInfo("Using macOS font shader: " + shader.name);
+                            }
+                            else Plugin.Logger.LogWarning("No supported native TMP shader found.");
+#endif
                             Plugin.Logger.LogInfo("Successfully loaded Chinese Font Asset!");
                         }
                     }
