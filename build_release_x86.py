@@ -5,7 +5,13 @@ import re
 import shutil
 import tempfile
 
-GAME_DIR = r"G:\SteamLibrary\steamapps\common\The Bard's Tale Trilogy"
+CANDIDATE_GAME_DIRS = [
+    os.environ.get("BTR_GAME_DIR", ""),
+    r"D:\SteamLibrary\steamapps\common\The Bard's Tale Trilogy",
+    r"G:\SteamLibrary\steamapps\common\The Bard's Tale Trilogy",
+    r"C:\Program Files (x86)\Steam\steamapps\common\The Bard's Tale Trilogy",
+]
+GAME_DIR = next((d for d in CANDIDATE_GAME_DIRS if d and os.path.isdir(d)), CANDIDATE_GAME_DIRS[1])
 OUTPUT_ZIP = "TheBardsTaleTrilogy_ZH_Mod_x86.zip"
 
 def download_bepinex_x86(dest_dir):
@@ -51,6 +57,7 @@ def main():
             "BepInEx/plugins/arialuni_sdf_u2018",
             "BepInEx/plugins/btr_localization_zh.txt",
             "BepInEx/plugins/combat_translations.txt",
+            "BepInEx/plugins/riddle_answers.csv",
         ]
         
         # 將外掛檔案複製到 temp_dir

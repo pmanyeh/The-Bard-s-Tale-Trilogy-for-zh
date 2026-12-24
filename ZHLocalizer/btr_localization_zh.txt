@@ -3280,7 +3280,7 @@ KEY: CHAR_GOT_THE_ITEM
 
 KEY: ITEM_ADDED_TO_INV
 
-  EN: {0} 已加入隊伍庫存。
+  EN: {0} 已加入隊伍道具欄。
   FR: {0} has been added to the party inventory.
   DE: {0} wurde zum Inventar der Gruppe hinzugefügt.
 
@@ -3508,7 +3508,7 @@ KEY: SPELLS_WAVER
 
 KEY: SPINNER_AHEAD
 
-  EN: 你感覺到前方有迷向器。
+  EN: 你感覺到前方有旋轉機關。
   FR: You sense a spinner ahead.
   DE: Du fühlst, dass vor dir ein Kreisel ist.
 
@@ -4376,7 +4376,7 @@ KEY: SP
 
 KEY: CL
 
-  EN: 等級
+  EN: 職業
   FR: CL
   DE: KL
 
@@ -5568,7 +5568,7 @@ KEY: Adventurer's Guild
 
 KEY: AFTER_X_HALF_DAMAGE
 
-  EN: 在 {1} 之後，該法術只造成一半傷害。
+  EN: 超過 {1} 呎後，該法術只造成一半傷害。
   FR: After {1}' the spell does half damage.
   DE: Nach {1}' richtet der Zauber nur die Hälfte des Schadens an.
 
@@ -5694,7 +5694,7 @@ KEY: Trade Gold
 
 KEY: No Spin
 
-  EN: 不旋轉
+  EN: 免疫旋轉
   FR: No Spin
   DE: Keine Drehung
 
@@ -5790,7 +5790,7 @@ KEY: Luck Bonus
 
 KEY: Breath Protection
 
-  EN: 呼吸防護
+  EN: 吐息防護
   FR: Breath Protection
   DE: Atemschutz
 
@@ -6232,7 +6232,7 @@ KEY: Boots_DIVIDER
 
 KEY: PARTY_INVENTORY
 
-  EN: 隊伍庫存
+  EN: 隊伍道具欄
   FR: Party Inventory
   DE: Gruppeninventar
 
@@ -7520,7 +7520,7 @@ KEY: ITEM_IDENTIFIED_AS
 
 KEY: CHAR_CASTS_SPELL_ON
 
-  EN: {0} 對 {1} 施放了：
+  EN: {0} 要將 {1} 施放在：
   FR: {0} casts {1} on:
   DE: {0} wirft {1} auf:
 
@@ -7532,7 +7532,7 @@ KEY: CHAR_CASTS_SPELL_ON
 
 KEY: CHAR_USES_ITEM_ON
 
-  EN: {0} 對 {1} 使用了：
+  EN: {0} 要將 {1} 使用在：
   FR: {0} uses {1} on:
   DE: {0} benutzt {1} für:
 
@@ -7620,7 +7620,7 @@ KEY: SKULL_ANTIMAGIC
 
 KEY: SKULL_NO_APPORT
 
-  EN: 無法在此處施展異界傳送術
+  EN: 無法在此處施展秘法傳送
   FR: Apport Arcane cannot target here
   DE: „Apport Arkan“ kann nicht hierhin ausgerichtet werden
 
@@ -7978,7 +7978,7 @@ KEY: Trap
 
 KEY: Spinner
 
-  EN: 迷向器
+  EN: 旋轉機關
   FR: Spinner
   DE: Dreher
 
@@ -8074,7 +8074,7 @@ KEY: Smoke
 
 KEY: LEGEND
 
-  EN: 傳說
+  EN: 圖例
   FR: LEGEND
   DE: LEGENDE
 
@@ -8086,7 +8086,7 @@ KEY: LEGEND
 
 KEY: Something Odd
 
-  EN: 異樣之物
+  EN: 異常之處
   FR: Something Odd
   DE: Etwas Seltsames
 
@@ -8122,7 +8122,7 @@ KEY: Hit Points Regeneration
 
 KEY: Portal Down
 
-  EN: 傳送門向下
+  EN: 向下傳送門
   FR: Portal Down
   DE: Portal nach unten
 
@@ -8134,7 +8134,7 @@ KEY: Portal Down
 
 KEY: Portal Up
 
-  EN: 傳送門向上
+  EN: 向上傳送門
   FR: Portal Up
   DE: Portal nach oben
 
@@ -8146,7 +8146,7 @@ KEY: Portal Up
 
 KEY: Stairs Down
 
-  EN: 樓梯向下
+  EN: 向下樓梯
   FR: Stairs Down
   DE: Treppe nach unten
 
@@ -8158,7 +8158,7 @@ KEY: Stairs Down
 
 KEY: Stairs Up
 
-  EN: 樓梯向上
+  EN: 向上樓梯
   FR: Stairs Up
   DE: Treppe nach oben
 
@@ -8194,7 +8194,7 @@ KEY: Tree
 
 KEY: Inn
 
-  EN: 旅館
+  EN: 酒館
   FR: Inn
   DE: Gasthaus
 
@@ -8530,7 +8530,7 @@ KEY: An unexplored house
 
 KEY: AUTOMAP_APPORT_TO_WHICH_TOWN
 
-  EN: 你要將祕法傳送送往哪個城鎮？
+  EN: 你要以秘法傳送前往哪個城鎮？
   FR: Which town will you Apport Arcane to?
   DE: Zu welcher Stadt willst du mit „Apport Arkan“ reisen?
 
@@ -8554,7 +8554,7 @@ KEY: AUTOMAP_WHO_CAST_SPELL
 
 KEY: AUTOMAP_SCRY_SIGHT_HINT
 
-  EN: 隊伍中的一名施法者將施展「天眼通」，在地圖上揭示你的所在位置。
+  EN: 隊伍中的一名施法者將施展「探知地點」，在地圖上揭示你的所在位置。
   FR: A caster in your party will cast Scry Sight to reveal your location on the map.
   DE: Ein Wirker in deiner Gruppe wird „Wahrsage-Stätte“ wirken, um deinen Standort auf der Karte zu enthüllen.
 
@@ -8566,7 +8566,7 @@ KEY: AUTOMAP_SCRY_SIGHT_HINT
 
 KEY: AUTOMAP_APPORT_ARCANE_HINT
 
-  EN: 隊伍中的一名施法者將施展「祕法傳送」，傳送到當前地下城任何樓層的任何位置。無法在城鎮中使用，也無法在不同地下城之間傳送。
+  EN: 隊伍中的一名施法者將施展「秘法傳送」，傳送到當前地下城任何樓層的任何位置。無法在城鎮中使用，也無法在不同地下城之間傳送。
   FR: A caster in your party will cast Apport Arcane to teleport to anywhere on any level of the current dungeon. Does not work in cities and you cannot teleport between different dungeons.
   DE: Ein Wirker in deiner Gruppe wird „Apport Arkan“ wirken, um an einen Ort in einem der Level des aktuellen Dungeons zu teleportieren. Dies funktioniert nicht in Städten und du kannst nicht zwischen verschiedenen Dungeons teleportieren.
 
@@ -8760,7 +8760,7 @@ KEY: We encountered a trap here!
 
 KEY: A magical spinner!
 
-  EN: 一個魔法迷向器！
+  EN: 一個魔法旋轉機關！
   FR: A magical spinner!
   DE: Ein magischer Kreisel!
 
@@ -8916,7 +8916,7 @@ KEY: TELEPORT_TO_MAP_N_E
 
 KEY: LOST_BEARINGS
 
-  EN: 我們在此處迷失了方向。下次發生時應使用「偵測地點」。
+  EN: 我們在此處迷失了方向。下次發生時應使用「探知地點」。
   FR: We lost our bearings here. We should use Scry Site next time it happens.
   DE: Wir haben uns hier verirrt. Wenn es das nächste Mal passiert, sollten wir „Wahrsage-Stätte“ nutzen.
 
@@ -9068,7 +9068,7 @@ KEY: SONG_WaylandsWatch_DESC
 
 KEY: SONG_BadhrKilnfest
 
-  EN: Badh'r Kilnfest
+  EN: 巴德爾窯節歌
   FR: Badh'r Kilnfest
   DE: Badh'r Kilnfest
 
@@ -9116,7 +9116,7 @@ KEY: SONG_TravellersTune_DESC
 
 KEY: SONG_Lucklaran
 
-  EN: Lucklaran
+  EN: 幸運拉蘭之歌
   FR: Lucklaran
   DE: Lucklaran
 
@@ -9248,7 +9248,7 @@ KEY: SONG_MeleeMarch_DESC
 
 KEY: SONG_ZanduvarCarack
 
-  EN: Zanduvar Carack
+  EN: 贊杜瓦爾戰歌
   FR: Zanduvar Carack
   DE: Zanduvar Carack
 
@@ -9746,7 +9746,7 @@ KEY: CHAR_HAS_BATTLE_OPTIONS
 
 KEY: ATTACK_FOES_RANGE
 
-  EN: 攻擊前方最多 {0} 個敵人
+  EN: 攻擊 {0} 呎內的敵人
   FR: Attack foes up to {0}'
   DE: Greift Feinde bis zu {0} an
 
@@ -9902,7 +9902,7 @@ KEY: USE_ATTACK_COMMANDS
 
 KEY: CMD_CHAR_ADVANCES
 
-  EN: {0} 升級了。
+  EN: {0} 向前推進。
   FR: {0} advances.
   DE: {0} rückt voran.
 
@@ -11538,7 +11538,7 @@ KEY: SPELL_TeleportArbo_DESC
 
 KEY: SPELL_ApportArcane
 
-  EN: 傳送：奧秘
+  EN: 秘法傳送
   FR: Apport Arcane
   DE: Apport Arkan
 
@@ -11634,7 +11634,7 @@ KEY: SPELL_TeleportLuce_DESC
 
 KEY: SPELL_TeleportEvil
 
-  EN: 阿波特·瑪菲亞
+  EN: 傳送：瑪菲亞
   FR: Apport Malefia
   DE: Apport Malefia
 
@@ -11658,7 +11658,7 @@ KEY: SPELL_TeleportEvil_DESC
 
 KEY: SPELL_TeleportAece
 
-  EN: 阿波特·塔米提亞
+  EN: 傳送：塔米提亞
   FR: Apport Tarmitia
   DE: Apport Tarmitia
 
@@ -11682,7 +11682,7 @@ KEY: SPELL_TeleportAece_DESC
 
 KEY: SPELL_TeleportOluk
 
-  EN: 阿波特·泰尼布羅西亞
+  EN: 傳送：泰尼布羅西亞
   FR: Apport Tenebrosia
   DE: Apport Tenebrosia
 
@@ -13758,7 +13758,7 @@ KEY: SPELL_TeleportObra_DESC
 
 KEY: SPELL_TeleportIleg
 
-  EN: 回歸吉利迪亞
+  EN: 回歸格利迪亞
   FR: Reditus Gelidia
   DE: Reditus Gelidia
 
@@ -13770,7 +13770,7 @@ KEY: SPELL_TeleportIleg
 
 KEY: SPELL_TeleportIleg_DESC
 
-  EN: 從吉利迪亞返回荒野。
+  EN: 從格利迪亞返回荒野。
   FR: Return from Gelidia to the Wilderness.
   DE: Kehre von Gelidia in die Wildnis zurück.
 
@@ -13830,7 +13830,7 @@ KEY: SPELL_TeleportEcul_DESC
 
 KEY: SPELL_TeleportLive
 
-  EN: Reditus Malefia
+  EN: 回歸瑪菲亞
   FR: Reditus Malefia
   DE: Reditus Malefia
 
@@ -13842,7 +13842,7 @@ KEY: SPELL_TeleportLive
 
 KEY: SPELL_TeleportLive_DESC
 
-  EN: 從Malefia返回荒野。
+  EN: 從瑪菲亞返回荒野。
   FR: Return from Malefia to the Wilderness.
   DE: Kehre von Malefia in die Wildnis zurück.
 
@@ -13854,7 +13854,7 @@ KEY: SPELL_TeleportLive_DESC
 
 KEY: SPELL_TeleportEcea
 
-  EN: Reditus Tarmitia
+  EN: 回歸塔米提亞
   FR: Reditus Tarmitia
   DE: Reditus Tarmitia
 
@@ -13878,7 +13878,7 @@ KEY: SPELL_TeleportEcea_DESC
 
 KEY: SPELL_TeleportKulo
 
-  EN: Reditus Tenebrosia
+  EN: 回歸泰尼布羅西亞
   FR: Reditus Tenebrosia
   DE: Reditus Tenebrosia
 
@@ -13890,7 +13890,7 @@ KEY: SPELL_TeleportKulo
 
 KEY: SPELL_TeleportKulo_DESC
 
-  EN: 從Tenebrosia返回荒野。
+  EN: 從泰尼布羅西亞返回荒野。
   FR: Return to the Wilderness from Tenebrosia.
   DE: Ermöglicht die Rückkehr von der Wildnis nach Tenebrosia.
 
@@ -13998,7 +13998,7 @@ KEY: SPELL_Rimefang_DESC
 
 KEY: SPELL_RoscoesAlert
 
-  EN: Roscoe的警覺術
+  EN: 羅斯柯的警覺術
   FR: Roscoe's Alert
   DE: Roscoes Warnung
 
@@ -14022,7 +14022,7 @@ KEY: SPELL_RoscoesAlert_DESC
 
 KEY: SPELL_Steelight
 
-  EN: Sabhar的鋼光術
+  EN: 薩巴爾的鋼光術
   FR: Sabhar's Steelight Spell
   DE: Sabhars Stahllicht-Zauber
 
@@ -14046,7 +14046,7 @@ KEY: SPELL_Steelight_DESC
 
 KEY: SPELL_Stonelight
 
-  EN: Sabhar的石光術
+  EN: 薩巴爾的石光術
   FR: Sabhar's Stonelight Spell
   DE: Sabhars Steinlicht-Zauber
 
@@ -18192,7 +18192,7 @@ KEY: SCRIPTSTRING_0234
 
 KEY: SCRIPTSTRING_0235
 
-  EN: VAMPIRE
+  EN: VAMPYRE
   FR: VAMPYRE
   DE: VAMPIR
 
@@ -22176,7 +22176,7 @@ KEY: SCRIPTSTRING_0564
 
 KEY: SCRIPTSTRING_0565
 
-  EN: 灰色
+  EN: GREY
   FR: GREY
   DE: GRAU
 
@@ -23784,7 +23784,7 @@ KEY: SCRIPTSTRING_0697
 
 KEY: SCRIPTSTRING_0698
 
-  EN: 凍結
+  EN: Freeze
   FR: Freeze
   DE: Vereisen
 
@@ -23820,7 +23820,7 @@ KEY: SCRIPTSTRING_0700
 
 KEY: SCRIPTSTRING_0701
 
-  EN: 請稍候
+  EN: PLEASE
   FR: PLEASE
   DE: BITTE
 
@@ -24360,7 +24360,7 @@ KEY: SCRIPTSTRING_0745
 
 KEY: SCRIPTSTRING_0746
 
-  EN: 恐懼
+  EN: DREAD
   FR: DREAD
   DE: SCHRECKEN
 
@@ -24624,7 +24624,7 @@ KEY: SCRIPTSTRING_0767
 
 KEY: SCRIPTSTRING_0768
 
-  EN: 通行
+  EN: PASS
   FR: PASS
   DE: PASS
 
@@ -25224,7 +25224,7 @@ KEY: SCRIPTSTRING_0817
 
 KEY: SCRIPTSTRING_0818
 
-  EN: 古老
+  EN: OLD
   FR: OLD
   DE: ALT
 
@@ -27324,7 +27324,7 @@ KEY: SCRIPTSTRING_0992
 
 KEY: SCRIPTSTRING_0993
 
-  EN: 水
+  EN: Water
   FR: Water
   DE: Wasser
 
@@ -27336,7 +27336,7 @@ KEY: SCRIPTSTRING_0993
 
 KEY: SCRIPTSTRING_0994
 
-  EN: 謊言
+  EN: Lie
   FR: Lie
   DE: Lüge
 
@@ -27360,7 +27360,7 @@ KEY: SCRIPTSTRING_0995
 
 KEY: SCRIPTSTRING_0996
 
-  EN: 奴隸
+  EN: Slave
   FR: Slave
   DE: Sklave
 
@@ -27384,7 +27384,7 @@ KEY: SCRIPTSTRING_0997
 
 KEY: SCRIPTSTRING_0998
 
-  EN: 黃金
+  EN: Gold
   FR: Gold
   DE: Gold
 
@@ -27408,7 +27408,7 @@ KEY: SCRIPTSTRING_0999
 
 KEY: SCRIPTSTRING_1000
 
-  EN: 憎恨
+  EN: Hate
   FR: Hate
   DE: Hass
 
@@ -27432,7 +27432,7 @@ KEY: SCRIPTSTRING_1001
 
 KEY: SCRIPTSTRING_1002
 
-  EN: 公雞
+  EN: Rooster
   FR: Rooster
   DE: Hahn
 
@@ -27456,7 +27456,7 @@ KEY: SCRIPTSTRING_1003
 
 KEY: SCRIPTSTRING_1004
 
-  EN: 巨大
+  EN: Large
   FR: Large
   DE: Groß
 
@@ -27480,7 +27480,7 @@ KEY: SCRIPTSTRING_1005
 
 KEY: SCRIPTSTRING_1006
 
-  EN: 早期
+  EN: Early
   FR: Early
   DE: Früh
 
@@ -27504,7 +27504,7 @@ KEY: SCRIPTSTRING_1007
 
 KEY: SCRIPTSTRING_1008
 
-  EN: 吟遊詩人
+  EN: Bard
   FR: Bard
   DE: Barde
 
@@ -27528,7 +27528,7 @@ KEY: SCRIPTSTRING_1009
 
 KEY: SCRIPTSTRING_1010
 
-  EN: 女人
+  EN: Women
   FR: Women
   DE: Frauen
 
@@ -27816,7 +27816,7 @@ KEY: SCRIPTSTRING_1030
 
 KEY: SCRIPTSTRING_1031
 
-  EN: 德爾
+  EN: Der
   FR: Der
   DE: Tor
 
@@ -28188,7 +28188,7 @@ KEY: SCRIPTSTRING_1061
 
 KEY: SCRIPTSTRING_1062
 
-  EN: 可持久
+  EN: ENDURABLE
   FR: ENDURABLE
   DE: AUSHALTBAR
 
@@ -28428,7 +28428,7 @@ KEY: SCRIPTSTRING_1081
 
 KEY: SCRIPTSTRING_1082
 
-  EN: 火焰
+  EN: Fire
   FR: Fire
   DE: Feuer
 
@@ -28500,7 +28500,7 @@ KEY: SCRIPTSTRING_1087
 
 KEY: SCRIPTSTRING_1088
 
-  EN: 寂靜
+  EN: Silence
   FR: Silence
   DE: Stille
 
@@ -28956,7 +28956,7 @@ KEY: SCRIPTSTRING_1125
 
 KEY: SCRIPTSTRING_1126
 
-  EN: 靜止
+  EN: STILL
   FR: STILL
   DE: STILL
 
@@ -29208,7 +29208,7 @@ KEY: SCRIPTSTRING_1146
 
 KEY: SCRIPTSTRING_1147
 
-  EN: 岩石
+  EN: Rock
   FR: Rock
   DE: Stein
 
@@ -29256,7 +29256,7 @@ KEY: SCRIPTSTRING_1150
 
 KEY: SCRIPTSTRING_1151
 
-  EN: 剪刀
+  EN: SCISSOR
   FR: SCISSOR
   DE: SCHERE
 
@@ -29268,7 +29268,7 @@ KEY: SCRIPTSTRING_1151
 
 KEY: SCRIPTSTRING_1152
 
-  EN: 布
+  EN: PAPER
   FR: PAPER
   DE: PAPIER
 
@@ -29892,7 +29892,7 @@ KEY: SCRIPTSTRING_1203
 
 KEY: SCRIPTSTRING_1204
 
-  EN: 附近
+  EN: Near
   FR: Near
   DE: Nahe
 
@@ -30528,7 +30528,7 @@ KEY: SCRIPTSTRING_1256
 
 KEY: SCRIPTSTRING_1257
 
-  EN: 蓋爾
+  EN: GALE
   FR: GALE
   DE: STURM
 
@@ -30672,7 +30672,7 @@ KEY: SCRIPTSTRING_1268
 
 KEY: SCRIPTSTRING_1269
 
-  EN: 禪宗大師
+  EN: ZEN MASTER
   FR: ZEN MASTER
   DE: ZEN-MEISTER
 
@@ -41349,7 +41349,7 @@ KEY: ITEM_Adamant Bracers
 
 KEY: ITEM_Adamant Chain
 
-  EN: 精金鎖鏈
+  EN: 精金鎖甲
   FR: Adamant Chain
   DE: Adamant-Kette
 
@@ -42765,7 +42765,7 @@ KEY: ITEM_Helm of Justice
 
 KEY: ITEM_Herb Figure
 
-  EN: 藥草雕像
+  EN: 赫伯雕像
   FR: Herb Figurine
   DE: Herb-Figur
 
@@ -43737,7 +43737,7 @@ KEY: ITEM_Red Rose
 
 KEY: ITEM_Red's Stiletto
 
-  EN: 紅色的細劍
+  EN: 雷德的細劍
   FR: Red's Stiletto
   DE: Rotes Stilett
 
@@ -44949,7 +44949,7 @@ KEY: ITEM_WardStone
 
 KEY: ITEM_Wargloves
 
-  EN: 戰術手套
+  EN: 戰鬥護手
   FR: Wargloves
   DE: Kriegshandschuhe
 
@@ -45807,7 +45807,7 @@ KEY: PORTRAIT_Guard Bald
 
 KEY: PORTRAIT_Gnome Warrior
 
-  EN: 地精戰士
+  EN: 地侏戰士
   FR: Gnome Warrior
   DE: Gnom-Krieger
 
@@ -47049,7 +47049,7 @@ KEY: BT1_Fire Giant_PLURAL
 
 KEY: BT1_Fred_SINGULAR
 
-  EN: Fred
+  EN: 佛瑞德
   FR: Fred
   DE: Fred
 
@@ -47121,7 +47121,7 @@ KEY: BT1_Ghoul_PLURAL
 
 KEY: BT1_Gimp_SINGULAR
 
-  EN: Gimp
+  EN: 金普
   FR: Gimp
   DE: Einfaltspinsel
 
@@ -50891,7 +50891,7 @@ KEY: BT2_Bosco Giant_PLURAL
 
 KEY: BT2_Bradakus_SINGULAR
 
-  EN: Bradakus
+  EN: 布拉達庫斯
   FR: Bradakus
   DE: Bradakus
 
@@ -52391,7 +52391,7 @@ KEY: BT2_Dexter_SINGULAR
 
 KEY: BT2_Dexter_PLURAL
 
-  EN: Dexter
+  EN: 德克斯特
   FR: Dexter
   DE: Dexter
 
@@ -52403,7 +52403,7 @@ KEY: BT2_Dexter_PLURAL
 
 KEY: BT2_Dezer Mage_SINGULAR
 
-  EN: Dezer Mage
+  EN: 迪澤法師
   FR: Dezer Mage
   DE: Dezer-Magier
 
@@ -52415,7 +52415,7 @@ KEY: BT2_Dezer Mage_SINGULAR
 
 KEY: BT2_Dezer Mage_PLURAL
 
-  EN: Dezer Mages
+  EN: 迪澤法師群
   FR: Dezer Mages
   DE: Dezer-Magier
 
@@ -52571,7 +52571,7 @@ KEY: BT2_Doppleganger2_PLURAL
 
 KEY: BT2_Drach_SINGULAR
 
-  EN: Drach
+  EN: 德拉赫
   FR: Drach
   DE: Drach
 
@@ -52583,7 +52583,7 @@ KEY: BT2_Drach_SINGULAR
 
 KEY: BT2_Drach_PLURAL
 
-  EN: Drachs
+  EN: 德拉赫群
   FR: Drachs
   DE: Drachs
 
@@ -52715,7 +52715,7 @@ KEY: BT2_Dream Mage_PLURAL
 
 KEY: BT2_Dren_SINGULAR
 
-  EN: Dren
+  EN: 德倫
   FR: Dren
   DE: Dren
 
@@ -52727,7 +52727,7 @@ KEY: BT2_Dren_SINGULAR
 
 KEY: BT2_Dren_PLURAL
 
-  EN: Drens
+  EN: 德倫群
   FR: Drens
   DE: Drens
 
@@ -53111,7 +53111,7 @@ KEY: BT2_Fanskar_SINGULAR
 
 KEY: BT2_Fanskar_PLURAL
 
-  EN: Fanskar
+  EN: 凡斯卡
   FR: Fanskar
   DE: Fanskar
 
@@ -53843,7 +53843,7 @@ KEY: BT2_Fright_PLURAL
 
 KEY: BT2_Gandravalk_SINGULAR
 
-  EN: Gandravalk
+  EN: 甘德拉瓦爾克
   FR: Gandravalk
   DE: Gandravalk
 
@@ -53855,7 +53855,7 @@ KEY: BT2_Gandravalk_SINGULAR
 
 KEY: BT2_Gandravalk_PLURAL
 
-  EN: Gandravalk
+  EN: 甘德拉瓦爾克
   FR: Gandravalk
   DE: Gandravalk
 
@@ -54179,7 +54179,7 @@ KEY: BT2_Gore Ghost_PLURAL
 
 KEY: BT2_Gozman_SINGULAR
 
-  EN: Gozman
+  EN: 戈茲曼
   FR: Gozman
   DE: Gozman
 
@@ -55283,7 +55283,7 @@ KEY: BT2_King Of Clubs_PLURAL
 
 KEY: BT2_Kinstral_SINGULAR
 
-  EN: Kinstral
+  EN: 金斯特拉爾
   FR: Kinstral
   DE: Kinstral
 
@@ -55295,7 +55295,7 @@ KEY: BT2_Kinstral_SINGULAR
 
 KEY: BT2_Kinstral_PLURAL
 
-  EN: Kinstrals
+  EN: 金斯特拉爾群
   FR: Kinstrals
   DE: Kinstrals
 
@@ -55475,7 +55475,7 @@ KEY: BT2_Krae Dragon_PLURAL
 
 KEY: BT2_Krakatoa_SINGULAR
 
-  EN: Krakatoa
+  EN: 喀拉喀托
   FR: Krakatoa
   DE: Krakatoa
 
@@ -55487,7 +55487,7 @@ KEY: BT2_Krakatoa_SINGULAR
 
 KEY: BT2_Krakatoa_PLURAL
 
-  EN: Krakatoa
+  EN: 喀拉喀托
   FR: Krakatoa
   DE: Krakatoa
 
@@ -55547,7 +55547,7 @@ KEY: BT2_Kryll Mage_PLURAL
 
 KEY: BT2_Kwi Chang_SINGULAR
 
-  EN: Kwi Chang
+  EN: 桂昌
   FR: Kwi Chang
   DE: Kwi Chang
 
@@ -55559,7 +55559,7 @@ KEY: BT2_Kwi Chang_SINGULAR
 
 KEY: BT2_Kwi Chang_PLURAL
 
-  EN: Kwi Chang
+  EN: 桂昌
   FR: Kwi Chang
   DE: Kwi Chang
 
@@ -55595,7 +55595,7 @@ KEY: BT2_Kwon Dragon_PLURAL
 
 KEY: BT2_Lagoth Zanta_SINGULAR
 
-  EN: Lagoth Zanta
+  EN: 拉戈斯·贊塔
   FR: Lagoth Zanta
   DE: Lagoth Zanta
 
@@ -55607,7 +55607,7 @@ KEY: BT2_Lagoth Zanta_SINGULAR
 
 KEY: BT2_Lagoth Zanta_PLURAL
 
-  EN: Lagoth Zanta
+  EN: 拉戈斯·贊塔
   FR: Lagoth Zanta
   DE: Lagoth Zanta
 
@@ -55643,7 +55643,7 @@ KEY: BT2_Land Titan_PLURAL
 
 KEY: BT2_Larry_SINGULAR
 
-  EN: Larry
+  EN: 賴瑞
   FR: Larry
   DE: Larry
 
@@ -55655,7 +55655,7 @@ KEY: BT2_Larry_SINGULAR
 
 KEY: BT2_Larry_PLURAL
 
-  EN: Larry
+  EN: 賴瑞
   FR: Larry
   DE: Larry
 
@@ -57443,7 +57443,7 @@ KEY: BT2_Orc Warrior_PLURAL
 
 KEY: BT2_Oscon_SINGULAR
 
-  EN: Oscon
+  EN: 奧斯康
   FR: Oscon
   DE: Oscon
 
@@ -57455,7 +57455,7 @@ KEY: BT2_Oscon_SINGULAR
 
 KEY: BT2_Oscon_PLURAL
 
-  EN: Oscon
+  EN: 奧斯康
   FR: Oscon
   DE: Oscon
 
@@ -58163,7 +58163,7 @@ KEY: BT2_Samurai_PLURAL
 
 KEY: BT2_Sancrilar_SINGULAR
 
-  EN: Sancrilar
+  EN: 桑克里拉爾
   FR: Sancrilar
   DE: Sancrilar
 
@@ -58175,7 +58175,7 @@ KEY: BT2_Sancrilar_SINGULAR
 
 KEY: BT2_Sancrilar_PLURAL
 
-  EN: Sancrilars
+  EN: 桑克里拉爾群
   FR: Sancrilars
   DE: Sancrilare
 
@@ -58187,7 +58187,7 @@ KEY: BT2_Sancrilar_PLURAL
 
 KEY: BT2_Sargon_SINGULAR
 
-  EN: Sargon
+  EN: 薩爾貢
   FR: Sargon
   DE: Sargon
 
@@ -58199,7 +58199,7 @@ KEY: BT2_Sargon_SINGULAR
 
 KEY: BT2_Sargon_PLURAL
 
-  EN: Sargon
+  EN: 薩爾貢
   FR: Sargon
   DE: Sargon
 
@@ -63913,7 +63913,7 @@ KEY: BT3_Cyanis_SINGULAR
 
 KEY: BT3_Cyanis_PLURAL
 
-  EN: Cyanis
+  EN: 賽亞尼斯
   FR: Cyanis
   DE: Cyanis
 
@@ -63949,7 +63949,7 @@ KEY: BT3_Cyborg Squid_PLURAL
 
 KEY: BT3_Daemongar_SINGULAR
 
-  EN: Daemongar
+  EN: 惡魔加爾
   FR: Daemongar
   DE: Daemongar
 
@@ -63961,7 +63961,7 @@ KEY: BT3_Daemongar_SINGULAR
 
 KEY: BT3_Daemongar_PLURAL
 
-  EN: Daemongari
+  EN: 惡魔加爾群
   FR: Daemongari
   DE: Daemongari
 
@@ -63973,7 +63973,7 @@ KEY: BT3_Daemongar_PLURAL
 
 KEY: BT3_Daemongari_SINGULAR
 
-  EN: Daemongari
+  EN: 惡魔加里
   FR: Daemongari
   DE: Daemongari
 
@@ -63985,7 +63985,7 @@ KEY: BT3_Daemongari_SINGULAR
 
 KEY: BT3_Daemongari_PLURAL
 
-  EN: Daemongaris
+  EN: 惡魔加里群
   FR: Daemongaris
   DE: Daemongaris
 
@@ -64021,7 +64021,7 @@ KEY: BT3_Daemongari Lord_PLURAL
 
 KEY: BT3_Daemonscion_SINGULAR
 
-  EN: Daemonscion
+  EN: 惡魔之嗣
   FR: Daemonscion
   DE: Dämonspross
 
@@ -64033,7 +64033,7 @@ KEY: BT3_Daemonscion_SINGULAR
 
 KEY: BT3_Daemonscion_PLURAL
 
-  EN: Daemonscions
+  EN: 惡魔之嗣群
   FR: Daemonscions
   DE: Dämonsprosse
 
@@ -68233,7 +68233,7 @@ KEY: BT3_Kura-yama-tsumi_SINGULAR
 
 KEY: BT3_Kura-yama-tsumi_PLURAL
 
-  EN: Kura-yama-tsumi
+  EN: 暗山津見
   FR: Kura-yama-tsumi
   DE: Kura-yama-tsumi
 
@@ -68245,7 +68245,7 @@ KEY: BT3_Kura-yama-tsumi_PLURAL
 
 KEY: BT3_La Machine_SINGULAR
 
-  EN: La Machine
+  EN: 機械怪
   FR: La Machine
   DE: La Machine
 
@@ -68257,7 +68257,7 @@ KEY: BT3_La Machine_SINGULAR
 
 KEY: BT3_La Machine_PLURAL
 
-  EN: La Machines
+  EN: 機械怪群
   FR: La Machines
   DE: La Machines
 
@@ -68341,7 +68341,7 @@ KEY: BT3_Legionnaire_PLURAL
 
 KEY: BT3_Lestat_SINGULAR
 
-  EN: Lestat
+  EN: 萊斯特
   FR: Lestat
   DE: Lestat
 
@@ -68353,7 +68353,7 @@ KEY: BT3_Lestat_SINGULAR
 
 KEY: BT3_Lestat_PLURAL
 
-  EN: Lestat
+  EN: 萊斯特
   FR: Lestat
   DE: Lestat
 
@@ -68365,7 +68365,7 @@ KEY: BT3_Lestat_PLURAL
 
 KEY: BT3_Lochlich_SINGULAR
 
-  EN: Lochlich
+  EN: 洛克巫妖
   FR: Lochlich
   DE: Lochlich
 
@@ -68377,7 +68377,7 @@ KEY: BT3_Lochlich_SINGULAR
 
 KEY: BT3_Lochlich_PLURAL
 
-  EN: Lochliches
+  EN: 洛克巫妖群
   FR: Lochliches
   DE: Lochliche
 
@@ -68389,7 +68389,7 @@ KEY: BT3_Lochlich_PLURAL
 
 KEY: BT3_Lorini_SINGULAR
 
-  EN: Lorini
+  EN: 洛里尼
   FR: Lorini
   DE: Lorini
 
@@ -68401,7 +68401,7 @@ KEY: BT3_Lorini_SINGULAR
 
 KEY: BT3_Lorini_PLURAL
 
-  EN: Lorini
+  EN: 洛里尼
   FR: Lorini
   DE: Lorini
 
@@ -75421,7 +75421,7 @@ KEY: Summoned_Bulldozer_PLURAL
 
 KEY: Summoned_Blast Dragon_SINGULAR
 
-  EN: 爆破龍
+  EN: 爆裂龍
   FR: Blast Dragon
   DE: Sprengdrache
 
@@ -75493,7 +75493,7 @@ KEY: Summoned_Golem_PLURAL
 
 KEY: Summoned_Herb_SINGULAR
 
-  EN: 藥草
+  EN: 赫伯
   FR: Herb
   DE: Herb
 
@@ -75505,7 +75505,7 @@ KEY: Summoned_Herb_SINGULAR
 
 KEY: Summoned_Herb_PLURAL
 
-  EN: 藥草
+  EN: 赫伯
   FR: Herbs
   DE: Herbs
 
@@ -75781,7 +75781,7 @@ KEY: Summoned_Familiar_PLURAL
 
 KEY: Summoned_Black Death_SINGULAR
 
-  EN: 黑死病
+  EN: 黑死魔
   FR: Black Death
   DE: Schwarzer Tod
 
@@ -75793,7 +75793,7 @@ KEY: Summoned_Black Death_SINGULAR
 
 KEY: Summoned_Black Death_PLURAL
 
-  EN: 黑死
+  EN: 黑死魔
   FR: Black Deaths
   DE: Schwarze Tode
 
@@ -79940,7 +79940,7 @@ KEY: GUILD_DELETE_CONFIRM
 
 KEY: GUILD_PARTY_NOT_WORTH_SAVING
 
-  EN: 這支隊伍根本不值得拯救！
+  EN: 這支隊伍不值得儲存！
   FR: That's not a party worth saving!
   DE: Das ist keine Gruppe, die es zu speichern lohnt!
 
@@ -82242,7 +82242,7 @@ KEY: ROSCOES_NO_CHAR_HAS_MONEY
 
 KEY: ROSCOES_ENERGIZES_CHAR
 
-  EN: Roscoes 為 {0} 重新充能。
+  EN: 羅斯柯為 {0} 重新充能。
   FR: Roscoes re-energizes {0}.
   DE: Roscoe frischt {0} wieder auf.
 
@@ -85070,7 +85070,7 @@ KEY: SETTINGS_BLOOM_TOOLTIP
 
 KEY: SETTINGS_GRASS_TOOLTIP
 
-  EN: 切雜草。雜草是大自然的地毯。
+  EN: 切換草地顯示。草地是大自然的地毯。
   FR: Toggles Grass. Grass is nature's carpet.
   DE: Schaltet Gras ein und aus. Gras ist der Teppich der Natur.
 
@@ -85096,7 +85096,7 @@ KEY: SETTINGS_GAMMA_TOOLTIP
 
 KEY: SETTINGS_TEXTSCROLLSPEED_TOOLTIP
 
-  EN: 文字捲動速度會改變戰鬥中文字捲動與上移的速度。捲動速度也可透過其<l="MAN_COMBAT_COMMANDS","shortcut keys"/>調整。
+  EN: 文字捲動速度會改變戰鬥中文字捲動與上移的速度。捲動速度也可透過其<l="MAN_COMBAT_COMMANDS","快捷鍵"/>調整。
   FR: Text scroll speed changes the speed that scroll text in combat gets presented and shifted up. Scroll speed can also be adjusted by its <l="MAN_COMBAT_COMMANDS","shortcut keys"/>.
   DE: Die Text-Scroll-Geschwindigkeit verändert auch die Geschwindigkeit, mit welcher der Text im Kampf gezeigt wird. Die Scroll-Geschwindigkeit kann auch über die entsprechenden <l=MAN_COMBAT_COMMANDS,Tastenkürzel/> eingestellt werden.
 
@@ -86192,7 +86192,7 @@ KEY: Ranged Attacks:
 
 KEY: Blackjack Wins:
 
-  EN: 黑傑克勝利次數：
+  EN: 二十一點勝場：
   FR: BlackJack Wins:
   DE: BlackJack-Gewinne:
 
@@ -86216,7 +86216,7 @@ KEY: Steps:
 
 KEY: Battles Run:
 
-  EN: 戰鬥次數：
+  EN: 逃跑次數：
   FR: Battles Run:
   DE: Bestrittene Kämpfe:
 
@@ -86288,7 +86288,7 @@ KEY: Levels Attained:
 
 KEY: Black Jack Loses:
 
-  EN: 二十一點輸局：
+  EN: 二十一點敗場：
   FR: BlackJack Losses:
   DE: BlackJack-Niederlagen:
 
@@ -86739,21 +86739,21 @@ KEY: MAN_GAME_SCREEN_ELEMENTS_TEXT
 
 </line-height><size=50%><pos=11.5f%><sprite=35/></pos></pos><pos=15%><sprite=37/></pos><pos=20%><sprite=38/></pos><pos=25.5f%><sprite=39/></pos><pos=30f%><sprite=40/></pos><pos=34f%><sprite=42/></pos></size><line-height=105%>
 
-</line-height><size=80%><pos=40f%>@#AC#</pos><pos=55.5f%><color=#141414>@#HP#</color></pos><pos=78f%>@#SP#</pos><pos=95.5f%>@#CL#</pos>
+</line-height><size=80%><pos=35f%>@#AC#</pos><pos=48f%><color=#141414>@#HP#</color></pos><pos=65f%>@#SP#</pos><pos=84f%>@#CL#</pos>
 
-XTAGX42<sprite=55/>43XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=40f%>-10</pos><pos=53f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=75f%></pos><pos=95f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=36f%>-10</pos><pos=47f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=65f%></pos><pos=84f%>@#WA#</pos>
 
-XTAGX58</pos>59XTAGX<pos=2.5f%>@#El Cid#</pos><pos=40f%>-8</pos><pos=53f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=75f%></pos><pos=95f%>@#PA#</pos>
+<pos=0f%>2</pos><pos=3f%>@#El Cid#</pos><pos=36f%>-8</pos><pos=47f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=65f%></pos><pos=84f%>@#PA#</pos>
 
-XTAGX74<pos=47.5f%>75XTAGX<pos=2.5f%>@#Markus#</pos><pos=40f%>-4</pos><pos=53f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=75f%></pos><pos=95f%>@#BA#</pos>
+<pos=0f%>3</pos><pos=3f%>@#Markus#</pos><pos=36f%>-4</pos><pos=47f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=65f%></pos><pos=84f%>@#BA#</pos>
 
-XTAGX90<sprite=56/>91XTAGX<pos=2.5f%>@#Sir Grady#</pos><pos=40f%>-5</pos><pos=53f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=75f%></pos><pos=95f%>@#RO#</pos>
+<pos=0f%>4</pos><pos=3f%>@#Sir Grady#</pos><pos=36f%>-5</pos><pos=47f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=65f%></pos><pos=84f%>@#RO#</pos>
 
-XTAGX106</pos>107XTAGX<pos=2.5f%>@#Merlin#</pos><pos=40f%>-1</pos><pos=53f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=75f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=95f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=36f%>-1</pos><pos=47f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=65f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=84f%>@#CO#</pos>
 
-XTAGX126<line-height=1150%>127XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX130</pos>131XTAGX<pos=53f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=75f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=95f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=3f%>@#Omar#</pos><pos=36.5f%>2</pos><pos=47f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=65f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=84f%>@#MA#</pos>
 
-XTAGX146</line-height>147XTAGX</size>
+<pos=0f%>7</pos></size>
 
 主遊戲畫面由三個主要區塊構成。每個區塊各自服務不同但特定的用途。
 
@@ -86949,11 +86949,11 @@ KEY: MAN_3D_GAME_VIEW_TEXT
 
 <color=@#SubHeading#><b>3D 視野</b></color>
 
-位於畫面中央，由大石塊框住，這是顯示隊伍正在探索的 3D 世界的視窗。所有角色、非玩家角色客串以及視覺效果都會出現在此視窗中。滑鼠游標可在這個視窗內使用，以 <l="MAN_MOVEMENT","move"/> 隊伍。
+位於畫面中央，由大石塊框住，這是顯示隊伍正在探索的 3D 世界的視窗。所有角色、非玩家角色客串以及視覺效果都會出現在此視窗中。滑鼠游標可在這個視窗內使用，以 <l="MAN_MOVEMENT","移動"/> 隊伍。
 
 <color=@#SubHeading#><b>魔法偵測骷髏</b></color>
 
-位於石框頂部中央的是 <l="MAN_MAGIC_DETECTION_SKULL","skull"/>。它會根據偵測到的魔法改變外觀。它有助於追蹤對隊伍有益或有害的重要資訊。
+位於石框頂部中央的是 <l="MAN_MAGIC_DETECTION_SKULL","偵測骷髏"/>。它會根據偵測到的魔法改變外觀。它有助於追蹤對隊伍有益或有害的重要資訊。
 
 <color=@#SubHeading#><b>金幣與庫存</b></color>
 
@@ -86965,7 +86965,7 @@ KEY: MAN_3D_GAME_VIEW_TEXT
 
 <color=@#SubHeading#><b>小地圖</b></color>
 
-小地圖位於 3D 視野的右下角（<l="MAN_ACTIONS","when active"/>）。小地圖是一張協助導航的小型地圖，類似於日記中的地圖。小地圖和玩家的方位會根據當前啟用的法術和效果而改變。
+小地圖位於 3D 視野的右下角（<l="MAN_ACTIONS","啟用時"/>）。小地圖是一張協助導航的小型地圖，類似於日記中的地圖。小地圖和玩家的方位會根據當前啟用的法術和效果而改變。
 
 <color=@#SubHeading#><b>左側功能列動作按鈕</b></color>
 
@@ -87693,27 +87693,27 @@ KEY: MAN_PARTY_STATUS_TEXT
   EN:@@
 隊伍狀態包含了關於隊伍的所有資訊，其中包括：
 
-隊伍欄位與隊伍欄位編號、所有隊伍成員及其姓名、隊伍成員的 <l="MAN_ARMOR_CLASS",@#AC#/>、<l="MAN_HIT_POINTS",@#HP#/>、<l="MAN_SPELL_POINTS",@#SP#/>、<l="MAN_CLASS",@#class#/>、<l="MAN_CHARACTER_CONDITIONS","conditions"/> 以及任何生效中的魔法效果。
+隊伍欄位與隊伍欄位編號、所有隊伍成員及其姓名、隊伍成員的 <l="MAN_ARMOR_CLASS",@#AC#/>、<l="MAN_HIT_POINTS",@#HP#/>、<l="MAN_SPELL_POINTS",@#SP#/>、<l="MAN_CLASS",@#class#/>、<l="MAN_CHARACTER_CONDITIONS","狀態"/> 以及任何生效中的魔法效果。
 
 <pos=15%><sprite=35/></pos></pos><pos=23%><sprite=37/></pos><pos=33%><sprite=38/></pos><pos=44%><sprite=39/></pos><pos=53%><sprite=40/></pos><pos=62%><sprite=42/></pos>
 
 <line-height=200%>
 
-</line-height><pos=40f%>@#AC#</pos><pos=55.5f%><color=#141414>@#HP#</color></pos><pos=78f%>@#SP#</pos><pos=95.5f%>@#CL#</pos>
+</line-height><pos=35f%>@#AC#</pos><pos=48f%><color=#141414>@#HP#</color></pos><pos=65f%>@#SP#</pos><pos=84f%>@#CL#</pos>
 
-XTAGX36<l="MAN_HIT_POINTS",@#HP#/>37XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=40f%>-10</pos><pos=53f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=75f%></pos><pos=95f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=36f%>-10</pos><pos=47f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=65f%></pos><pos=84f%>@#WA#</pos>
 
-XTAGX52<l="MAN_SPELL_POINTS",@#SP#/>53XTAGX<pos=2.5f%>@#El Cid#</pos><pos=40f%>-8</pos><pos=53f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=75f%></pos><pos=95f%>@#PA#</pos>
+<pos=0f%>2</pos><pos=3f%>@#El Cid#</pos><pos=36f%>-8</pos><pos=47f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=65f%></pos><pos=84f%>@#PA#</pos>
 
-XTAGX68<l="MAN_CLASS",@#class#/>69XTAGX<pos=2.5f%>@#Markus#</pos><pos=40f%>-4</pos><pos=53f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=75f%></pos><pos=95f%>@#BA#</pos>
+<pos=0f%>3</pos><pos=3f%>@#Markus#</pos><pos=36f%>-4</pos><pos=47f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=65f%></pos><pos=84f%>@#BA#</pos>
 
-XTAGX84<l="MAN_CHARACTER_CONDITIONS","conditions"/>85XTAGX<pos=2.5f%>@#Sir Grady#</pos><pos=40f%>-5</pos><pos=53f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=75f%></pos><pos=95f%>@#RO#</pos>
+<pos=0f%>4</pos><pos=3f%>@#Sir Grady#</pos><pos=36f%>-5</pos><pos=47f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=65f%></pos><pos=84f%>@#RO#</pos>
 
-XTAGX100<pos=15%>101XTAGX<pos=2.5f%>@#Merlin#</pos><pos=40f%>-1</pos><pos=53f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=75f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=95f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=36f%>-1</pos><pos=47f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=65f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=84f%>@#CO#</pos>
 
-XTAGX120<sprite=35/>121XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX124<l="MAN_SPELL_POINTS",@#SP#/>125XTAGX<pos=53f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=75f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=95f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=3f%>@#Omar#</pos><pos=36.5f%>2</pos><pos=47f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=65f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=84f%>@#MA#</pos>
 
-XTAGX140</pos>141XTAGX
+<pos=0f%>7</pos>
 
 
 
@@ -88687,7 +88687,7 @@ KEY: MAN_ACTIONS
 KEY: MAN_ACTIONS_TEXT
 
   EN:@@
-在 <l="MAN_PARTY_STATUS","party status"/> 中點擊角色名牌，或按下 (<b>XTAGX2<b>3XTAGX</b> - <b><color=@#InteractionCommand#>7</color></b>) 可在 <l="MAN_SCROLL","scroll"/> 中開啟角色資訊。<line-height=130%>
+在 <l="MAN_PARTY_STATUS","隊伍狀態"/> 中點擊角色名牌，或按下 (<b><color=@#InteractionCommand#>1</color></b> - <b><color=@#InteractionCommand#>7</color></b>) 可在 <l="MAN_SCROLL","卷軸"/> 中開啟角色資訊。<line-height=130%>
 
 </line-height><sprite=10/>  <b><color=@#InteractionCommand#>F10</color></b> - 開啟選單。
 
@@ -88723,7 +88723,7 @@ KEY: MAN_ACTIONS_TEXT
 
 <line-height=130%><sprite=16/> @#BUTTON_CastSpell#。
 
-</line-height><indent=1.2f%>從選定的法師施展法術。也可按下魔法使用者的隊伍欄位編號 (<b>XTAGX52<b>53XTAGX</b> - <b>XTAGX56</color>57XTAGX</b>) 鍵，或點擊隊伍狀態中魔法使用者的名字並按下 (<b><color=@#InteractionCommand#>S</color></b>) 來開啟法術列表。</indent>
+</line-height><indent=1.2f%>從選定的法師施展法術。也可按下魔法使用者的隊伍欄位編號 (<b><color=@#InteractionCommand#>1</color></b> - <b><color=@#InteractionCommand#>7</color></b>) 鍵，或點擊隊伍狀態中魔法使用者的名字並按下 (<b><color=@#InteractionCommand#>S</color></b>) 來開啟法術列表。</indent>
 
 
 
@@ -88759,7 +88759,7 @@ KEY: MAN_ACTIONS_TEXT
 
 <line-height=130%><sprite=22/> @#BUTTON_PartyOrder#。
 
-</line-height><indent=1.2f%>設定新的隊伍順序 (<b>XTAGX98<b>99XTAGX</b> - <b>XTAGX102</color>103XTAGX</b>)。也可透過在隊伍狀態中拖放角色名稱來完成。</size></indent>
+</line-height><indent=1.2f%>設定新的隊伍順序 (<b><color=@#InteractionCommand#>1</color></b> - <b><color=@#InteractionCommand#>7</color></b>)。也可透過在隊伍狀態中拖放角色名稱來完成。</size></indent>
 
 
 
@@ -89251,33 +89251,33 @@ KEY: MAN_COMBAT_COMMANDS
 KEY: MAN_COMBAT_COMMANDS_TEXT
 
   EN:@@
-戰鬥期間，角色可採取的動作與選項會顯示在 <l="MAN_SCROLL","scroll"/> 中。
+戰鬥期間，角色可採取的動作與選項會顯示在 <l="MAN_SCROLL","卷軸"/> 中。
 
 
 
-<color=@#SubHeading#>@#向前推進#</color> - 讓隊伍靠近最近的敵人群組。
+<color=@#SubHeading#>@#Advance ahead#</color> - 讓隊伍靠近最近的敵人群組。
 
-<color=@#SubHeading#>@#勇敢戰鬥#</color> - 進入戰鬥。
+<color=@#SubHeading#>@#Fight bravely#</color> - 進入戰鬥。
 
-<color=@#SubHeading#>@#逃跑#</color> - 嘗試安全逃離戰鬥，無需交戰。
+<color=@#SubHeading#>@#Run away#</color> - 嘗試安全逃離戰鬥，無需交戰。
 
 
 
-<color=@#SubHeading#>@#攻擊#</color> - 對10呎內前4組怪物進行物理攻擊。
+<color=@#SubHeading#>@#Attack#</color> - 對10呎內前4組怪物進行物理攻擊。
 
-<color=@#SubHeading#>@#防禦#</color> - 此回合不行動，降低被擊中機率。
+<color=@#SubHeading#>@#Defend#</color> - 此回合不行動，降低被擊中機率。
 
-<color=@#SubHeading#>@#吟遊詩人之歌#</color> - 演奏吟遊詩人之歌以影響隊伍或敵人群組。
+<color=@#SubHeading#>@#Bard song#</color> - 演奏吟遊詩人之歌以影響隊伍或敵人群組。
 
-<color=@#SubHeading#>@#躲入陰影#</color> - 嘗試躲藏以避開戰鬥。若成功，在接下來的戰鬥回合中不會成為攻擊目標。
+<color=@#SubHeading#>@#Hide in the shadows#</color> - 嘗試躲藏以避開戰鬥。若成功，在接下來的戰鬥回合中不會成為攻擊目標。
 
-<color=@#SubHeading#>@#施展法術#</color> - 對敵人或隊伍施展法術。
+<color=@#SubHeading#>@#Cast a spell#</color> - 對敵人或隊伍施展法術。
 
-<color=@#SubHeading#>@#使用已裝備物品#</color> - 使用物品或當前裝備的物品。
+<color=@#SubHeading#>@#Use an equipped item#</color> - 使用物品或當前裝備的物品。
 
-<color=@#SubHeading#>@#遠程攻擊#</color> - 從遠處射擊或投擲投射物。
+<color=@#SubHeading#>@#Ranged attack#</color> - 從遠處射擊或投擲投射物。
 
-<color=@#SubHeading#>@#攻擊隊友#</color> - 攻擊隊伍中的另一名成員，包括特殊成員。
+<color=@#SubHeading#>@#Party attack#</color> - 攻擊隊伍中的另一名成員，包括特殊成員。
 
 <color=@#SubHeading#>@#EQUIP_OR_UNEQUIP#</color> - 隊伍成員將裝備或卸下單一物品。
 
@@ -89517,8 +89517,8 @@ KEY: MAN_CHARACTER
 KEY: MAN_CHARACTER_TEXT
 
   EN:@@
-角色可在 <b><l="MAN_ADVENTURERS_GUILD","Adventurer's Guild"/></b> 處創建，位於
-<b>《未知傳奇》（BT1）</b>、<b>《天命勇士》（BT2）</b>，以及在 <b><l="MAN_REFUGEE_CAMP","refugee camp"/></b> 處創建，位於 <b>《命運之賊》（BT3）</b>。
+角色可在 <b><l="MAN_ADVENTURERS_GUILD","冒險者公會"/></b> 處創建，位於
+<b>《未知傳奇》（BT1）</b>、<b>《天命勇士》（BT2）</b>，以及在 <b><l="MAN_REFUGEE_CAMP","難民營"/></b> 處創建，位於 <b>《命運之賊》（BT3）</b>。
 @@
   FR:@@
 Characters can be created at the <b><l="MAN_ADVENTURERS_GUILD","Adventurer's Guild"/></b> in the
@@ -91230,7 +91230,7 @@ KEY: MAN_WARRIOR_TEXT
   EN:@@
 <color=@#Fighter#>戰士</color>
 
-戰士就是戰鬥者。他們幾乎能使用所有武器。每當經驗等級超過第一級後，每提升四級，戰士就會在戰鬥中獲得一次<l="MAN_MELEE_COMBAT","extra attack"/>能力。
+戰士就是戰鬥者。他們幾乎能使用所有武器。每當經驗等級超過第一級後，每提升四級，戰士就會在戰鬥中獲得一次<l="MAN_MELEE_COMBAT","額外攻擊"/>能力。
 
 
 可晉升為<l="MAN_GEOMANCER"/>。
@@ -91325,7 +91325,7 @@ KEY: MAN_PALADIN_TEXT
   EN:@@
 <color=@#Fighter#>戰士</color>
 
-聖騎士是發誓對抗一切邪惡，並在任何地方與情況下維護榮譽與純潔的戰士。聖騎士能使用大多數武器，包括許多其他戰士無法使用的。聖騎士在高等級時會獲得<l="MAN_MELEE_COMBAT","multiple attacks"/>，並且對邪惡魔法有更強的抵抗力。
+聖騎士是發誓對抗一切邪惡，並在任何地方與情況下維護榮譽與純潔的戰士。聖騎士能使用大多數武器，包括許多其他戰士無法使用的。聖騎士在高等級時會獲得<l="MAN_MELEE_COMBAT","多次攻擊"/>，並且對邪惡魔法有更強的抵抗力。
 
 
 
@@ -91421,11 +91421,11 @@ KEY: MAN_ROGUE_TEXT
   EN:@@
 <color=@#Fighter#>戰士</color>
 
-盜賊是戰鬥技巧平庸的專業竊賊。然而，盜賊是潛行陰影以及搜尋<l="MAN_CHEST_TRAPS","chest traps"/>並解除它們的專家。冒險隊伍中若沒有盜賊，戰利品將付出異常高昂的代價。
+盜賊是戰鬥技巧平庸的專業竊賊。然而，盜賊是潛行陰影以及搜尋<l="MAN_CHEST_TRAPS","寶箱陷阱"/>並解除它們的專家。冒險隊伍中若沒有盜賊，戰利品將付出異常高昂的代價。
 
 
 
-當盜賊成功潛入陰影以避免戰鬥時，他們會前進10英尺。如果他們已隱蔽在陰影中，則可以繼續前進得更遠。從陰影發動的攻擊有很高機率造成<l="MAN_MELEE_COMBAT","critical hit"/>，因為他們是從怪物背後發動襲擊。
+當盜賊成功潛入陰影以避免戰鬥時，他們會前進10英尺。如果他們已隱蔽在陰影中，則可以繼續前進得更遠。從陰影發動的攻擊有很高機率造成<l="MAN_MELEE_COMBAT","暴擊"/>，因為他們是從怪物背後發動襲擊。
 @@
   FR:@@
 <color=@#Fighter#>Fighter</color>
@@ -91521,7 +91521,7 @@ KEY: MAN_BARD_TEXT
 
 
 
-大多數吟遊詩人是放棄了戰爭藝術，轉而投入<l="MAN_BARD_SONGS","magical music"/>藝術的戰士。這並不代表他們忘記了如何使用戰士的武器。</width>
+大多數吟遊詩人是放棄了戰爭藝術，轉而投入<l="MAN_BARD_SONGS","魔法樂曲"/>藝術的戰士。這並不代表他們忘記了如何使用戰士的武器。</width>
 
 但因為他們並非真正的戰士，吟遊詩人在戰鬥中無法獲得額外攻擊的優勢。他們的魔法如此獨特，以至於隊伍中幾乎不可能沒有吟遊詩人而存活。
 
@@ -91673,7 +91673,7 @@ KEY: MAN_HUNTER_TEXT
   EN:@@
 <color=@#Fighter#>戰士</color>
 
-獵人是刺客、傭兵，同時也是忍者。獵人能使用大多數武器，並擁有在戰鬥中造成<l="MAN_MELEE_COMBAT","critical hits"/>的能力。隨著獵人升級，增加暴擊機率的技能也會提升。
+獵人是刺客、傭兵，同時也是忍者。獵人能使用大多數武器，並擁有在戰鬥中造成<l="MAN_MELEE_COMBAT","暴擊"/>的能力。隨著獵人升級，增加暴擊機率的技能也會提升。
 
 
 
@@ -91769,7 +91769,7 @@ KEY: MAN_MONK_TEXT
   EN:@@
 <color=@#Fighter#>戰士</color>
 
-武僧是名武術家。一個幾乎非人的戰鬥機器，受訓成不靠武器或護甲戰鬥。武僧可以使用它們，但在高等級時，尤其是不使用時表現更佳。武僧在戰鬥中表現出色，因為他們有能力進行<l="MAN_MELEE_COMBAT","multiple times"/>攻擊。
+武僧是名武術家。一個幾乎非人的戰鬥機器，受訓成不靠武器或護甲戰鬥。武僧可以使用它們，但在高等級時，尤其是不使用時表現更佳。武僧在戰鬥中表現出色，因為他們有能力進行<l="MAN_MELEE_COMBAT","多次"/>攻擊。
 
 
 
@@ -91863,9 +91863,9 @@ KEY: MAN_MAGES
 KEY: MAN_MAGES_TEXT
 
   EN:@@
-法師是適合以施放<l="MAN_SPELLS","spells"/>進行魔法戰鬥的職業類型。
+法師是適合以施放<l="MAN_SPELLS","法術"/>進行魔法戰鬥的職業類型。
 
-施放法術會消耗<l="MAN_SPELL_POINTS","spell points"/>，且不同法術需要不同數量的法術點數。法師在達到符合資格的<l="MAN_LEVEL","level"/>時，便有資格學習下一個<l="MAN_SPELL_LEVEL","spell level"/>中的法術。實際學習新法術需要花費<l="MAN_GOLD","gold"/>。一旦法師離開某個法師職業，就永遠無法再回到該職業。請務必在轉職前精通每個職業，才能充分發揮法師的效能。
+施放法術會消耗<l="MAN_SPELL_POINTS","法術點數"/>，且不同法術需要不同數量的法術點數。法師在達到符合資格的<l="MAN_LEVEL","等級"/>時，便有資格學習下一個<l="MAN_SPELL_LEVEL","法術等級"/>中的法術。實際學習新法術需要花費<l="MAN_GOLD","金幣"/>。一旦法師離開某個法師職業，就永遠無法再回到該職業。請務必在轉職前精通每個職業，才能充分發揮法師的效能。
 
 <b>《未知傳奇》（BT1）</b> 起始職業為：<l="MAN_CONJURER"/>、<l="MAN_MAGICIAN"/>、<l="MAN_SORCERER"/>、<l="MAN_WIZARD"/>。
 
@@ -92421,7 +92421,7 @@ KEY: MAN_ARCHMAGE_TEXT
   EN:@@
 <color=@#MagicUser#>法師</color> (<l="MAN_ARCHMAGE_SPELLS","@#MAN_SPELLS#"/>)
 
-大法師是魔法的宗師。他們是最強大的法師型態，因為大法師幾乎無所不能。這些魔法宗師至少在前四個魔法職業中，每個職業都達到了<l="MAN_SPELL_LEVEL","spell levels"/>以上的等級——分別是<b><l="MAN_CONJURER"/></b>、<b><l="MAN_MAGICIAN"/></b>、<b><l="MAN_SORCERER"/></b>，以及<b><l="MAN_WIZARD"/></b>。
+大法師是魔法的宗師。他們是最強大的法師型態，因為大法師幾乎無所不能。這些魔法宗師至少在前四個魔法職業中，每個職業都達到了<l="MAN_SPELL_LEVEL","法術等級"/>以上的等級——分別是<b><l="MAN_CONJURER"/></b>、<b><l="MAN_MAGICIAN"/></b>、<b><l="MAN_SORCERER"/></b>，以及<b><l="MAN_WIZARD"/></b>。
 
 大法師擁有施展先前所有職業習得法術的知識。
 @@
@@ -92617,15 +92617,15 @@ KEY: MAN_GEOMANCER_TEXT
 
 在所有施法者中體能最為出色的，大地術士能夠使用大多數戰士能用的武器。他們好戰的本性體現在以攻擊法術為主的法術庫中。大地術士是想要轉向魔法生活的戰士。一旦他們選擇轉變，仍然可以使用戰士職業能用的護甲、武器和魔法物品。不幸的是，當戰士成為大地術士時，他們會失去一些職業特有的特性。
 
-<l="MAN_WARRIOR","Warriors"/> 失去他們的 <l="MAN_MELEE_COMBAT","multiple attacks"/>。
+<l="MAN_WARRIOR","戰士"/> 失去他們的 <l="MAN_MELEE_COMBAT","多次攻擊"/>。
 
-<l="MAN_PALADIN","Paladins"/> 失去他們的 <l="MAN_MELEE_COMBAT","multiple attacks"/>。
+<l="MAN_PALADIN","聖騎士"/> 失去他們的 <l="MAN_MELEE_COMBAT","多次攻擊"/>。
 
-<l="MAN_MONK","Monks"/> 失去他們的 <l="MAN_MELEE_COMBAT","multiple attacks"/> 和 <l="MAN_ARMOR_CLASS","armor class"/> 加成。
+<l="MAN_MONK","武僧"/> 失去他們的 <l="MAN_MELEE_COMBAT","多次攻擊"/> 和 <l="MAN_ARMOR_CLASS","防禦等級"/> 加成。
 
-<l="MAN_BARD","Bards"/> 失去他們的 <l="MAN_BARD_SONGS","songs"/>。
+<l="MAN_BARD","吟遊詩人"/> 失去他們的 <l="MAN_BARD_SONGS","歌曲"/>。
 
-<l="MAN_HUNTER","Hunters"/> 失去他們的 <l="MAN_MELEE_COMBAT","critical hit"/> 能力。
+<l="MAN_HUNTER","獵人"/> 失去他們的 <l="MAN_MELEE_COMBAT","暴擊"/> 能力。
 
 這是取捨的一部分。要成為大地術士，必須找到一個特殊地點。那是唯一能進行成為大地術士入門儀式的地方。
 @@
@@ -92781,9 +92781,9 @@ KEY: MAN_ATTRIBUTES_TEXT
 
 <b><l="MAN_LUCK"/></b>
 
-每個角色還有其他<b><l="MAN_STATISTICS","statistics"/></b>。
+每個角色還有其他<b><l="MAN_STATISTICS","統計資料"/></b>。
 
-當角色創建時，每項屬性會從<l="MAN_RACE","races'"/>基礎<l="MAN_BASE_RACIAL_ATTRIBUTES","racial attribute"/>值開始隨機分配，最高可達18。數值越高代表能力越強。在確認並套用這些數值到角色之前，可以重新擲骰。
+當角色創建時，每項屬性會從<l="MAN_RACE","種族"/>基礎<l="MAN_BASE_RACIAL_ATTRIBUTES","種族屬性"/>值開始隨機分配，最高可達18。數值越高代表能力越強。在確認並套用這些數值到角色之前，可以重新擲骰。
 @@
   FR:@@
 Each character has five basic attributes which define their physical and mental prowess.
@@ -92933,25 +92933,25 @@ KEY: MAN_BASE_RACIAL_ATTRIBUTES
 KEY: MAN_BASE_RACIAL_ATTRIBUTES_TEXT
 
   EN:@@
-每個<l="MAN_RACE","race"/>都有基礎值<l="MAN_ATTRIBUTES","attributes"/>。這些數值作為屬性擲骰的最低值，永遠不會低於基礎值。考慮讓角色選擇基礎屬性較高、最能增益其<l="MAN_CLASS","class"/>的種族。
+每個<l="MAN_RACE","種族"/>都有基礎值<l="MAN_ATTRIBUTES","屬性"/>。這些數值作為屬性擲骰的最低值，永遠不會低於基礎值。考慮讓角色選擇基礎屬性較高、最能增益其<l="MAN_CLASS","職業"/>的種族。
 
 <size=125%><color=@#Heading#><align="center"><b>基礎值</b></align></color></size>
 
-<pos=14.5f%>力量</pos><pos=30%>智力</pos><pos=52%>敏捷</pos><pos=67%>體質</pos><pos=85%>幸運</pos>
+<pos=18%>力量</pos><pos=35%>智力</pos><pos=52%>敏捷</pos><pos=69%>體質</pos><pos=86%>幸運</pos>
 
-<b>人類</b>XTAGX23</size>24XTAGXXTAGX25<b>26XTAGXXTAGX27</align>28XTAGXXTAGX29</align>30XTAGXXTAGX31<align="center">32XTAGX
+<b>人類</b><pos=19%>10</pos><pos=36.5%>6</pos><pos=53.5%>8</pos><pos=70.5%>8</pos><pos=87.5%>5</pos>
 
-<b>精靈</b>XTAGX35</align>36XTAGXXTAGX37</color>38XTAGXXTAGX39</color>40XTAGXXTAGX41<b>42XTAGXXTAGX43<b>44XTAGX
+<b>精靈</b><pos=19.5%>8</pos><pos=36.5%>9</pos><pos=53.5%>9</pos><pos=70.5%>6</pos><pos=87.5%>6</pos>
 
-<b>矮人</b>XTAGX47</pos>48XTAGXXTAGX49<b>50XTAGXXTAGX51</b>52XTAGXXTAGX53</size>54XTAGXXTAGX55<size=125%>56XTAGX
+<b>矮人</b><pos=19%>12</pos><pos=36.5%>6</pos><pos=53.5%>7</pos><pos=70%>10</pos><pos=87.5%>3</pos>
 
-<b>哈比人</b>XTAGX59<color=@#Heading#>60XTAGXXTAGX61<b>62XTAGXXTAGX63</pos>64XTAGXXTAGX65<align="center">66XTAGXXTAGX67</size>68XTAGX
+<b>哈比人</b><pos=19.5%>4</pos><pos=36.5%>6</pos><pos=53%>12</pos><pos=70.5%>5</pos><pos=87%>10</pos>
 
-<b>半精靈</b>XTAGX71</color>72XTAGXXTAGX73</align>74XTAGXXTAGX75</color>76XTAGXXTAGX77</b>78XTAGXXTAGX79<b>80XTAGX
+<b>半精靈</b><pos=19.5%>9</pos><pos=36.5%>8</pos><pos=53.5%>9</pos><pos=70.5%>7</pos><pos=87.5%>6</pos>
 
-<b>半獸人</b>XTAGX83<pos=14.5f%>84XTAGXXTAGX85<size=125%>86XTAGXXTAGX87</align>88XTAGXXTAGX89<pos=14.5f%>90XTAGXXTAGX91<color=@#Heading#>92XTAGX
+<b>半獸人</b><pos=19%>11</pos><pos=36.5%>3</pos><pos=53.5%>8</pos><pos=70%>11</pos><pos=87.5%>4</pos>
 
-<b>地精</b>XTAGX95</color>96XTAGXXTAGX97</size>98XTAGXXTAGX99</b>100XTAGXXTAGX101<size=125%>102XTAGXXTAGX103<color=@#Heading#>104XTAGX
+<b>地侏</b><pos=19.5%>9</pos><pos=36%>10</pos><pos=53.5%>7</pos><pos=70.5%>3</pos><pos=87.5%>4</pos>
 @@
   FR:@@
 Each <l="MAN_RACE","race"/> has base value <l="MAN_ATTRIBUTES","attributes"/>. These values act as a minimum value for an attribute roll and will never be less than the base value. Consider making characters races which have high base attributes that best benefit their <l="MAN_CLASS","class"/>.
@@ -93110,7 +93110,7 @@ KEY: MAN_STRENGTH
 
 KEY: MAN_STRENGTH_TEXT
 
-  EN:@@力量代表物理強度，主要影響角色在<l="MAN_MELEE_COMBAT","melee combat"/>中對敵人造成的傷害量。請確保<color=@#Fighter#>戰士</color>擁有足夠的力量。@@
+  EN:@@力量代表物理強度，主要影響角色在<l="MAN_MELEE_COMBAT","近戰"/>中對敵人造成的傷害量。請確保<color=@#Fighter#>戰士</color>擁有足夠的力量。@@
   FR: Strength is physical power and chiefly affects the amount of damage a character can do to an opponent in <l="MAN_MELEE_COMBAT","melee combat"/>. Make sure <color=@#Fighter#>fighters</color> are strong.
   DE: @@
 
@@ -93166,7 +93166,7 @@ KEY: MAN_INTELLIGENCE
 
 KEY: MAN_INTELLIGENCE_TEXT
 
-  EN:@@智力代表心智力量。高智力值能讓<color=@#MagicUser#>法師</color>獲得額外的<l="MAN_SPELL_POINTS","spell points"/>。@@
+  EN:@@智力代表心智力量。高智力值能讓<color=@#MagicUser#>法師</color>獲得額外的<l="MAN_SPELL_POINTS","法術點數"/>。@@
   FR: Intelligence is mental power. A high intelligence rating will enable <color=@#MagicUser#>magic users</color> to get bonus <l="MAN_SPELL_POINTS","spell points"/>.
   DE: @@
 
@@ -93222,7 +93222,7 @@ KEY: MAN_DEXTERITY
 
 KEY: MAN_DEXTERITY_TEXT
 
-  EN:@@敏捷衡量靈巧與反應速度。高敏捷值能讓角色更難被擊中，並有助於他們在<l="MAN_COMBAT","combat"/>中搶先發動攻擊。@@
+  EN:@@敏捷衡量靈巧與反應速度。高敏捷值能讓角色更難被擊中，並有助於他們在<l="MAN_COMBAT","戰鬥"/>中搶先發動攻擊。@@
   FR: Dexterity measures agility and nimbleness. A high Dexterity makes characters harder to hit and helps them strike the first blow in <l="MAN_COMBAT","combat"/>.
   DE: @@
 
@@ -93278,7 +93278,7 @@ KEY: MAN_CONSTITUTION
 
 KEY: MAN_CONSTITUTION_TEXT
 
-  EN:@@體質衡量健康與生存能力。體質高的角色需要承受更多傷害才會死亡。體質會反映在額外的<b><l="MAN_HIT_POINTS","hit points"/></b>上。@@
+  EN:@@體質衡量健康與生存能力。體質高的角色需要承受更多傷害才會死亡。體質會反映在額外的<b><l="MAN_HIT_POINTS","生命值"/></b>上。@@
   FR: Constitution measures healthiness and survivability. It takes more damage to kill a character with a high constitution. Constitution is reflected with bonus <b><l="MAN_HIT_POINTS","hit points"/></b>.
   DE: @@
 
@@ -93334,7 +93334,7 @@ KEY: MAN_LUCK
 
 KEY: MAN_LUCK_TEXT
 
-  EN:@@幸運難以捉摸、無法預測，並對角色的命運有許多難以預見的影響。幸運值高的角色更容易抵抗邪惡魔法，並避開<l="MAN_TRAPS","traps"/>與<l="MAN_CHEST_TRAPS","chest traps"/>。@@
+  EN:@@幸運難以捉摸、無法預測，並對角色的命運有許多難以預見的影響。幸運值高的角色更容易抵抗邪惡魔法，並避開<l="MAN_TRAPS","陷阱"/>與<l="MAN_CHEST_TRAPS","寶箱陷阱"/>。@@
   FR: Luck is ambiguous, unpredictable, and has a number of unforeseen effects on characters' lives. Lucky characters are more likely to resist evil magic and avoid <l="MAN_TRAPS","traps"/> and <l="MAN_CHEST_TRAPS","chest traps"/>.
   DE: @@
 
@@ -93391,7 +93391,7 @@ KEY: MAN_STATISTICS
 KEY: MAN_STATISTICS_TEXT
 
   EN:@@
-每個角色還擁有取決於<b><l="MAN_CLASS","class"/></b>的數值。
+每個角色還擁有取決於<b><l="MAN_CLASS","職業"/></b>的數值。
 
 <b><l="MAN_LEVEL"/></b>
 
@@ -94357,43 +94357,43 @@ KEY: MAN_SPELL_LEVEL
 KEY: MAN_SPELL_LEVEL_TEXT
 
   EN:@@
-法術等級是角色在任何特定魔法學派中能使用的最高階法術層級。每個 <l="MAN_MAGES","mage class"/> 共有 7 個法術等級。要符合學習新法術等級的資格，魔法使用者必須提升兩級 <l="MAN_LEVEL","levels"/>。<line-height=120%>
+法術等級是角色在任何特定魔法學派中能使用的最高階法術層級。每個 <l="MAN_MAGES","法師職業"/> 共有 7 個法術等級。要符合學習新法術等級的資格，魔法使用者必須提升兩級 <l="MAN_LEVEL","等級"/>。<line-height=120%>
 
 </line-height><margin=15fem>等級<pos=42%>法術等級</pos></margin>
 
-XTAGX8<l="MAN_LEVEL","levels"/>9XTAGX</pos>1
+<margin=17em>1<pos=45.5%></pos>1
 
 2<pos=45.5%></pos>1
 
-3<pos=45.5%>XTAGX14<line-height=120%>15XTAGX
+3<pos=45.5%></pos>2<sprite=64/>
 
 4<pos=45.5%></pos>2
 
-5<pos=45.5%>XTAGX19</line-height>20XTAGX
+5<pos=45.5%></pos>3<sprite=64/>
 
 6<pos=45.5%></pos>3
 
-7<pos=45.5%>XTAGX24<margin=15fem>25XTAGX
+7<pos=45.5%></pos>4<sprite=64/>
 
 8<pos=45.5%></pos>4
 
-9<pos=45.5%>XTAGX29<pos=42%>30XTAGX
+9<pos=45.5%></pos>5<sprite=64/>
 
 10<pos=45.5%></pos>5
 
-11<pos=45.5%>XTAGX34</pos>35XTAGX
+11<pos=45.5%></pos>6<sprite=64/>
 
 12<pos=45.5%></pos>6
 
-13+<pos=45.5%>XTAGX39</margin>40XTAGX</margin><line-height=120%>
+13+<pos=45.5%></pos>7<sprite=64/></margin><line-height=120%>
 
-</line-height>當角色達到可提升法術等級的等級時，角色名稱左側會出現一顆星星，顯示於 <l="MAN_PARTY_STATUS","party status"/>。
+</line-height>當角色達到可提升法術等級的等級時，角色名稱左側會出現一顆星星，顯示於 <l="MAN_PARTY_STATUS","隊伍狀態"/>。
 
-XTAGX45<pos=42%>46XTAGX<pos=2%><sprite=64/></pos><pos=5.5f%>@#Merlin#</pos><pos=40f%>-1</pos><pos=53f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=75f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=95f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=2.5%><sprite=64/></pos><pos=6f%>@#Merlin#</pos><pos=36f%>-1</pos><pos=47f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=65f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=84f%>@#CO#</pos>
 
-XTAGX68</pos>69XTAGX<pos=2%><sprite=64/></pos><pos=5.5f%>@#Omar#</pos>XTAGX75<line-height=120%>76XTAGX<pos=53f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=75f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=95f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=2.5%><sprite=64/></pos><pos=6f%>@#Omar#</pos><pos=36.5f%>2</pos><pos=47f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=65f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=84f%>@#MA#</pos>
 
-已學會至少 3 個法術等級（<l="MAN_LEVEL","level"/> 5+）的法師，可隨時選擇轉換為其他法師職業。轉換職業的法師對新職業僅有非常基礎的知識，但仍保留所有現有的 <l="MAN_ATTRIBUTES","attributes"/>、<l="MAN_STATISTICS","statistics"/>，以及先前所有職業中練習過的法術知識。
+已學會至少 3 個法術等級（<l="MAN_LEVEL","等級"/> 5+）的法師，可隨時選擇轉換為其他法師職業。轉換職業的法師對新職業僅有非常基礎的知識，但仍保留所有現有的 <l="MAN_ATTRIBUTES","屬性"/>、<l="MAN_STATISTICS","統計資料"/>，以及先前所有職業中練習過的法術知識。
 
 一旦魔法使用者離開某個法師職業，便永遠無法回到該職業。請務必在轉換前精通每個職業，以充分發揮法師的效能。
 @@
@@ -94675,11 +94675,11 @@ KEY: MAN_CHARACTER_CONDITIONS
 KEY: MAN_CHARACTER_CONDITIONS_TEXT
 
   EN:@@
-狀態會影響角色與怪物。狀態會妨礙戰鬥內外的能力。狀態由特殊攻擊、法術或 <l="MAN_TRAPS","traps"/> 造成。每種狀態都有其效果，通常會持續存在，直到在 <l="MAN_TEMPLE","temple"/> 或透過 <l="MAN_SPELLS","magic spells"/> 治癒。這些狀態會覆蓋隊伍名冊中角色的最大生命值文字，並以不超過 5 個字母的代碼縮寫表示。（<color=#141414>目前生命值</color>）/（<color=#F0F0F0FF><uppercase>狀態</uppercase></color>）
+狀態會影響角色與怪物。狀態會妨礙戰鬥內外的能力。狀態由特殊攻擊、法術或 <l="MAN_TRAPS","陷阱"/> 造成。每種狀態都有其效果，通常會持續存在，直到在 <l="MAN_TEMPLE","神廟"/> 或透過 <l="MAN_SPELLS","魔法法術"/> 治癒。這些狀態會覆蓋隊伍名冊中角色的最大生命值文字，並以不超過 5 個字母的代碼縮寫表示。（<color=#141414>目前生命值</color>）/（<color=#F0F0F0FF><uppercase>狀態</uppercase></color>）
 
-XTAGX9<l="MAN_TEMPLE","temple"/>10XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=25f%>-10</pos><pos=35f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=50f%></pos><pos=65f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=30f%>-10</pos><pos=42f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=60f%></pos><pos=78f%>@#WA#</pos>
 
-XTAGX25<color=#F0F0F0FF>26XTAGX<pos=2.5f%>@#Merlin#</pos><pos=25f%>-1</pos><pos=35f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=50f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=50f%></pos><pos=65f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=30f%>-1</pos><pos=42f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=60f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=60f%></pos><pos=78f%>@#CO#</pos>
 
 <smallcaps>死亡</smallcaps> - <color=#F0F0F0FF>DEAD</color>
 
@@ -95109,13 +95109,13 @@ KEY: MAN_SPELLS
 KEY: MAN_SPELLS_TEXT
 
   EN:@@
-法術用於多種用途，包括：造成傷害、治療、召喚、強化、導航、防禦、探索與解除陷阱。法術是 <l="MAN_MAGES","mages"/> 在 <l="MAN_COMBAT","combat"/> 中造成傷害的主要方式。為了在 <l="MAN_SPELL_LEVEL","spell level"/> 中提升，法師必須達到適當的 <l="MAN_LEVEL","level"/>。
+法術用於多種用途，包括：造成傷害、治療、召喚、強化、導航、防禦、探索與解除陷阱。法術是 <l="MAN_MAGES","法師"/> 在 <l="MAN_COMBAT","戰鬥"/> 中造成傷害的主要方式。為了在 <l="MAN_SPELL_LEVEL","法術等級"/> 中提升，法師必須達到適當的 <l="MAN_LEVEL","等級"/>。
 
 法術可透過法術代碼、篩選條件，或使用滑鼠瀏覽與選取來搜尋。
 
 法術有可能失效。失效是指施放法術時，法術點數已從法師身上扣除，但法術效果並未發揮。法術失效的原因有多種。
 
-一個法術包含：代碼、消耗（<l="MAN_SPELL_POINTS","spell points"/>）、目標群組、範圍、持續時間與效果。
+一個法術包含：代碼、消耗（<l="MAN_SPELL_POINTS","法術點數"/>）、目標群組、範圍、持續時間與效果。
 
 <color=@#SPELL_HEADER_COL#><pos=0%/>代碼<pos=@#COL_COST#/>消耗<pos=@#COL_RANGE#/>目標群組/範圍<pos=@#COL_DURATION#/>持續時間</pos></color><line-height=130%>
 
@@ -95277,9 +95277,9 @@ KEY: MAN_BARD_SONGS
 KEY: MAN_BARD_SONGS_TEXT
 
   EN:@@
-吟遊詩人透過演奏音樂來施展魔法。他們當然需要裝備一件樂器。他們可以在戰鬥中或探索時演奏，產生不同的 <l="MAN_BARD_SONG_EFFECTS","effect"/>。吟遊詩人可以在喉嚨乾燥前，演奏與其經驗 <l="MAN_LEVEL","levels"/> 相同數量的曲子。之後他們需要從附近的任何 <l="MAN_TAVERN","tavern"/> 喝點東西來恢復嗓音。任務艱鉅，但總得有人來做。
+吟遊詩人透過演奏音樂來施展魔法。他們當然需要裝備一件樂器。他們可以在戰鬥中或探索時演奏，產生不同的 <l="MAN_BARD_SONG_EFFECTS","效果"/>。吟遊詩人可以在喉嚨乾燥前，演奏與其經驗 <l="MAN_LEVEL","等級"/> 相同數量的曲子。之後他們需要從附近的任何 <l="MAN_TAVERN","酒館"/> 喝點東西來恢復嗓音。任務艱鉅，但總得有人來做。
 
-當隊伍在探索時演奏的歌曲效果持久，會延續到 <b><l="MAN_COMBAT","combat"/></b>，並在隊伍返回後仍然存在，即使期間演奏了其他歌曲。戰鬥結束後，戰鬥中演奏所獲得的任何歌曲與效果都會消失。
+當隊伍在探索時演奏的歌曲效果持久，會延續到 <b><l="MAN_COMBAT","戰鬥"/></b>，並在隊伍返回後仍然存在，即使期間演奏了其他歌曲。戰鬥結束後，戰鬥中演奏所獲得的任何歌曲與效果都會消失。
 
 戰鬥中演奏的歌曲效果會縮減，產生與非戰鬥完整版本不同的魔法效果。部分吟遊詩人之歌可在戰鬥中多次演奏，疊加效果。吟遊詩人之歌的強度隨吟遊詩人的等級而變化。
 
@@ -95441,7 +95441,7 @@ KEY: MAN_INVENTORY_TEXT
   EN:@@
 隊伍擁有共用的道具欄空間，共 <u>40</u> 格。當道具欄滿時，將無法再放入任何物品，直到有空位為止。前往 <l="MAN_GARTHS_SHOPPE"/> 出售一些貨物，清出道具欄空間，同時賺點金幣。
 
-已裝備的物品以白色標示，位於隊伍道具欄文字上方。隊伍道具欄線下方的物品則未裝備。部分物品僅能由特定角色使用。<l="MAN_ITEMS","Unidentified items"/> 而角色永遠無法使用的物品會以紅色標示。<pos=75%><sprite=30/></pos>
+已裝備的物品以白色標示，位於隊伍道具欄文字上方。隊伍道具欄線下方的物品則未裝備。部分物品僅能由特定角色使用。<l="MAN_ITEMS","未鑑定物品"/> 而角色永遠無法使用的物品會以紅色標示。<pos=75%><sprite=30/></pos>
 
 <color="white">物品</color> - 已裝備物品。
 
@@ -95913,11 +95913,11 @@ KEY: MAN_GOLD
 KEY: MAN_GOLD_TEXT
 
   EN:@@
-金幣是所有領域通用的貨幣。主要透過<l="MAN_CHESTS","rewards"/>成功的戰鬥來累積。也可以透過在<l="MAN_GARTHS_SHOPPE"/>販賣商品或在<l="MAN_CASINO","casino"/>賭博來獲得。金幣可以存放在<l="MAN_BANK","bank"/>，並在各領域的各種<l="MAN_LOCATIONS","locations"/>消費。
+金幣是所有領域通用的貨幣。主要透過<l="MAN_CHESTS","獎勵"/>成功的戰鬥來累積。也可以透過在<l="MAN_GARTHS_SHOPPE"/>販賣商品或在<l="MAN_CASINO","賭場"/>賭博來獲得。金幣可以存放在<l="MAN_BANK","銀行"/>，並在各領域的各種<l="MAN_LOCATIONS","地點"/>消費。
 
 
 
-記得保留相當一部分金幣，用於在<l="MAN_REVIEW_BOARD","review board"/>學習新的<l="MAN_SPELL_LEVEL","spell levels"/>、在<l="MAN_TEMPLE","temple"/>復活和治療角色，以及在<l="MAN_ROSCOES_ENERGY_EMPORIUM"/>恢復<l="MAN_SPELL_POINTS","spell points"/>。
+記得保留相當一部分金幣，用於在<l="MAN_REVIEW_BOARD","仲裁委員會"/>學習新的<l="MAN_SPELL_LEVEL","法術等級"/>、在<l="MAN_TEMPLE","神廟"/>復活和治療角色，以及在<l="MAN_ROSCOES_ENERGY_EMPORIUM"/>恢復<l="MAN_SPELL_POINTS","法術點數"/>。
 
 
 
@@ -96041,7 +96041,7 @@ KEY: MAN_TIME_TEXT
 
 
 
-對於<l="MAN_TIMED_TRAPS","timed traps"/>來說，牢記時間極其重要。
+對於<l="MAN_TIMED_TRAPS","定時陷阱"/>來說，牢記時間極其重要。
 @@
   FR:@@
 Time waits for no one. Even without keystrokes, time passes, from day to night and back again. Night time is especially nasty. The really evil monsters hit the city streets and wilderness at night.
@@ -96141,11 +96141,11 @@ KEY: MAN_COMBAT
 KEY: MAN_COMBAT_TEXT
 
   EN:@@
-就像拳擊比賽一樣，戰鬥分為一系列回合。在每個回合開始時，必須決定每個角色在即將到來的戰鬥中將採取什麼行動。回合開始時，<l="MAN_SCROLL","scroll"/>會出現一個戰鬥選項選單，顯示每個角色在下個回合可以執行的行動。有幾種<b><l="MAN_COMBAT_COMMANDS","combat commands"/></b>，有些是<b><l="MAN_CLASS","class"/></b>專屬的。
+就像拳擊比賽一樣，戰鬥分為一系列回合。在每個回合開始時，必須決定每個角色在即將到來的戰鬥中將採取什麼行動。回合開始時，<l="MAN_SCROLL","卷軸"/>會出現一個戰鬥選項選單，顯示每個角色在下個回合可以執行的行動。有幾種<b><l="MAN_COMBAT_COMMANDS","戰鬥指令"/></b>，有些是<b><l="MAN_CLASS","職業"/></b>專屬的。
 
 
 
-敵人的出現範圍在距離隊伍10呎到90呎之間。近戰範圍是10呎。距離10呎的敵人處於近戰範圍內，可以使用手持武器攻擊或被攻擊。<l="MAN_ROGUE","Rogues"/>可以選擇隱入陰影，如果成功，每個戰鬥回合可以增加10呎的距離，直到他們發動攻擊。
+敵人的出現範圍在距離隊伍10呎到90呎之間。近戰範圍是10呎。距離10呎的敵人處於近戰範圍內，可以使用手持武器攻擊或被攻擊。<l="MAN_ROGUE","盜賊"/>可以選擇隱入陰影，如果成功，每個戰鬥回合可以增加10呎的距離，直到他們發動攻擊。
 
 
 
@@ -96153,7 +96153,7 @@ KEY: MAN_COMBAT_TEXT
 
 
 
-一旦所有角色的選擇都輸入完畢，回合就開始了。最<l="MAN_DEXTERITY","dexterous"/>的角色或怪物通常會先出手，但<l="MAN_LUCK","luck"/>、<l="MAN_LEVEL","character level"/>和<l="MAN_CLASS","character class"/>也會影響這一點。在勢均力敵的戰鬥中，結果往往取決於哪一方先出手。
+一旦所有角色的選擇都輸入完畢，回合就開始了。最<l="MAN_DEXTERITY","敏捷"/>的角色或怪物通常會先出手，但<l="MAN_LUCK","幸運"/>、<l="MAN_LEVEL","角色等級"/>和<l="MAN_CLASS","角色職業"/>也會影響這一點。在勢均力敵的戰鬥中，結果往往取決於哪一方先出手。
 
 
 
@@ -96165,7 +96165,7 @@ KEY: MAN_COMBAT_TEXT
 
 
 
-當戰鬥中的所有敵人或隊伍成員都死亡時（以先發生者為準）——戰鬥結束。成功擊敗戰鬥中的敵人，會獎勵每個隊伍成員（僅限角色）<l="MAN_EXPERIENCE",@#XP#/>。獲得的經驗值數量根據戰鬥的難度、擊敗的敵人數量和存活下來的角色數量而變化。在戰鬥中存活下來也提供了隊伍找到<l="MAN_CHESTS","chest"/>的可能性。
+當戰鬥中的所有敵人或隊伍成員都死亡時（以先發生者為準）——戰鬥結束。成功擊敗戰鬥中的敵人，會獎勵每個隊伍成員（僅限角色）<l="MAN_EXPERIENCE",@#XP#/>。獲得的經驗值數量根據戰鬥的難度、擊敗的敵人數量和存活下來的角色數量而變化。在戰鬥中存活下來也提供了隊伍找到<l="MAN_CHESTS","寶箱"/>的可能性。
 
 
 
@@ -96173,7 +96173,7 @@ KEY: MAN_COMBAT_TEXT
 
 
 
-戰鬥訊息的滾動速度可以<l="MAN_COMBAT_COMMANDS","sped up or slowed down"/>。
+戰鬥訊息的滾動速度可以<l="MAN_COMBAT_COMMANDS","加快或減慢"/>。
 @@
   FR:@@
 Like a boxing match, combat is divided into a series of rounds. At the beginning of each round, a decision must be made for what action each character will perform in the upcoming fight. At the beginning of the round a menu of battle options will appear in the <l="MAN_SCROLL","scroll"/>, displaying the actions each character can perform the following round. There are several <b><l="MAN_COMBAT_COMMANDS","combat commands"/></b>, some are <b><l="MAN_CLASS","class"/></b> specific.
@@ -96399,13 +96399,13 @@ KEY: MAN_MELEE_COMBAT_TEXT
 
 <color=@#SubHeading#><b>暴擊</b></color>
 
-暴擊是一種擊中神經中樞或其他要害部位的攻擊，能立即殺死對手。<l="MAN_HUNTER","Hunters"/>和<l="MAN_ROGUE","Rogues"/>有能力造成暴擊。盜賊只有在隱入陰影時才能做到這一點。
+暴擊是一種擊中神經中樞或其他要害部位的攻擊，能立即殺死對手。<l="MAN_HUNTER","獵人"/>和<l="MAN_ROGUE","盜賊"/>有能力造成暴擊。盜賊只有在隱入陰影時才能做到這一點。
 
 
 
 <color=@#SubHeading#><b>多重攻擊</b></color>
 
-多重攻擊是指在單個戰鬥回合內對敵人進行多次攻擊的能力。<l="MAN_WARRIOR","Warriors"/>、<l="MAN_PALADIN","Paladins"/>和<l="MAN_MONK","Monks"/>有能力進行多重攻擊。
+多重攻擊是指在單個戰鬥回合內對敵人進行多次攻擊的能力。<l="MAN_WARRIOR","戰士"/>、<l="MAN_PALADIN","聖騎士"/>和<l="MAN_MONK","武僧"/>有能力進行多重攻擊。
 @@
   FR:@@
 Melee combat is the act of physically assaulting enemies. Melee combat always takes place within 10' feet. Only the first 4 characters and the first 4 groups of monsters can be attacked physically. Melee damage can only be inflicted on enemies if they are in within melee range. Anything further than that, and the party members out of range will have to advance, throw a weapon or use an item to inflict damage. Weapons that have a range and the ability to be thrown, although they might not return. Weapons that can be thrown can still be used in melee combat (without throwing them).
@@ -96539,7 +96539,7 @@ KEY: MAN_RANGED_COMBAT_TEXT
 
 投擲或射出的武器稱為投射武器，並有其有效射程。要使用箭矢，必須裝備弓。投射武器通常無法回收——只能使用一次。當然，此規則也有例外。某些魔法投射武器（如禪箭）可以重複使用，而至少有一種非魔法投射武器——迴力鏢——因為會回到投擲者手中，所以也能重複使用。
 
-<l="MAN_ITEMS","Weapons and items"/> 永遠會顯示其最大射程。
+<l="MAN_ITEMS","武器與物品"/> 永遠會顯示其最大射程。
 @@
   FR:@@
 Ranged combat is the act of attacking enemies from a distance.
@@ -96649,7 +96649,7 @@ KEY: MAN_CHESTS
 KEY: MAN_CHESTS_TEXT
 
   EN:@@
-<pos=77.5f%><sprite=29/></pos><width=75%><pos=0.0%>在 <l="MAN_COMBAT","combat"/> 擊敗一群敵人後，隊伍可能會找到一個寶箱。寶箱內可能含有 <l="MAN_GOLD","gold"/> 和 <l="MAN_ITEMS","items"/>。寶箱也可能設有 <l="MAN_CHEST_TRAPS","trap"/>，需要先解除陷阱才能取得其中的輝煌戰利品。</width>
+<pos=77.5f%><sprite=29/></pos><width=75%><pos=0.0%>在 <l="MAN_COMBAT","戰鬥"/> 擊敗一群敵人後，隊伍可能會找到一個寶箱。寶箱內可能含有 <l="MAN_GOLD","金幣"/> 和 <l="MAN_ITEMS","物品"/>。寶箱也可能設有 <l="MAN_CHEST_TRAPS","陷阱"/>，需要先解除陷阱才能取得其中的輝煌戰利品。</width>
 
 請留意隊伍剩餘的道具欄空間。如果道具欄已滿，在清出空間之前，寶箱中將不會出現任何物品。考慮丟棄不需要的物品，或將它們賣給 <l="MAN_GARTHS_SHOPPE"/>。在進入新的地下城之前，保持道具欄整潔是明智之舉。
 @@
@@ -96731,9 +96731,9 @@ KEY: MAN_CHEST_TRAPS
 KEY: MAN_CHEST_TRAPS_TEXT
 
   EN:@@
-側邊寶箱中的陷阱與一般 <l="MAN_TRAPS","traps"/> 相同。寶箱陷阱可由熟練的 <l="MAN_ROGUE"/> 解除，也可由 <l="MAN_CONJURER_SPELLS","trap zapped"/>（<smallcaps><color=@#SPELL_HEADER_COL#>TRZP</color></smallcaps>）透過 <l="MAN_MAGES","mage"/> 來解除。盜賊的解除陷阱機率取決於其等級以及地下城中陷阱的難度。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。
+側邊寶箱中的陷阱與一般 <l="MAN_TRAPS","陷阱"/> 相同。寶箱陷阱可由熟練的 <l="MAN_ROGUE"/> 解除，也可由 <l="MAN_CONJURER_SPELLS","陷阱電擊"/>（<smallcaps><color=@#SPELL_HEADER_COL#>TRZP</color></smallcaps>）透過 <l="MAN_MAGES","法師"/> 來解除。盜賊的解除陷阱機率取決於其等級以及地下城中陷阱的難度。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。
 
-如果陷阱未被解除，而隊伍仍試圖取出內容物，陷阱便會對隊伍發動攻擊。若開啟寶箱的角色夠 <l="MAN_LUCK","lucky"/>，或許能避開陷阱的影響。
+如果陷阱未被解除，而隊伍仍試圖取出內容物，陷阱便會對隊伍發動攻擊。若開啟寶箱的角色夠 <l="MAN_LUCK","幸運"/>，或許能避開陷阱的影響。
 
 小心 <size=100%>。<size=90%>。<size=80%>。<size=100%>陷阱可能極度危險，甚至致命。隊伍隨時可以放棄寶箱。取得的戰利品，可能還比不上復活或治療那些不幸中招者的代價。
 @@
@@ -96893,13 +96893,13 @@ KEY: MAN_ADVENTURERS_GUILD_TEXT
   EN:@@
 公會就像冒險者聚集的工會大廳，他們在此等待加入隊伍。這裡是組成隊伍的地方，也是所有冒險的起點。
 
-一支隊伍最多可容納 7 名角色。角色可以新增、移除、重新命名、更換肖像，或永久刪除。整個隊伍也可以儲存或刪除。遊戲內建了一支預設隊伍——<b>A 小隊</b>，準備好直接投入遊戲。他們或許不是 <l="MAN_ATTRIBUTES","attributes"/> 或 <l="MAN_STATISTICS","statistics"/> 最強的，但足以完成任務。
+一支隊伍最多可容納 7 名角色。角色可以新增、移除、重新命名、更換肖像，或永久刪除。整個隊伍也可以儲存或刪除。遊戲內建了一支預設隊伍——<b>A 小隊</b>，準備好直接投入遊戲。他們或許不是 <l="MAN_ATTRIBUTES","屬性"/> 或 <l="MAN_STATISTICS","統計資料"/> 最強的，但足以完成任務。
 
-在 <b>《未知傳奇》（BT1）</b> 和 <b>《天命勇士》（BT2）</b> 中，遊戲從 <b>冒險者公會</b> 開始。在 <b>《命運之賊》（BT3）</b> 中，遊戲則從 <b><l="MAN_REFUGEE_CAMP","refugee camp"/></b> 開始。
+在 <b>《未知傳奇》（BT1）</b> 和 <b>《天命勇士》（BT2）</b> 中，遊戲從 <b>冒險者公會</b> 開始。在 <b>《命運之賊》（BT3）</b> 中，遊戲則從 <b><l="MAN_REFUGEE_CAMP","難民營"/></b> 開始。
 
 冒險者公會和難民營是 <u>唯一</u> 可以組成隊伍、創建角色以及儲存隊伍的地點。
 
-如果整支隊伍在外出時全滅，他們會被傳送回公會，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l="MAN_TEMPLE","temple"/> 進行復活，或者直接移除或刪除他們，再創建新角色。
+如果整支隊伍在外出時全滅，他們會被傳送回公會，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l="MAN_TEMPLE","神廟"/> 進行復活，或者直接移除或刪除他們，再創建新角色。
 
 造訪冒險者公會會讓時間飛逝。離開時，總是會從夜晚轉為白天。
 
@@ -97081,11 +97081,11 @@ KEY: MAN_REFUGEE_CAMP
 KEY: MAN_REFUGEE_CAMP_TEXT
 
   EN:@@
-從前，有一個名為 <b><l="MAN_ADVENTURERS_GUILD","Adventurer's Guild"/></b> 的旅者之家。旅人們會在口渴時、想尋歡作樂時，或只是為了讓疲憊的雙腳休息時，在此停留。如今瘟疫降臨，斯卡拉布雷城已支離破碎，難民營成了旅人們的聚集點。
+從前，有一個名為 <b><l="MAN_ADVENTURERS_GUILD","冒險者公會"/></b> 的旅者之家。旅人們會在口渴時、想尋歡作樂時，或只是為了讓疲憊的雙腳休息時，在此停留。如今瘟疫降臨，斯卡拉布雷城已支離破碎，難民營成了旅人們的聚集點。
 
 難民營與冒險者公會功能相同，雖然缺乏桌子、暖氣和沒有蟲子的床鋪等舒適設施，但能做的事情都一樣。
 
-如果整支隊伍在外出時全滅，他們會被傳送回營地，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l="MAN_TEMPLE","temple"/> 進行復活，或者直接移除或刪除他們，再創建新角色。
+如果整支隊伍在外出時全滅，他們會被傳送回營地，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l="MAN_TEMPLE","神廟"/> 進行復活，或者直接移除或刪除他們，再創建新角色。
 
 造訪難民營會讓時間飛逝。離開時，總是會從夜晚轉為白天。
 
@@ -98091,7 +98091,7 @@ KEY: MAN_DUNGEONS_TEXT
 地下城有多種形式，例如地下墓穴、陵墓、水下宮殿和深坑。高塔也有多種形式，例如堡壘、城堡和塔樓。地下城和高塔都可能擁有不同數量的樓層。
 
 
-可以使用<b><l="MAN_STAIRS","stairways"/></b>、<b><l="MAN_PORTAL","portals"/></b>或<l="MAN_TELEPORTATION","teleportation"/>——視哪一種更方便或更容易取得——來前往比冒險隊伍當前樓層更高或更低的樓層。
+可以使用<b><l="MAN_STAIRS","階梯"/></b>、<b><l="MAN_PORTAL","傳送門"/></b>或<l="MAN_TELEPORTATION","傳送"/>——視哪一種更方便或更容易取得——來前往比冒險隊伍當前樓層更高或更低的樓層。
 
 
 所有值得注意的地磚都會標記在日誌中，並帶有相應的圖示。
@@ -98194,7 +98194,7 @@ KEY: MAN_STAIRS
 KEY: MAN_STAIRS_TEXT
 
   EN:@@
-樓梯在遠處無法看見。但當冒險隊伍移動到樓梯上時，<l="MAN_SCROLL","scroll"/>中會出現提示，詢問是要向上還是向下。
+樓梯在遠處無法看見。但當冒險隊伍移動到樓梯上時，<l="MAN_SCROLL","卷軸"/>中會出現提示，詢問是要向上還是向下。
 
 
 在高塔中，每<u>往後</u>的樓層是<u><b><smallcaps>向上</smallcaps></b></u>；在地下城中，則是<u><b><smallcaps>向下</smallcaps></b></u>。
@@ -98279,7 +98279,7 @@ KEY: MAN_PORTAL_TEXT
   EN:@@
 傳送門是地板和天花板上的洞口，從遠處就能看見。冒險隊伍不會因為站在傳送門上就通過它。他們必須先下達指令才行。如果他們從傳送門跳下去，除非有漂浮法術生效，或是有能產生同等魔法效果的物品，否則會因墜落而受傷。唯一能<smallcaps><b><u>向上</u></b></smallcaps>通過傳送門的方法就是漂浮。
 
-一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l="MAN_CONJURER"/></b>且<b><l="MAN_SPELL_LEVEL","spell level"/></b>達到3或以上者習得。
+一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l="MAN_CONJURER"/></b>且<b><l="MAN_SPELL_LEVEL","法術等級"/></b>達到3或以上者習得。
 
 <line-height=130%><sprite=19/> <b><color=@#InteractionCommand#>Q</color></b> - 傳送門向上。
 
@@ -98451,7 +98451,7 @@ KEY: MAN_PORTAL_JOYPAD_TEXT
   EN:@@
 傳送門是地板和天花板上的洞口，從遠處就能看見。冒險隊伍不會因為站在傳送門上就通過它。他們必須先下達指令才行。如果他們從傳送門跳下去，除非有漂浮法術生效，或是有能產生同等魔法效果的物品，否則會因墜落而受傷。唯一能<smallcaps><b><u>向上</u></b></smallcaps>通過傳送門的方法就是漂浮。
 
-一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l="MAN_CONJURER"/></b>且<b><l="MAN_SPELL_LEVEL","spell level"/></b>達到3或以上者習得。
+一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l="MAN_CONJURER"/></b>且<b><l="MAN_SPELL_LEVEL","法術等級"/></b>達到3或以上者習得。
 
 每一層<u>後續</u>的樓層，在塔中會<u><b><smallcaps>向上</smallcaps></b></u>，而在地下城中則會<u><b><smallcaps>向下</smallcaps></b></u>。
 @@
@@ -98575,11 +98575,11 @@ KEY: MAN_MAGIC_DETECTION_SKULL_TEXT
 
 <color=@#SubHeading#><b>詛咒</b></color>
 
-詛咒是一種施加在隊伍身上以妨礙其導航能力的魔法效果。詛咒會削弱視力、停止吟遊詩人之歌，甚至阻止魔法的使用。詛咒通常被記錄為<l="MAN_DUNGEON_HAZARDS","hazardous"/>地點。
+詛咒是一種施加在隊伍身上以妨礙其導航能力的魔法效果。詛咒會削弱視力、停止吟遊詩人之歌，甚至阻止魔法的使用。詛咒通常被記錄為<l="MAN_DUNGEON_HAZARDS","危險"/>地點。
 
 <color=@#SubHeading#><b>祝福</b></color>
 
-祝福是一種有益於隊伍成員的魔法效果。祝福通常被記錄為<l="MAN_DUNGEON_REGENERATION","regeneration"/>的地點。
+祝福是一種有益於隊伍成員的魔法效果。祝福通常被記錄為<l="MAN_DUNGEON_REGENERATION","再生"/>的地點。
 
 <color=@#SubHeading#><b>活躍靈氣</b></color>
 
@@ -98587,7 +98587,7 @@ KEY: MAN_MAGIC_DETECTION_SKULL_TEXT
 
 <color=@#SubHeading#><b>事件計時器</b></color>
 
-<l="MAN_TIMED_TRAPS","Timed traps"/>是基於時間的事件。魔法偵測骷髏頭會追蹤這些事件剩餘的時間。
+<l="MAN_TIMED_TRAPS","定時陷阱"/>是基於時間的事件。魔法偵測骷髏頭會追蹤這些事件剩餘的時間。
 
 <color=@#SubHeading#><b>一般傷害</b></color>
 
@@ -98893,11 +98893,11 @@ KEY: MAN_TELEPORTATION_TEXT
   EN:@@
 傳送需要傳送奧術（<color=@#SPELL_HEADER_COL#>APAR</color>）法術。
 
-<color=@#SPELL_HEADER_COL#>APAR</color>可由一位曾經是或現在是<b><l="MAN_CONJURER"/></b>且<b><l="MAN_SPELL_LEVEL","spell level"/></b>達到7或以上的法師施放。
+<color=@#SPELL_HEADER_COL#>APAR</color>可由一位曾經是或現在是<b><l="MAN_CONJURER"/></b>且<b><l="MAN_SPELL_LEVEL","法術等級"/></b>達到7或以上的法師施放。
 
 <color=@#SPELL_HEADER_COL#>APAR</color>會從隊伍<u><smallcaps>當前</smallcaps></u>的位置進行傳送。<color=@#SPELL_HEADER_COL#>APAR</color>總是沿著世界的北、東、南、西方向移動，而非隊伍的相對方向。
 
-千里眼（<color=@#SPELL_HEADER_COL#>SCSI</color>）是一個有助於辨識隊伍面向方向的法術。如果適當的法術已生效，該方向也會在日誌、小地圖和<l="MAN_PARTY_STATUS","party status"/>指南針中標示出來。
+千里眼（<color=@#SPELL_HEADER_COL#>SCSI</color>）是一個有助於辨識隊伍面向方向的法術。如果適當的法術已生效，該方向也會在日誌、小地圖和<l="MAN_PARTY_STATUS","隊伍狀態"/>指南針中標示出來。
 @@
   FR:@@
 Teleportation requires the Apport Arcane (<color=@#SPELL_HEADER_COL#>APAR</color>) spell.
@@ -98999,47 +98999,47 @@ KEY: MAN_DUNGEON_HAZARDS
 KEY: MAN_DUNGEON_HAZARDS_TEXT
 
   EN:@@
-危險有許多不同的形狀和形式。它們散佈在《冰城傳奇》的<l="MAN_DUNGEONS","dungeons & towers"/>各處。所有這些方格在日誌中都有對應的圖示。
+危險有許多不同的形狀和形式。它們散佈在《冰城傳奇》的<l="MAN_DUNGEONS","地下城與高塔"/>各處。所有這些方格在日誌中都有對應的圖示。
 
 <color=@#TrapHazard#><smallcaps>黑暗</smallcaps></color>
 
-取消隊伍的所有光源。包括由<l="MAN_SPELLS","spells"/>、<l="MAN_ITEMS","items"/>和<l="MAN_BARD_SONGS","Bard songs"/>產生的光線或視覺強化效果。
+取消隊伍的所有光源。包括由<l="MAN_SPELLS","法術"/>、<l="MAN_ITEMS","物品"/>和<l="MAN_BARD_SONGS","吟遊詩人之歌"/>產生的光線或視覺強化效果。
 
 <color=@#TrapHazard#><smallcaps>陷阱</smallcaps></color>
 
-陷阱方格可能包含任何隨機的<l="MAN_TRAPS","trap"/>。
+陷阱方格可能包含任何隨機的<l="MAN_TRAPS","陷阱"/>。
 
 <color=@#TrapHazard#><smallcaps>遭遇</smallcaps></color>
 
-強迫隊伍與一群隨機敵人進入<l="MAN_COMBAT","combat"/>。
+強迫隊伍與一群隨機敵人進入<l="MAN_COMBAT","戰鬥"/>。
 
 <color=@#TrapHazard#><smallcaps>迷向器</smallcaps></color>
 
-當踏上陷阱時，以及在執行一個動作後，會將隊伍旋轉至一個隨機方向。某些<l="MAN_ITEMS","items"/>、<l="MAN_SPELLS","spells"/>或<l="MAN_BARD_SONGS","Bard songs"/>可能有助於降低被旋轉的可能性。
+當踏上陷阱時，以及在執行一個動作後，會將隊伍旋轉至一個隨機方向。某些<l="MAN_ITEMS","物品"/>、<l="MAN_SPELLS","法術"/>或<l="MAN_BARD_SONGS","吟遊詩人之歌"/>可能有助於降低被旋轉的可能性。
 
 <color=@#TrapHazard#><smallcaps>反魔法</smallcaps></color>
 
-一個會導致<b><u>所有</u></b>正在施放的魔法<l="MAN_SPELLS","spells"/>失效的力場。在此力場中仍可使用<l="MAN_ITEMS"/>。
+一個會導致<b><u>所有</u></b>正在施放的魔法<l="MAN_SPELLS","法術"/>失效的力場。在此力場中仍可使用<l="MAN_ITEMS"/>。
 
 <pos=80%><sprite=33/></pos>
 
 <width=77.5f%><color=@#TrapHazard#><smallcaps>生命值吸取</smallcaps></color>
 
-在一段短時間後，從每個隊伍成員身上吸取一定量的<l="MAN_HIT_POINTS","hit points"/>（@#HP#）。</width>
+在一段短時間後，從每個隊伍成員身上吸取一定量的<l="MAN_HIT_POINTS","生命值"/>（@#HP#）。</width>
 
 <pos=80%><sprite=32/></pos>
 
 <width=77.5f%><color=@#TrapHazard#><smallcaps>法術點數吸取</smallcaps></color>
 
-在一段短時間後，從每個隊伍成員身上吸取一定量的<l="MAN_SPELL_POINTS","spell points"/>（@#SP#）。</width>
+在一段短時間後，從每個隊伍成員身上吸取一定量的<l="MAN_SPELL_POINTS","法術點數"/>（@#SP#）。</width>
 
 <color=@#TrapHazard#><smallcaps>沉默</smallcaps></color>
 
-停止所有正在演奏的<l="MAN_BARD_SONGS","Bard songs"/>，並阻止任何吟遊詩人之歌被唱出。
+停止所有正在演奏的<l="MAN_BARD_SONGS","吟遊詩人之歌"/>，並阻止任何吟遊詩人之歌被唱出。
 
 <color=@#TrapHazard#><smallcaps>叛變</smallcaps></color>
 
-將隊伍中的一個隨機怪物轉而對抗團隊。引發隊伍內部的<l="MAN_COMBAT","combat"/>。
+將隊伍中的一個隨機怪物轉而對抗團隊。引發隊伍內部的<l="MAN_COMBAT","戰鬥"/>。
 
 <color=@#TrapHazard#><smallcaps>煙霧</smallcaps></color>
 
@@ -99047,11 +99047,11 @@ KEY: MAN_DUNGEON_HAZARDS_TEXT
 
 <color=@#TrapHazard#><smallcaps>爆炸性氣體</smallcaps></color>
 
-接觸到任何明火時會爆炸，對每個隊伍成員造成傷害，就像<l="MAN_TRAPS","trap"/>一樣。
+接觸到任何明火時會爆炸，對每個隊伍成員造成傷害，就像<l="MAN_TRAPS","陷阱"/>一樣。
 
 <color=@#TrapHazard#><smallcaps>反傳送奧術</smallcaps></color>
 
-阻止任何從此方格<l="MAN_TELEPORTATION","teleport"/>進出或傳送至該方格的嘗試。
+阻止任何從此方格<l="MAN_TELEPORTATION","傳送"/>進出或傳送至該方格的嘗試。
 
 <color=@#TrapHazard#><smallcaps>魔法鎖鏈</smallcaps></color>
 
@@ -99505,7 +99505,7 @@ KEY: MAN_TRAPS
 KEY: MAN_TRAPS_TEXT
 
   EN:@@
-請小心，<size=100%><size=90%><size=80%>。<size=100%>陷阱極度危險，可能致命。陷阱可由 <l="MAN_CONJURER_SPELLS","trap zapping"/>（<color=@#SPELL_HEADER_COL#>TRZP</color>）解除。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。若領隊角色擁有較高的 <l="MAN_LUCK","luck"/> 等級，可能使隊伍避開陷阱釋放的影響。
+請小心，<size=100%><size=90%><size=80%>。<size=100%>陷阱極度危險，可能致命。陷阱可由 <l="MAN_CONJURER_SPELLS","陷阱電擊"/>（<color=@#SPELL_HEADER_COL#>TRZP</color>）解除。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。若領隊角色擁有較高的 <l="MAN_LUCK","幸運"/> 等級，可能使隊伍避開陷阱釋放的影響。
 
 陷阱可能影響 <smallcaps>單一隊員</smallcaps> 或 <smallcaps>整個隊伍</smallcaps>。陷阱可能造成 <smallcaps>傷害</smallcaps>、<smallcaps>狀態效果</smallcaps>，或兩者兼具。角色可進行豁免擲骰以避免陷阱。
 @@
@@ -99587,19 +99587,19 @@ KEY: MAN_DUNGEON_REGENERATION
 KEY: MAN_DUNGEON_REGENERATION_TEXT
 
   EN:@@
-<l="MAN_DUNGEONS","dungeons & towers"/> 各處散落著再生地磚。所有此類地磚在日誌中都有對應的圖示。
+<l="MAN_DUNGEONS","地下城與高塔"/> 各處散落著再生地磚。所有此類地磚在日誌中都有對應的圖示。
 
 <sprite=33/>
 
 <margin-left=16fem><color=@#TrapHazard#><smallcaps>生命值再生</smallcaps></color>
 
-每隔一小段時間，為每位隊員恢復一定數量的生命值（@#HP#）。恢復的 @#HP# 量將受益於 <l="MAN_ITEMS","items"/> 和 <l="MAN_BARD_SONGS","Bard songs"/>。</margin>
+每隔一小段時間，為每位隊員恢復一定數量的生命值（@#HP#）。恢復的 @#HP# 量將受益於 <l="MAN_ITEMS","物品"/> 和 <l="MAN_BARD_SONGS","吟遊詩人之歌"/>。</margin>
 
 <sprite=32/>
 
 <margin-left=16fem><color=@#TrapHazard#><smallcaps>法術點數再生</smallcaps></color>
 
-每隔一小段時間，為每位隊員恢復一定數量的法術點數（@#SP#）。恢復的 @#SP# 量將受益於 <l="MAN_ITEMS","items"/> 和 <l="MAN_BARD_SONGS","Bard songs"/>。</margin>
+每隔一小段時間，為每位隊員恢復一定數量的法術點數（@#SP#）。恢復的 @#SP# 量將受益於 <l="MAN_ITEMS","物品"/> 和 <l="MAN_BARD_SONGS","吟遊詩人之歌"/>。</margin>
 @@
   FR:@@
 Scattered throughout <l="MAN_DUNGEONS","dungeons & towers"/> are regeneration tiles. All of these tiles have a corresponding icon within the journal.
@@ -99729,7 +99729,7 @@ KEY: MAN_TIMED_TRAPS_TEXT
 
 絆索是特殊的陷阱，一旦觸發，就是一場盡快逃離的競賽。解除絆索需要隊伍移動到一個特定但隱藏的地點。一旦陷阱觸發，附近的人下場都不會太好。
 
-死亡陷阱和絆索的剩餘時間可透過 <l="MAN_MAGIC_DETECTION_SKULL","magic detection skull"/> 監控。
+死亡陷阱和絆索的剩餘時間可透過 <l="MAN_MAGIC_DETECTION_SKULL","魔法偵測骷髏"/> 監控。
 @@
   FR:@@
 Dungeons can contain timed traps which operate in real world seconds. Pausing the game will not stop these timers and the game can not be saved whilst in one.
@@ -100275,11 +100275,11 @@ KEY: MAN_MISC_GAME_DIFFERENCES_TEXT
 
 - 無物品使用次數。物品每次使用時有低機率消失。
 
-- 個人道具欄提供每位角色 XTAGX17</b>18XTAGX 格道具欄位。</size>
+- 個人道具欄提供每位角色 <u>8</u> 格道具欄位。</size>
 
 <smallcaps><b>天命勇士（BT2）</b></smallcaps><size=85%>
 
-- 個人道具欄提供每位角色 XTAGX25<size=85%>26XTAGX 格道具欄位。</size>
+- 個人道具欄提供每位角色 <u>10</u> 格道具欄位。</size>
 
 <smallcaps><b>命運之賊（BT3）</b></smallcaps><size=85%>
 
@@ -100303,23 +100303,23 @@ KEY: MAN_MISC_GAME_DIFFERENCES_TEXT
 
 
 
-<pos=0f%>S</pos><pos=2.5f%>召喚狼</pos>XTAGX55<b>56XTAGX<pos=37.25f%><color=#141414>11/</color>XTAGX60<b>61XTAGX</pos><pos=53f%></pos><color=#141414>?/</color><color=#F0F0F0FF>?</color><pos=65f%>IL</pos>
+<pos=0f%>S</pos><pos=3f%>召喚狼</pos><pos=30.5f%>2</pos><pos=42f%><color=#141414>11/</color><color=#F0F0F0FF>13</color></pos><pos=60f%></pos><color=#141414>?/</color><color=#F0F0F0FF>?</color><pos=78f%>IL</pos>
 
-XTAGX71<color=@#Heading#>72XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=25f%>-10</pos><pos=35f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=50f%></pos><pos=65f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=30f%>-10</pos><pos=42f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=60f%></pos><pos=78f%>@#WA#</pos>
 
-XTAGX87<b>88XTAGX<pos=2.5f%>@#El Cid#</pos><pos=25f%>-8</pos><pos=35f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=50f%></pos><pos=65f%>@#PA#</pos>
+<pos=0f%>2</pos><pos=3f%>@#El Cid#</pos><pos=30f%>-8</pos><pos=42f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=60f%></pos><pos=78f%>@#PA#</pos>
 
-XTAGX103</b>104XTAGX<pos=2.5f%>@#Markus#</pos><pos=25f%>-4</pos><pos=35f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=50f%></pos><pos=65f%>@#BA#</pos>
+<pos=0f%>3</pos><pos=3f%>@#Markus#</pos><pos=30f%>-4</pos><pos=42f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=60f%></pos><pos=78f%>@#BA#</pos>
 
-XTAGX119</color>120XTAGX<pos=2.5f%>@#Sir Grady#</pos><pos=25f%>-5</pos><pos=35f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=50f%></pos><pos=65f%>@#RO#</pos>
+<pos=0f%>4</pos><pos=3f%>@#Sir Grady#</pos><pos=30f%>-5</pos><pos=42f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=60f%></pos><pos=78f%>@#RO#</pos>
 
-XTAGX135</align>136XTAGX<pos=2.5f%>@#Merlin#</pos><pos=25f%>-1</pos><pos=35f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=50f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=50f%></pos><pos=65f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=30f%>-1</pos><pos=42f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=60f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=60f%></pos><pos=78f%>@#CO#</pos>
 
-XTAGX156<smallcaps>157XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX160<b>161XTAGX<pos=35f%><color=#141414>163/</color>XTAGX165<color=#141414>166XTAGX</pos><pos=50f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=65f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=3f%>@#Omar#</pos><pos=30.5f%>2</pos><pos=42f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=60f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=78f%>@#MA#</pos>
 
 
 
-特殊單位無法在戰鬥中控制。它們會自行選擇攻擊模式，通常會攻擊隊伍正在面對的主要怪物群。特殊單位被殺死時會從 S 欄位移除。幻象特殊單位（由 <l="MAN_MAGES","mage"/> 創造）若被任何敵人識破則會被移除。若非幻象的特殊單位因任何原因受到隊伍其他成員攻擊，它會立即轉為敵對並戰鬥至被擊敗。
+特殊單位無法在戰鬥中控制。它們會自行選擇攻擊模式，通常會攻擊隊伍正在面對的主要怪物群。特殊單位被殺死時會從 S 欄位移除。幻象特殊單位（由 <l="MAN_MAGES","法師"/> 創造）若被任何敵人識破則會被移除。若非幻象的特殊單位因任何原因受到隊伍其他成員攻擊，它會立即轉為敵對並戰鬥至被擊敗。
 
 
 
@@ -100337,15 +100337,15 @@ XTAGX156<smallcaps>157XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX160<b>161XTAGX<pos=35f%>
 
 <color=@#SubHeading#><b>不同遊戲尺寸的道具欄</b></color>
 
-每位角色擁有自己的道具欄並持有自己的金幣，與 <l="MAN_INDIVIDUAL_INVENTORY","individual inventory"/> 相同。但每款遊戲的道具欄尺寸不同，而非三部曲中統一的 16 格。
+每位角色擁有自己的道具欄並持有自己的金幣，與 <l="MAN_INDIVIDUAL_INVENTORY","個人道具欄"/> 相同。但每款遊戲的道具欄尺寸不同，而非三部曲中統一的 16 格。
 
 
 
-<color=@#Heading#><b>未知傳奇（BT1）</b></color> - 每位成員有 XTAGX194</b>195XTAGX 格道具欄位。
+<color=@#Heading#><b>未知傳奇（BT1）</b></color> - 每位成員有 <u>8</u> 格道具欄位。
 
-<color=@#Heading#><b>天命勇士（BT2）</b></color> - 每位成員有 XTAGX200<size=85%>201XTAGX 格道具欄位。
+<color=@#Heading#><b>天命勇士（BT2）</b></color> - 每位成員有 <u>10</u> 格道具欄位。
 
-<color=@#Heading#><b>命運之賊（BT3）</b></color> - 每位成員有 XTAGX206<size=85%>207XTAGX 格道具欄位。
+<color=@#Heading#><b>命運之賊（BT3）</b></color> - 每位成員有 <u>16</u> 格道具欄位。
 
 
 
@@ -100921,7 +100921,7 @@ KEY: MAN_GAME_SPECIFIC_SONGS_TEXT
 
 
 
-來自 <l="MAN_THE_DESTINY_KNIGHT","The Destiny Knight (BT2)"/> 的 3 首歌曲還原為原始效果。
+來自 <l="MAN_THE_DESTINY_KNIGHT","《天命勇士》（BT2）"/> 的 3 首歌曲還原為原始效果。
 
 <color=@#SPELL_HEADER_COL#><smallcaps><b>@#SONG_SpellSong#</b></smallcaps></color>
 
@@ -102357,7 +102357,7 @@ KEY: MAN_FINISHING_A_VOLUME
 KEY: MAN_FINISHING_A_VOLUME_TEXT
 
   EN:@@
-當三部曲中的某一卷完成，且沒有其他有價值的事情可做時，前往任何一座 <l="MAN_ADVENTURERS_GUILD","Adventurer's Guild"/>。將會出現一個新選項，讓遊戲推進至三部曲的下一卷。此選項僅會出現在 <b>《未知傳奇》（BT1）</b> 與 <b>《天命勇士》（BT2）</b> 中。
+當三部曲中的某一卷完成，且沒有其他有價值的事情可做時，前往任何一座 <l="MAN_ADVENTURERS_GUILD","冒險者公會"/>。將會出現一個新選項，讓遊戲推進至三部曲的下一卷。此選項僅會出現在 <b>《未知傳奇》（BT1）</b> 與 <b>《天命勇士》（BT2）</b> 中。
 
 完成 <b>《未知傳奇》</b> 將會出現——
 
@@ -102367,7 +102367,7 @@ KEY: MAN_FINISHING_A_VOLUME_TEXT
 
 開始第三卷——命運之賊。
 
-完成一卷並不需要重新組建隊伍、損失所有金幣或清空所有道具欄。有 <l="MAN_CHARACTER_TRANSFER","character transfer"/> 選項可供使用。
+完成一卷並不需要重新組建隊伍、損失所有金幣或清空所有道具欄。有 <l="MAN_CHARACTER_TRANSFER","角色轉移"/> 選項可供使用。
 
 角色隨時可以留在公會中，並創建新角色來取代他們的位置，如果隊伍需要稍微不同的組成。或者，退出到主選單，為新卷從頭開始全新的存檔。
 
@@ -103248,7 +103248,7 @@ KEY: COMMAND_Stats
 
 KEY: COMMAND_Controls
 
-  EN: 視角控制
+  EN: 查看操作
   FR: View Controls
   DE: Steuerung anzeigen
 
@@ -103860,7 +103860,7 @@ KEY: MAP_Gas Cloud
 
 KEY: MAP_Darts
 
-  EN: 絆線觸發，毒鏽齊射！
+  EN: 絆線觸發，毒鏢齊射！
   FR: tripwire, which caused poison darts to shoot!
   DE: Stolperdraht für die Auslösung von Giftpfeilen!
 

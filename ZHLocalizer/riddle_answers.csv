@@ -1,85 +1,70 @@
-# 這是透過解析遊戲原生地圖腳本 (MatchWord) 所萃取出的「100% 精準」底層英文答案
-# 格式：原始英文答案, 玩家可能輸入的中文 (可多用管線 | 分隔)
-# （部分題目有多個異體字寫法，遊戲都接受，我們在這邊可以都對應到同一個中文）
-# ==========================================
-# 經典謎題 / 密碼
-# ==========================================
-ICEBERG,冰山
-STONE GOLEM,石巨像|石頭巨像
-STONEGOLEM,石巨像|石頭巨像
+# 謎題答案對照表（中英雙答）
+# 格式：英文標準答案, 中文可接受答案（管線 | 分隔）
+# Plugin 會把玩家輸入的中文答案正規化為英文標準答案再比對；英文輸入不分大小寫
+# 由地圖腳本 MatchWord 盤點產生，2026-12-24
+
+TARJAN,塔爾揚|塔爾讓|塔強|塔江
+JENNELL,珍妮爾|詹內爾
+BURGER,漢堡
 VAMPIRE,吸血鬼|吸血魔
-VAMPYRE,吸血鬼|吸血魔
-SINISTER,邪惡|不祥
-
-# ==========================================
-# 神明的名字 (可能對應不同方向或提問)
-# ==========================================
-THOR,索爾|托爾
-ARES,阿瑞斯
-TYR,提爾
-WERRA,韋拉
-SUSA-NO-O,須佐之男
-SVARAZIC,斯瓦羅格
-YEN-LO-WANG,閻羅王
-
-# ==========================================
-# 物品 / 地名 / 人名
-# ==========================================
-PHILIPPI,腓立比
-SKULL,骷髏
-SKULL TAVERN,骷髏酒館
-ST GEORGE,聖喬治
-ST. GEORGE,聖喬治
-HAWKSLAYER,霍克斯雷
-TARJAN,塔強|塔江
-MANGAR,曼加
-JENNELL,珍妮爾
-DERVAK,德爾瓦克
-ALENDAR,阿連達
-CALA,卡拉
-
-# ==========================================
-# 特定迷宮/機關的關鍵字
-# ==========================================
-BLUE,藍色|藍
-SHADOW,影子|暗影
-SWORD,劍|寶劍
-DEATH SWORD,死亡之劍
-CHAOS,混沌
-UTOR,烏托爾
-DREAD,恐懼
+LICH,巫妖
+VAMPYRE,吸血魔|吸血鬼
+SHIELDS,盾牌
 SHIELD,盾牌
-MALLET,木槌
-HEAL,治療
-STRIKE,打擊
-DISRUPT,破壞
-Freeze,請結冰|結冰
-PLEASE,拜託|請
-STORM FISTS,風暴之拳
-SPECTER SNARE,幽靈陷阱|幽靈網
-SPECTRE SNARE,幽靈陷阱|幽靈網
-ZEN MASTER,禪宗大師|禪師
-WIZE ONE,智者
-
-# ==========================================
-# 其他問答零星單字 (常出現在命運騎士中)
-# ==========================================
-Bard,吟遊詩人
-Women,女人|女性
-Gold,黃金|金
-Hate,仇恨|恨
-Lie,謊言|說謊
-Rooster,公雞
-Large,大|巨大
-Early,早|提早
-Slave,奴隸
-Water,水
-Earth,地球|泥土
-Fire,火
-Silence,沉默|安靜
-Krill,克里爾
-Fountain,噴泉
+SKULL,骷髏|骷髏頭|骷髏酒館
+SKULL TAVERN,骷髏酒館
+STONE GOLEM,石魔像|石傀儡|石巨像|石頭巨像
+STONEGOLEM,石巨像|石傀儡|石頭巨像
+SINISTER,邪惡|險惡|不祥
+CIRCLE,圓圈|圓
+LIE,謊言|說謊
+WITH,
 PASSION,熱情
+AND,
+BE,
 FOREVER,永遠
-ENDURABLE,忍耐
 DAMNED,該死
+THOR,索爾|雷神|托爾
+GREY,灰色
+Kazdek,卡茲戴克|卡茲代克|卡茲德克
+PLEASE,請|請稍候|拜託
+Freeze,結冰|凍結|請結冰
+DREAD,恐懼
+MANGAR,曼加爾|曼加
+PASS,通行證|通行
+PHILIPPI,腓立比|菲力比
+OLD,老|古老
+Earth,地球|泥土
+Compassed,羅盤
+Fountain,噴泉
+Early,早|早期|提早
+Large,巨大|大
+Slave,奴隸
+Gold,黃金|金
+Havok,哈沃克
+Rooster,公雞
+Water,水
+Hate,仇恨|討厭|憎恨|恨
+Women,女性|女人
+Bard,吟遊詩人
+Der,德爾
+ENDURABLE,忍耐|耐用|可持久
+Fire,火|火焰
+Krill,克里爾|磷蝦
+Silence,沉默|寂靜|安靜
+DERVAK,德爾瓦克|德瓦克
+STILL,仍然|靜止
+PAPER,紙|布
+Rock,岩石
+SCISSOR,剪刀
+DEATH SWORD,死亡之劍
+WIZE ONE,智者|智慧一號
+Near,近|附近
+DISRUPT,破壞
+HEAL,治療|治癒
+MALLET,木槌
+STRIKE,打擊
+Arkast,阿卡斯特
+GALE,大風|蓋爾
+STORM FISTS,風暴之拳
+ZEN MASTER,禪師|禪宗大師
