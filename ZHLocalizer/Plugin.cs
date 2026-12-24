@@ -10,7 +10,7 @@ using TMPro;
 
 namespace ZHLocalizer
 {
-    [BepInPlugin("com.antigravity.zhlocalizer", "ZH Localizer", "2.0.0")]
+    [BepInPlugin("com.antigravity.zhlocalizer", "ZH Localizer", "2.1.0")]
     public class Plugin : BasePlugin
     {
         public static BepInEx.Logging.ManualLogSource Logger;
@@ -20,7 +20,7 @@ namespace ZHLocalizer
         public override void Load()
         {
             Logger = Log;
-            Logger.LogInfo("ZHLocalizer 2.0.0 Plugin Loaded!");
+            Logger.LogInfo("ZHLocalizer 2.1.0 Plugin Loaded!");
             
             // Pre-load our translated XML
             string xmlPath = Path.Combine(Paths.PluginPath, "btr_localization_zh.txt");
@@ -66,6 +66,7 @@ namespace ZHLocalizer
 
             // Apply Harmony patches
             Harmony.CreateAndPatchAll(typeof(Hooks));
+            Harmony.CreateAndPatchAll(typeof(RiddleHooks)); // 謎題答案中英雙答
             
             // Add font injection behaviour
             AddComponent<FontInjectorBehaviour>();
