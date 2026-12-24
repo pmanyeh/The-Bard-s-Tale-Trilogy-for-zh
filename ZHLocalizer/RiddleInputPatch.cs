@@ -1,10 +1,8 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using System.Reflection;
 using BepInEx;
 using HarmonyLib;
-using TMPro;
 
 namespace ZHLocalizer
 {
@@ -13,17 +11,19 @@ namespace ZHLocalizer
     // ----------------------------------------------------------
     // 遊戲地圖腳本以 MatchWord 比對玩家輸入與 SCRIPTSTRING 值。
     // 翻譯檔中答案槽位保留英文標準答案（攻略相容），
-    // 本模組在遊戲讀取輸入框文字時，把已知的中文答案
+    // 本模組精準攔截 BardsTale.PlayerState_Script.OnInput(string)，
+    // 在玩家送出腳本謎題／對話輸入時，把已知的中文答案
     // （riddle_answers.csv）正規化為英文標準答案，
-    // 使中、英文輸入皆可通過。英文輸入不分大小寫，
-    // 且忽略空白（如 SKULLTAVERN / SKULL TAVERN 皆可）。
+    // 使中、英文輸入皆可通過，且完全不影響創角取名、存檔命名
+    // 或其他 UI 輸入框。英文輸入不分大小寫且忽略空白
+    // （如 SKULLTAVERN / SKULL TAVERN 皆可）。
     //
     // 啟用方式：
     //   1. 將本檔加入 ZHLocalizer 專案（SDK 專案會自動包含 *.cs）
-    //   2. Plugin.Load() 中 Harmony.CreateAndPatchAll(typeof(Hooks));
-    //      之後加一行： Harmony.CreateAndPatchAll(typeof(RiddleHooks));
+    //   2. Plugin.Load() 中呼叫 RiddleAnswers.EnsureLoaded() 並
+    //      Harmony.CreateAndPatchAll(typeof(RiddleHooks))
     //   3. riddle_answers.csv 與 btr_localization_zh.txt 一併
-    //      放在 BepInEx/plugins/（與 Plugin.dll 同目錄）
+    //      放在 BepInEx/plugins/（與 ZHLocalizer.dll 同目錄）
     // ==========================================================
     public static class RiddleAnswers
     {
@@ -86,54 +86,24 @@ namespace ZHLocalizer
             string k = Key(input);
             return _map.TryGetValue(k, out var canonical) ? canonical : input;
         }
-
-        // Diagnostic only: log game methods that look like the riddle
-        // word matcher, so a future version can patch it precisely.
-        public static void LogMatchWordCandidates()
-        {
-            try
-            {
-                foreach (var asm in AppDomain.CurrentDomain.GetAssemblies())
-                {
-                    Type[] types;
-                    try { types = asm.GetTypes(); }
-                    catch { continue; }
-                    foreach (var t in types)
-                    {
-                        foreach (var m in t.GetMethods(
-                            BindingFlags.Public | BindingFlags.NonPublic |
-                            BindingFlags.Instance | BindingFlags.Static |
-                            BindingFlags.DeclaredOnly))
-                        {
-                            if (m.Name.IndexOf("MatchWord", StringComparison.OrdinalIgnoreCase) >= 0)
-                                Plugin.Logger?.LogInfo($"[Riddle] MatchWord candidate: {t.FullName}.{m.Name}");
-                        }
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                Plugin.Logger?.LogWarning("[Riddle] MatchWord scan failed: " + ex.Message);
-            }
-        }
     }
 
     public class RiddleHooks
     {
-        // 遊戲讀取輸入框文字進行 MatchWord 比對時，正規化答案。
-        // 僅當輸入恰為已知謎題答案變體時才替換，其餘輸入原樣通過。
-        [HarmonyPatch(typeof(TMP_InputField), "text", MethodType.Getter)]
-        [HarmonyPostfix]
-        public static void TMP_InputField_get_text_Postfix(ref string __result)
+        // 精準攔截地圖腳本的文字輸入回呼（PlayerState_Script.OnInput），
+        // 只在玩家送出腳本謎題／對話輸入時觸發一次，不影響創角取名或存檔命名。
+        [HarmonyPatch(typeof(BardsTale.PlayerState_Script), nameof(BardsTale.PlayerState_Script.OnInput))]
+        [HarmonyPrefix]
+        public static void PlayerState_Script_OnInput_Prefix(ref string __0)
         {
             try
             {
-                if (string.IsNullOrWhiteSpace(__result)) return;
-                string normalized = RiddleAnswers.Normalize(__result);
-                if (!string.Equals(normalized, __result, StringComparison.Ordinal))
+                if (string.IsNullOrWhiteSpace(__0)) return;
+                string normalized = RiddleAnswers.Normalize(__0);
+                if (!string.Equals(normalized, __0, StringComparison.Ordinal))
                 {
-                    Plugin.Logger?.LogInfo($"[Riddle] input '{__result}' normalized to '{normalized}'");
-                    __result = normalized;
+                    Plugin.Logger?.LogInfo($"[Riddle] input '{__0}' normalized to '{normalized}'");
+                    __0 = normalized;
                 }
             }
             catch (Exception ex)

@@ -1,12 +1,19 @@
 import os
 import zipfile
 
-# 遊戲安裝目錄
-GAME_DIR = r"G:\SteamLibrary\steamapps\common\The Bard's Tale Trilogy"
+# 遊戲安裝目錄（自動偵測常見路徑，也可用環境變數 BTR_GAME_DIR 指定）
+CANDIDATE_GAME_DIRS = [
+    os.environ.get("BTR_GAME_DIR", ""),
+    r"D:\SteamLibrary\steamapps\common\The Bard's Tale Trilogy",
+    r"G:\SteamLibrary\steamapps\common\The Bard's Tale Trilogy",
+    r"C:\Program Files (x86)\Steam\steamapps\common\The Bard's Tale Trilogy",
+]
+GAME_DIR = next((d for d in CANDIDATE_GAME_DIRS if d and os.path.isdir(d)), CANDIDATE_GAME_DIRS[1])
 # 輸出的 ZIP 檔名
 OUTPUT_ZIP = "TheBardsTaleTrilogy_ZH_Mod.zip"
 
 def main():
+    print(f"使用遊戲目錄: {GAME_DIR}")
     print(f"開始打包中文化模組: {OUTPUT_ZIP} ...")
     
     # 需要打包的檔案或資料夾名單 (相對於遊戲目錄)
@@ -20,6 +27,7 @@ def main():
         "BepInEx/plugins/arialuni_sdf_u2018",
         "BepInEx/plugins/btr_localization_zh.txt",
         "BepInEx/plugins/combat_translations.txt",
+        "BepInEx/plugins/riddle_answers.csv",
     ]
     
     with zipfile.ZipFile(OUTPUT_ZIP, 'w', zipfile.ZIP_DEFLATED) as zipf:

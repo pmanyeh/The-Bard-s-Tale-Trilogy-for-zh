@@ -64,6 +64,9 @@ namespace ZHLocalizer
                 Logger.LogError("Failed to load combat_translations.txt: " + ex);
             }
 
+            // Pre-load riddle dual-answer dictionary
+            RiddleAnswers.EnsureLoaded();
+
             // Apply Harmony patches
             Harmony.CreateAndPatchAll(typeof(Hooks));
             Harmony.CreateAndPatchAll(typeof(RiddleHooks)); // 謎題答案中英雙答
