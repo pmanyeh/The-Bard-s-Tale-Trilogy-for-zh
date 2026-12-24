@@ -43,13 +43,33 @@ You still face\s+(.*?)\.?$::ZH::前方還有 $1
 \bbites\b::ZH::咬噬
 \bgnaws\b::ZH::啃咬
 \bstrikes\b::ZH::發動重擊
+\bpunches\b::ZH::重拳猛擊
+\bstabs\b::ZH::刺擊
+\bpierces\b::ZH::貫穿
+\bcrushes\b::ZH::壓碎
+\bpecks\b::ZH::啄擊
+\bstings\b::ZH::螫刺
+\bwhips\b::ZH::鞭打
 \bthrows an axe\b::ZH::擲出斧頭
+\bthrows a dagger\b::ZH::投擲匕首
+\bthrows a spear\b::ZH::擲出長矛
+\bthrows a boomerang\b::ZH::擲出迴旋鏢
+\bthrows shuriken\b::ZH::擲出手裡劍
 \bshoots an arrow\b::ZH::射出弓箭
 \bshoots a crossbow\b::ZH::射出弩箭
-\bthrows a dagger\b::ZH::投擲匕首
+\bbreathes fire\b::ZH::噴吐火焰
+\bbreathes frost\b::ZH::噴吐寒霜
+\bbreathes lightning\b::ZH::噴吐閃電
+\bbreathes\b::ZH::噴吐吐息
+\bspits acid\b::ZH::吐出酸液
+\bspits fire\b::ZH::吐出火焰
+\bspits\b::ZH::噴吐
+\bthrows\b::ZH::投擲
+\bshoots\b::ZH::射擊
+\bfires\b::ZH::發射
+\bhurls\b::ZH::猛擲
 \battacks\b::ZH::發動攻擊
 \blunges\b::ZH::猛撲
-\bspits acid\b::ZH::吐出酸液
 \bclaws\b::ZH::爪擊
 \bsmashes\b::ZH::猛砸
 \btears\b::ZH::撕扯

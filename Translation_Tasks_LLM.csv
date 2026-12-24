@@ -73,7 +73,7 @@ ITEM_TOO_IMPORTANT,You feel this item is too important to discard!,你覺得這�
 CHOOSE_DIFF_CHAR,Choose different character,選擇不同角色
 JOURNAL_ENCOUNTER,We encountered:,我們遭遇了：
 CHAR_GOT_THE_ITEM,{0} got the {1}.,{0} 獲得了 {1}。
-ITEM_ADDED_TO_INV,{0} has been added to the party inventory.,{0} 已加入隊伍庫存。
+ITEM_ADDED_TO_INV,{0} has been added to the party inventory.,{0} 已加入隊伍道具欄。
 STAIRS_UP,"There are stairs here, going up.\nDo you wish to take them?",這裡有樓梯，通往上方。\n你要走上去嗎？
 STAIRS_DOWN,"There are stairs here, going down.\nDo you wish to take them?",這裡有樓梯，通往下方。\n你要走下去嗎？
 SAGE_KNOWS_THIS,I know of this... but the knowledge will cost thee {0} gold.,我知曉此事……但這知識要價 {0} 金幣。
@@ -92,7 +92,7 @@ STAIRS_NEAR,There are stairs near.,附近有樓梯。
 TRAP_NEAR,There is a trap near.,附近有陷阱。
 PORTAL_NEAR,There is a portal near.,附近有傳送門。
 SPELLS_WAVER,Your spells waver.,你的法術搖曳不定。
-SPINNER_AHEAD,You sense a spinner ahead.,你感覺到前方有迷向器。
+SPINNER_AHEAD,You sense a spinner ahead.,你感覺到前方有旋轉機關。
 SOMETHING_SPECIAL_NEAR,There is something special near.,附近有特殊的東西。
 DETECT_MOVEMENT_AHEAD,You detect some movement ahead.,你察覺到前方有動靜。
 PORTAL_BELOW,There is a portal below you.,你腳下有傳送門。
@@ -163,7 +163,7 @@ CH,CH,時空術士
 GE,GE,大地術士
 HP,HP,生命值
 SP,SP,法術點數
-CL,CL,等級
+CL,CL,職業
 AC,AC,防禦
 HIT POINTS,HIT POINTS,生命值
 SPELL POINTS,SPELL POINTS,法術點數
@@ -260,7 +260,7 @@ Critical Hit,Critical Hit,暴擊
 Attack,Attack,攻擊
 Refugee Camp,Refugee Camp,難民營
 Adventurer's Guild,Adventurer's Guild,冒險者公會
-AFTER_X_HALF_DAMAGE,After {1}' the spell does half damage.,在 {1} 之後，該法術只造成一半傷害。
+AFTER_X_HALF_DAMAGE,After {1}' the spell does half damage.,超過 {1} 呎後，該法術只造成一半傷害。
 Experience,Experience,經驗值
 Melee Damage,Melee Damage: {0} to {1},近戰傷害：{0} 至 {1}
 Rogue Abilities,Rogue Abilities,盜賊能力
@@ -270,7 +270,7 @@ Songs Remaining,Songs Remaining,剩餘歌曲
 SongsRemainCount,Songs Remaining: {0},剩餘歌曲：{0}
 Inventory,Inventory,道具欄
 Trade Gold,Trade Gold,交易金幣
-No Spin,No Spin,不旋轉
+No Spin,No Spin,免疫旋轉
 Calm Monster,Calm Monster,安撫怪物
 Hide Bonus,Hide Bonus,隱匿加成
 Half Spell Cost,Half Spell Cost,半價法術消耗
@@ -278,7 +278,7 @@ Regen Hitpoints,Regen Hitpoints,生命值回復
 Regen Spellpoints,Regen Spellpoints,法術點數回復
 Unlimited Songs,Unlimited Songs,無限歌曲
 Luck Bonus,Luck Bonus,幸運加成
-Breath Protection,Breath Protection,呼吸防護
+Breath Protection,Breath Protection,吐息防護
 Bonus to Run,Bonus to Run,奔跑加成
 Double Spell Regen,Double Spell Regen,雙倍法術恢復
 Quarter Spell Cost,Quarter Spell Cost,四分之一法術消耗
@@ -314,7 +314,7 @@ Container,Container,容器
 Container_DIVIDER,Containers,容器
 Boots,Boots,靴子
 Boots_DIVIDER,Boots,靴子
-PARTY_INVENTORY,Party Inventory,隊伍庫存
+PARTY_INVENTORY,Party Inventory,隊伍道具欄
 Unidentified,Unidentified,未鑑定
 Slot,Slot,欄位
 Equipped,Equipped,已裝備
@@ -420,15 +420,15 @@ ENTER_N_E_U,Enter 'north east up' coordinates:,請輸入「北 東 上」座標�
 CHOOSE_DEST,Choose a destination:,選擇一個目的地：
 MUST_ENTER_3_COORDS,You must enter 3 coordinates for apport arcane!,你必須為秘法傳送輸入 3 個座標！
 ITEM_IDENTIFIED_AS,Item was identified as:,物品被鑑定為：
-CHAR_CASTS_SPELL_ON,{0} casts {1} on:,{0} 對 {1} 施放了：
-CHAR_USES_ITEM_ON,{0} uses {1} on:,{0} 對 {1} 使用了：
+CHAR_CASTS_SPELL_ON,{0} casts {1} on:,{0} 要將 {1} 施放在：
+CHAR_USES_ITEM_ON,{0} uses {1} on:,{0} 要將 {1} 使用在：
 CHAR_USES_ITEM_ON_CHAR,{0} uses {1} on {2},{0} 對 {2} 使用了 {1}
 CHAR_USES_CHAR,{0} uses {1},{0} 使用了 {1}
 CHAR_DRINK_FROM_EMPTY_CONTAINER,{0} tried to drink from {1} but it is empty!,{0} 試圖從 {1} 中飲用，但裡面是空的！
 ITEM_CANNOT_BE_USED_HERE,{0} cannot be used here.,{0} 無法在這裡使用。
 CHAR_CASTS_SPELL_BUT_FIZZLES_COZ_COMBAT_ONLY,{0} casts {1} but it fizzles because it is a combat only spell.,{0} 施放了 {1}，但因為這是僅限戰鬥使用的法術，所以失效了。
 SKULL_ANTIMAGIC,Anti-Magic Aura,反魔法力場
-SKULL_NO_APPORT,Apport Arcane cannot target here,無法在此處施展異界傳送術
+SKULL_NO_APPORT,Apport Arcane cannot target here,無法在此處施展秘法傳送
 SKULL_NO_PHASE_DOOR,Phase Door cannot be cast,無法施展相位門
 SKULL_X_SECONDS_LEFT,{1} Seconds Left,剩餘 {1} 秒
 SKULL_MAPPING_REPRESSED,Mapping repressed,地圖繪製被壓制
@@ -457,7 +457,7 @@ Hint,Hint,提示
 Journal Entry,Journal Entry,日誌條目
 Combat,Combat,戰鬥
 Trap,Trap,陷阱
-Spinner,Spinner,迷向器
+Spinner,Spinner,旋轉機關
 Spell Points Regeneration,Spell Points Regeneration,法術點數恢復
 Spell Points Drain,Spell Points Drain,法術點數吸取
 Teleport Destination,Teleport Destination,傳送目的地
@@ -465,17 +465,17 @@ Teleport Source,Teleport Source,傳送來源
 Magic Chains,Magic Chains,魔法鎖鏈
 Malevolence,Malevolence,惡意
 Smoke,Smoke,煙霧
-LEGEND,LEGEND,傳說
-Something Odd,Something Odd,異樣之物
+LEGEND,LEGEND,圖例
+Something Odd,Something Odd,異常之處
 Hit Points Drain,Hit Points Drain,生命值吸取
 Hit Points Regeneration,Hit Points Regeneration,生命值恢復
-Portal Down,Portal Down,傳送門向下
-Portal Up,Portal Up,傳送門向上
-Stairs Down,Stairs Down,樓梯向下
-Stairs Up,Stairs Up,樓梯向上
+Portal Down,Portal Down,向下傳送門
+Portal Up,Portal Up,向上傳送門
+Stairs Down,Stairs Down,向下樓梯
+Stairs Up,Stairs Up,向上樓梯
 Silence,Silence,沉默
 Tree,Tree,樹木
-Inn,Inn,旅館
+Inn,Inn,酒館
 Large Rock,Large Rock,巨石
 Small Rocks,Small Rocks,碎石堆
 Temple,Temple,神廟
@@ -503,10 +503,10 @@ An empty hut,An empty hut,一間空蕩的小屋
 An unexplored hut,An unexplored hut,一間未探索的小屋
 An empty house,An empty house,一間空蕩的房子
 An unexplored house,An unexplored house,一間未探索的房子
-AUTOMAP_APPORT_TO_WHICH_TOWN,Which town will you Apport Arcane to?,你要將祕法傳送送往哪個城鎮？
+AUTOMAP_APPORT_TO_WHICH_TOWN,Which town will you Apport Arcane to?,你要以秘法傳送前往哪個城鎮？
 AUTOMAP_WHO_CAST_SPELL,Who will cast {0}?,誰要施展 {0}？
-AUTOMAP_SCRY_SIGHT_HINT,A caster in your party will cast Scry Sight to reveal your location on the map.,隊伍中的一名施法者將施展「天眼通」，在地圖上揭示你的所在位置。
-AUTOMAP_APPORT_ARCANE_HINT,A caster in your party will cast Apport Arcane to teleport to anywhere on any level of the current dungeon. Does not work in cities and you cannot teleport between different dungeons.,隊伍中的一名施法者將施展「祕法傳送」，傳送到當前地下城任何樓層的任何位置。無法在城鎮中使用，也無法在不同地下城之間傳送。
+AUTOMAP_SCRY_SIGHT_HINT,A caster in your party will cast Scry Sight to reveal your location on the map.,隊伍中的一名施法者將施展「探知地點」，在地圖上揭示你的所在位置。
+AUTOMAP_APPORT_ARCANE_HINT,A caster in your party will cast Apport Arcane to teleport to anywhere on any level of the current dungeon. Does not work in cities and you cannot teleport between different dungeons.,隊伍中的一名施法者將施展「秘法傳送」，傳送到當前地下城任何樓層的任何位置。無法在城鎮中使用，也無法在不同地下城之間傳送。
 AUTOMAP_CHANGE_TO_NEXT_CITY,Change to next city or dungeon map.,切換至下一個城鎮或地下城地圖。
 AUTOMAP_CHANGE_TO_PREVIOUS_CITY,Change to previous city or dungeon map.,切換至上一個城鎮或地下城地圖。
 AUTOMAP_GO_UP_LEVEL,Go up one level in current dungeon.,在當前地下城往上一層。
@@ -522,7 +522,7 @@ Stairs going down,Stairs going down,向下的階梯
 A portal going up,A portal going up,向上的傳送門
 A portal going down,A portal going down,向下的傳送門
 We encountered a trap here!,We encountered a trap here!,我們在此處觸發了陷阱！
-A magical spinner!,A magical spinner!,一個魔法迷向器！
+A magical spinner!,A magical spinner!,一個魔法旋轉機關！
 Smoke in our eyes!,Smoke in our eyes!,煙霧迷了我們的眼睛！
 Magic chains!,Magic chains!,魔法鎖鏈！
 Ignitable gas!,Ignitable gas!,可燃氣體！
@@ -535,7 +535,7 @@ Our health slowly regenerated!,Our health slowly regenerated!,我們的生命值
 Monsters lurk here!,Monsters lurk here!,此處潛伏著怪物！
 TELEPORT_TO_N_E,"Teleported to N {0}, E {1}","傳送至 N {0}, E {1}"
 TELEPORT_TO_MAP_N_E,"Teleported to {0}, N {1}, E {2}","傳送至 {0}, N {1}, E {2}"
-LOST_BEARINGS,We lost our bearings here. We should use Scry Site next time it happens.,我們在此處迷失了方向。下次發生時應使用「偵測地點」。
+LOST_BEARINGS,We lost our bearings here. We should use Scry Site next time it happens.,我們在此處迷失了方向。下次發生時應使用「探知地點」。
 CHAR_HAS_LOST_VOICE,{0} has lost their voice!,{0} 失去了聲音！
 CHAR_PLAYS_SONG_BUT_IS_PREVENTED,"{0} tries to play a song, but is prevented by a mysterious aura!",{0} 試圖演奏一首歌，但被一股神祕的力場阻止了！
 CHAR_PLAYS_SONG,{0} plays {1}.,{0} 演奏了 {1}。
@@ -547,11 +547,11 @@ SONG_SeekersBallad,Seeker's Ballad,尋覓者之歌
 SONG_SeekersBallad_DESC,"This song will produce light when exploring, and during combat it will increase the party's chance of hitting a foe with a weapon.",這首歌能在探索時產生光源，戰鬥時則能提升隊伍以武器命中敵人的機率。
 SONG_WaylandsWatch,Wayland's Watch,韋蘭德之守護
 SONG_WaylandsWatch_DESC,"This song will soothe your savage foes, making them do less damage in combat.",這首歌能安撫你兇猛的敵人，使他們在戰鬥中造成的傷害降低。
-SONG_BadhrKilnfest,Badh'r Kilnfest,Badh'r Kilnfest
+SONG_BadhrKilnfest,Badh'r Kilnfest,巴德爾窯節歌
 SONG_BadhrKilnfest_DESC,"This is an ancient Elven melody, which will heal the Bard's wounds during travelling, and heal the party's wounds during combat.",這是一首古老的精靈旋律，能在旅行時治療吟遊詩人的傷口，並在戰鬥中治療隊伍的傷勢。
 SONG_TravellersTune,Traveller's Tune,旅者之歌
 SONG_TravellersTune_DESC,"This melody makes the members of your party more dexterous and agile, and thus more difficult to hit.",這首旋律能讓你的隊伍成員更加靈巧敏捷，因此更難被擊中。
-SONG_Lucklaran,Lucklaran,Lucklaran
+SONG_Lucklaran,Lucklaran,幸運拉蘭之歌
 SONG_Lucklaran_DESC,"This song sets up a partial ""anti-magic"" field, which gives party members some increased protection against spell casting.",這首歌會建立一個部分「反魔法」力場，為隊伍成員提供額外的法術防護。
 SONG_ArchersTune,Archer's Tune,射手之歌
 SONG_ArchersTune_DESC,"Doubles the party's missile damage, and cuts the missile damage inflicted by a foe in half. Missile weapons are those weapons that are thrown or shot such as arrows, spears, and axes.",使隊伍的遠程傷害加倍，並將敵人造成的遠程傷害減半。遠程武器是指那些投擲或射出的武器，例如箭矢、長矛和飛斧。
@@ -562,7 +562,7 @@ SONG_SanctuaryScore,Sanctuary Score,庇護之曲
 SONG_SanctuaryScore_DESC_BT2,Lowers the Armor Class for all party members.,降低所有隊伍成員的防禦等級。
 SONG_MeleeMarch,Melee March,近戰進行曲
 SONG_MeleeMarch_DESC,"Increases the effectiveness of your party's melee combat, reducing damage taken and also increases the damage points inflicted on enemies.",提升隊伍近戰的效能，減少受到的傷害，並增加對敵人造成的傷害點數。
-SONG_ZanduvarCarack,Zanduvar Carack,Zanduvar Carack
+SONG_ZanduvarCarack,Zanduvar Carack,贊杜瓦爾戰歌
 SONG_ZanduvarCarack_DESC,"Protection from traps when played under normal conditions, but heals during combat.",在一般情況下演奏可防護陷阱，但在戰鬥中則會治療傷勢。
 SONG_RhymeOfDuotime,Rhyme of Duotime,雙時韻律
 SONG_RhymeOfDuotime_DESC,"Regenerates spell points at twice the normal speed when played under normal conditions, and provides extra attacks during combat.",在一般情況下演奏時，法術點數恢復速度加倍；在戰鬥中則提供額外攻擊次數。
@@ -603,7 +603,7 @@ Fight bravely,Fight bravely,英勇作戰
 Run away,Run away,逃跑
 CHAR_STUNNED_MISS_TURN,{0} is stunned and will miss this turn.,{0} 陷入暈眩，將錯過此回合。
 CHAR_HAS_BATTLE_OPTIONS,{0} has these options this battle round:\n,{0} 在此戰鬥回合中有以下選項：\n
-ATTACK_FOES_RANGE,Attack foes up to {0}',攻擊前方最多 {0} 個敵人
+ATTACK_FOES_RANGE,Attack foes up to {0}',攻擊 {0} 呎內的敵人
 Attack from shadows,Attack from shadows,從陰影中攻擊
 Attack foes,Attack foes,攻擊敵人
 Cast a spell,Cast a spell,施放法術
@@ -616,7 +616,7 @@ Party attack,Party attack,隊伍攻擊
 KICK_DEAD_MONSTERS,Kick dead monsters from the party!,將死亡怪物踢出隊伍！
 EQUIP_OR_UNEQUIP,Equip or Unequip a single item,裝備或卸下單一物品
 USE_ATTACK_COMMANDS,Use these attack commands?,要使用這些攻擊指令嗎？
-CMD_CHAR_ADVANCES,{0} advances.,{0} 升級了。
+CMD_CHAR_ADVANCES,{0} advances.,{0} 向前推進。
 PARTY_ADVANCES,The party advances!,隊伍向前推進了！
 CMD_CHAR_ATTACKS_CHAR,{0} attacks {1}.,{0} 攻擊 {1}。
 CMD_CHAR_IS_STUNNED,{0} is stunned.,{0} 陷入暈眩。
@@ -749,7 +749,7 @@ SPELL_AntiMagic,Anti-Magic,反魔法
 SPELL_AntiMagic_DESC,"Causes the ground to absorb a portion of the magical energies cast at the party, frequently allowing the members to escape all damage. Also aids in disbelieving illusions and in turning back magical fire, like a dragon's breath.",讓地面吸收一部分朝隊伍施放的魔法能量，經常能使隊員完全免於傷害。同時有助於看破幻象，以及抵擋龍息之類的魔法火焰。
 SPELL_TeleportArbo,Apport Arboria,傳送：亞柏利亞
 SPELL_TeleportArbo_DESC,Teleport the party from the Wilderness to Arboria. Must be cast at the Twilight Copse.,將隊伍從荒野傳送至亞柏利亞。必須在暮光林地施放。
-SPELL_ApportArcane,Apport Arcane,傳送：奧秘
+SPELL_ApportArcane,Apport Arcane,秘法傳送
 SPELL_ApportArcane_DESC,"Allows the party to teleport anywhere within a dungeon, except for places protected by teleportation shields.",讓隊伍能傳送到地下城內的任何地方，但受傳送護盾保護的區域除外。
 SPELL_TeleportGeli,Apport Gelidia,傳送：格利迪亞
 SPELL_TeleportGeli_DESC,Teleport the party from the Wilderness to Gelidia. Must be cast at the Cold Peak.,將隊伍從荒野傳送至格利迪亞。必須在冷峰施放。
@@ -757,11 +757,11 @@ SPELL_TeleportKine,Apport Kinestia,傳送：基內斯提亞
 SPELL_TeleportKine_DESC,Teleport to Kinestia from the Wilderness. Must be cast at the Dwarven Mines.,從荒野傳送至基內斯提亞。必須在矮人礦坑施放。
 SPELL_TeleportLuce,Apport Lucencia,傳送：盧森西亞
 SPELL_TeleportLuce_DESC,Teleport to Lucencia from the Wilderness. Must be cast at Crystal Springs.,從荒野傳送至盧森西亞。必須在晶泉施放。
-SPELL_TeleportEvil,Apport Malefia,阿波特·瑪菲亞
+SPELL_TeleportEvil,Apport Malefia,傳送：瑪菲亞
 SPELL_TeleportEvil_DESC,Teleport to Malefia from the Wilderness. Must be cast at Sulphur Springs.,從荒野傳送至瑪菲亞。必須在硫磺泉施放。
-SPELL_TeleportAece,Apport Tarmitia,阿波特·塔米提亞
+SPELL_TeleportAece,Apport Tarmitia,傳送：塔米提亞
 SPELL_TeleportAece_DESC,Teleport the party from the Wilderness to Tarmitia. Must be cast at the Vale of Warriors.,將隊伍從荒野傳送至塔米提亞。必須在戰士谷施放。
-SPELL_TeleportOluk,Apport Tenebrosia,阿波特·泰尼布羅西亞
+SPELL_TeleportOluk,Apport Tenebrosia,傳送：泰尼布羅西亞
 SPELL_TeleportOluk_DESC,Return to the Wilderness to Tenebrosia. Must be cast at Shadow Rock.,從荒野返回泰尼布羅西亞。必須在暗影岩施放。
 SPELL_ArcFire,Arc Fire,弧火
 SPELL_ArcFire_DESC,"A fan of blue flames will shoot from the caster's fingers, doing {0}-{1} points of damage to a select opponent, times caster's level.",一道藍色火焰扇從施法者指尖射出，對選定目標造成{0}-{1}點傷害，乘以施法者等級。
@@ -934,18 +934,18 @@ SPELL_QuickFix,Quick Fix,快速修復
 SPELL_QuickFix_DESC,"Regenerates 8 hit points for a character, up to the character's maximum hit point level.",為一名角色恢復 8 點生命值，最高恢復至該角色的生命值上限。
 SPELL_TeleportObra,Reditus Arboria,回歸亞柏利亞
 SPELL_TeleportObra_DESC,Return to the Wilderness from Arboria.,從亞柏利亞返回荒野。
-SPELL_TeleportIleg,Reditus Gelidia,回歸吉利迪亞
-SPELL_TeleportIleg_DESC,Return from Gelidia to the Wilderness.,從吉利迪亞返回荒野。
+SPELL_TeleportIleg,Reditus Gelidia,回歸格利迪亞
+SPELL_TeleportIleg_DESC,Return from Gelidia to the Wilderness.,從格利迪亞返回荒野。
 SPELL_TeleportEnik,Reditus Kinestia,回歸基內斯提亞
 SPELL_TeleportEnik_DESC,Return from Kinestia to the Wilderness.,從基內斯提亞返回荒野。
 SPELL_TeleportEcul,Reditus Lucencia,回歸盧森西亞
 SPELL_TeleportEcul_DESC,Return the party from Lucencia to the Wilderness.,將隊伍從盧森西亞返回荒野。
-SPELL_TeleportLive,Reditus Malefia,Reditus Malefia
-SPELL_TeleportLive_DESC,Return from Malefia to the Wilderness.,從Malefia返回荒野。
-SPELL_TeleportEcea,Reditus Tarmitia,Reditus Tarmitia
+SPELL_TeleportLive,Reditus Malefia,回歸瑪菲亞
+SPELL_TeleportLive_DESC,Return from Malefia to the Wilderness.,從瑪菲亞返回荒野。
+SPELL_TeleportEcea,Reditus Tarmitia,回歸塔米提亞
 SPELL_TeleportEcea_DESC,Return the party from Tarmitia to the Wilderness.,將隊伍從Tarmitia送回荒野。
-SPELL_TeleportKulo,Reditus Tenebrosia,Reditus Tenebrosia
-SPELL_TeleportKulo_DESC,Return to the Wilderness from Tenebrosia.,從Tenebrosia返回荒野。
+SPELL_TeleportKulo,Reditus Tenebrosia,回歸泰尼布羅西亞
+SPELL_TeleportKulo_DESC,Return to the Wilderness from Tenebrosia.,從泰尼布羅西亞返回荒野。
 SPELL_Regeneration,Regeneration,再生術
 SPELL_Regeneration_DESC,A health spell that revives all the hit points for one lucky member of the party.,一種恢復法術，能為隊伍中一名幸運成員恢復所有生命值。
 SPELL_RepelDead,Repel Dead,驅退亡靈
@@ -954,11 +954,11 @@ SPELL_Restoration,Restoration,復原術
 SPELL_Restoration_DESC,Makes all wounds disappear as your entire party is reforged into unflawed bodies. Also cures poisoning and insanity.,讓所有傷口消失，使整支隊伍重塑為完美無瑕之軀。同時也能治療中毒與瘋狂狀態。
 SPELL_Rimefang,Rimefang,霜鋒術
 SPELL_Rimefang_DESC,"Rakes enemies with shards of ice, inflicting 50 to 200 points of damage.",以冰晶碎片掃向敵人，造成50到200點傷害。
-SPELL_RoscoesAlert,Roscoe's Alert,Roscoe的警覺術
+SPELL_RoscoesAlert,Roscoe's Alert,羅斯柯的警覺術
 SPELL_RoscoesAlert_DESC,Reveals to the party where the anti-magic areas are.,向隊伍揭示反魔法區域的位置。
-SPELL_Steelight,Sabhar's Steelight Spell,Sabhar的鋼光術
+SPELL_Steelight,Sabhar's Steelight Spell,薩巴爾的鋼光術
 SPELL_Steelight_DESC,"Causes all metal near the party to glow with magical light, illuminating the surrounding area.",使隊伍附近所有金屬散發魔法光芒，照亮周圍區域。
-SPELL_Stonelight,Sabhar's Stonelight Spell,Sabhar的石光術
+SPELL_Stonelight,Sabhar's Stonelight Spell,薩巴爾的石光術
 SPELL_Stonelight_DESC,"Makes all stone and earth within range of the party glow with magical light, revealing even secret doors.",使隊伍範圍內的所有石頭與大地散發魔法光芒，甚至能顯露隱藏門扉。
 SPELL_SafetySpell,Safety Spell,安全法術
 SPELL_SafetySpell_DESC,"Teleports your entire party to the Adventurers' Guild, minus all gold. Use this spell only in dire emergencies.",將整支隊伍傳送至冒險者公會，但會失去所有金幣。僅在緊急危難時使用此法術。
@@ -1302,7 +1302,7 @@ SCRIPTSTRING_0231,"""Be gone with you!""",「滾開！」
 SCRIPTSTRING_0232,"""Answer this riddle to pass:\n\nOnce man alive\nNow living death\nIt drinketh blood\nN' stealeth breath""\n\n",「回答這道謎題才能通過：\n\n曾為活人\n今為活死\n飲人鮮血\n奪人氣息」\n\n
 SCRIPTSTRING_0233,VAMPIRE,VAMPIRE
 SCRIPTSTRING_0234,LICH,LICH
-SCRIPTSTRING_0235,VAMPYRE,VAMPIRE
+SCRIPTSTRING_0235,VAMPYRE,VAMPYRE
 SCRIPTSTRING_0236,"He frowns at you, ""Wrong, do you want to try again?""\n\n",他對你皺眉，「錯了，你想再試一次嗎？」\n\n
 SCRIPTSTRING_0237,"""Pass at your leisure,"" the Master Sorcerer says.",「請隨意通過，」大術士說道。
 SCRIPTSTRING_0238,"""Time to try out my new spells, ON YOU!"" You see",「該來試試我的新法術了，就拿你開刀！」你看見
@@ -1634,7 +1634,7 @@ SCRIPTSTRING_0561,You stand in the entry to an ancient crypt. A passage leads in
 SCRIPTSTRING_0562,Take the passage,走這條通道
 SCRIPTSTRING_0563,Statue,雕像
 SCRIPTSTRING_0564,"A statue comes to life before you, and says:\n\n""Name this crypt to enter it.""",一座雕像在你面前活了過來，說道：\n\n「說出這座墓穴的名字才能進入。」
-SCRIPTSTRING_0565,GREY,灰色
+SCRIPTSTRING_0565,GREY,GREY
 SCRIPTSTRING_0566,"""Wrong!""",「錯了！」
 SCRIPTSTRING_0567,"A statue comes to life before you and gestures towards the entrance of the Grey Crypt.\n\n""The crypt awaits...""",一座雕像在你面前活了起來，並朝著灰色墓穴的入口比劃手勢。\n\n「墓穴在等著你……」
 SCRIPTSTRING_0568,Saradon's Corpse,薩拉頓的屍體
@@ -1768,10 +1768,10 @@ SCRIPTSTRING_0694,Strange Mage,怪異法師
 SCRIPTSTRING_0695,A mage standing by a large stone.,一名法師站在一塊巨石旁。
 SCRIPTSTRING_0696,"A mage, standing by a large stone, blocks your way. He says:\n\n""Tell me two things you knuckleheads, to split the stone.""\n\n",一名法師站在一塊巨石旁，擋住了你的去路。他說：\n\n「告訴我兩個詞，你們這群笨蛋，才能劈開這石頭。」\n\n
 SCRIPTSTRING_0697,What is the first word?,第一個詞是什麼？
-SCRIPTSTRING_0698,Freeze,凍結
+SCRIPTSTRING_0698,Freeze,Freeze
 SCRIPTSTRING_0699,FREEZE\n\n,凍結\n\n
 SCRIPTSTRING_0700,And what is the second word?,那第二個詞是什麼？
-SCRIPTSTRING_0701,PLEASE,請稍候
+SCRIPTSTRING_0701,PLEASE,PLEASE
 SCRIPTSTRING_0702,FREEZE\nPLEASE,凍結\n請稍候
 SCRIPTSTRING_0703,"The mage makes a gesture and with a great cracking sound, the stone splits revealing a dark passage...",法師做出一個手勢，伴隨著巨大的碎裂聲，石頭裂開，露出一條黑暗的通道……
 SCRIPTSTRING_0704,Large Stone,巨石
@@ -1816,7 +1816,7 @@ SCRIPTSTRING_0742,There are stairs leading down into the Maze of Dread.,有階�
 SCRIPTSTRING_0743,\n\nYou can:,\n\n你可以：
 SCRIPTSTRING_0744,Take the stairs,走下階梯
 SCRIPTSTRING_0745,"A magic mouth appears and says:\n\n""Where steel is bright and blood runs red...\nWalk down the stairs to the maze of...""",一個魔法之口出現並說道：\n\n「鋼鐵閃耀之處，鮮血染紅之地……\n走下階梯，前往迷宮……」
-SCRIPTSTRING_0746,DREAD,恐懼
+SCRIPTSTRING_0746,DREAD,DREAD
 SCRIPTSTRING_0747,Dark Domain,黑暗領域
 SCRIPTSTRING_0748,"A magic mouth on the wall shouts:\n\n""Turn back, adventurers - you are not the first and won't be the last to attempt to save the Princess!""",牆上的魔法之口大喊：\n\n「回去吧，冒險者——你們既不是第一個，也不會是最後一個試圖拯救公主的人！」
 SCRIPTSTRING_0749,"A magic mouth on the wall says:\n\n""Well, you've certainly lived up to my expectations... I'm sure the King will be most pleased with a dead princess...""",牆上的魔法之口說道：\n\n「哼，你們果然沒讓我失望……我相信國王看到死掉的公主一定會非常『滿意』……」
@@ -1838,7 +1838,7 @@ SCRIPTSTRING_0764,One level down.\nMap wall and door.\nLook toward the corners.\
 SCRIPTSTRING_0765,"A voice whispers:\n\n""Ask the wise one of THE TOMBS.""",一個聲音低語道：\n\n「去問『墓穴』中的智者。」
 SCRIPTSTRING_0766,Something odd!,有古怪！
 SCRIPTSTRING_0767,"A magic mouth on the wall speaks:\n\n""Speak the word to pass by:""",牆上的魔法嘴開口說話：\n\n「說出通關密語：」
-SCRIPTSTRING_0768,PASS,通行
+SCRIPTSTRING_0768,PASS,PASS
 SCRIPTSTRING_0769,"""Correct!""",「正確！」
 SCRIPTSTRING_0770,"""You may pass.""",「你可以通過了。」
 SCRIPTSTRING_0771,"A magic mouth on the wall speaks:\n\n""Look at the spells of the Sorcerous kind; Who's the Master of the Mind?""",牆上的魔法之口說道：\n\n「且看術士法術之奧妙；誰才是心靈之主宰？」
@@ -1888,7 +1888,7 @@ SCRIPTSTRING_0814,"Scratchings on the wall read:\n\nHe was told to burn, and in 
 SCRIPTSTRING_0815,"Scratchings on the wall read:\n\nThe great T had, at the end of things, to beg, with a kind word.",牆上的刻痕寫著：\n\n偉大的 T 在一切終結之時，必須以溫言懇求。
 SCRIPTSTRING_0816,"Scratchings on the wall read:\n\nThe strange mage wants two words: What Tr. did, in answer to the paradox, and what word he said at the end of things.",牆上的刻痕寫著：\n\n那位怪異的法師想要兩個詞：關於悖論，崔做了什麼作為回應，以及他在萬物終結時說了什麼話。
 SCRIPTSTRING_0817,"An old man (doing a fireball trick) wearing a garment of pure gold says:\n\n""The Name of it is the staff of:""",一位穿著純金長袍的老人（正在表演火球術）說道：\n\n「它的名字是法杖之名：」
-SCRIPTSTRING_0818,OLD,古老
+SCRIPTSTRING_0818,OLD,OLD
 SCRIPTSTRING_0819,"""Wrong,"" he says and vanishes.",「錯了，」他說完便消失了。
 SCRIPTSTRING_0820,"""Correct. I will say this then: Go to the Sage, in the wilderness, and ask him of FANSKAR.\nHe will charge you a price, but the information will be valuable.""\n\nHe suddenly disappears...",「正確。那麼我就告訴你這個：去荒野中找那位賢者，向他詢問 FANSKAR。\n他會向你索取代價，但這情報將會很有價值。」\n\n他突然消失了……
 SCRIPTSTRING_0821,"""You again... You know the name of the staff. I shall let you pass.""",「又是你……你知道那柄法杖的名字。我就讓你過去吧。」
@@ -2063,24 +2063,24 @@ SCRIPTSTRING_0989,On the wall is etched:\n\nFor seven and eight reverse tiny and
 SCRIPTSTRING_0990,On the wall you see:\n\nNumber 9 likes his favorite wine.,牆上你看到：\n\n數字九喜愛他最愛的葡萄酒。
 SCRIPTSTRING_0991,"On the wall is written:\n\nThe last, you see, is number ten; they cannot be called manly men.",牆上寫著：\n\n最後一個，你看，是第十個；他們不能被稱為有男子氣概的人。
 SCRIPTSTRING_0992,"""Speak the ten in sequence and find the Death Snare:""",「依序說出這十個，就能找到死亡陷阱：」
-SCRIPTSTRING_0993,Water,水
-SCRIPTSTRING_0994,Lie,謊言
+SCRIPTSTRING_0993,Water,Water
+SCRIPTSTRING_0994,Lie,Lie
 SCRIPTSTRING_0995,Water\nLie,水\n謊言
-SCRIPTSTRING_0996,Slave,奴隸
+SCRIPTSTRING_0996,Slave,Slave
 SCRIPTSTRING_0997,Water\nLie\nSlave,水\n謊言\n奴隸
-SCRIPTSTRING_0998,Gold,黃金
+SCRIPTSTRING_0998,Gold,Gold
 SCRIPTSTRING_0999,Water\nLie\nSlave\nGold,水\n謊言\n奴隸\n黃金
-SCRIPTSTRING_1000,Hate,憎恨
+SCRIPTSTRING_1000,Hate,Hate
 SCRIPTSTRING_1001,Water\nLie\nSlave\nGold\nHate,水\n謊言\n奴隸\n黃金\n憎恨
-SCRIPTSTRING_1002,Rooster,公雞
+SCRIPTSTRING_1002,Rooster,Rooster
 SCRIPTSTRING_1003,Water\nLie\nSlave\nGold\nHate\nRooster,水\n謊言\n奴隸\n黃金\n憎恨\n公雞
-SCRIPTSTRING_1004,Large,巨大
+SCRIPTSTRING_1004,Large,Large
 SCRIPTSTRING_1005,Water\nLie\nSlave\nGold\nHate\nRooster\nLarge,水\n謊言\n奴隸\n黃金\n憎恨\n公雞\n巨大
-SCRIPTSTRING_1006,Early,早期
+SCRIPTSTRING_1006,Early,Early
 SCRIPTSTRING_1007,Water\nLie\nSlave\nGold\nHate\nRooster\nLarge\nEarly,水\n謊言\n奴隸\n黃金\n憎恨\n公雞\n巨大\n早期
-SCRIPTSTRING_1008,Bard,吟遊詩人
+SCRIPTSTRING_1008,Bard,Bard
 SCRIPTSTRING_1009,Water\nLie\nSlave\nGold\nHate\nRooster\nLarge\nEarly\nBard,水\n謊言\n奴隸\n黃金\n憎恨\n公雞\n巨大\n早期\n吟遊詩人
-SCRIPTSTRING_1010,Women,女人
+SCRIPTSTRING_1010,Women,Women
 SCRIPTSTRING_1011,Water\nLie\nSlave\nGold\nHate\nRooster\nLarge\nEarly\nBard\nWomen,水\n謊言\n奴隸\n黃金\n憎恨\n公雞\n巨大\n早期\n吟遊詩人\n女人
 SCRIPTSTRING_1012,"""You're being teleported...""",「你正在被傳送……」
 SCRIPTSTRING_1013,"""You have already spoken the ten in sequence. The Death Snare awaits.""",「你已經依序說出了那十個詞。死亡陷阱正等著你。」
@@ -2104,7 +2104,7 @@ SCRIPTSTRING_1027,On the wall is written:\n\nAs yellow as the great one's bellow
 SCRIPTSTRING_1028,"You stand in a 10' x 10' room on level 2, with three buttons on the wall.\n\nYou can:",你站在第2層一個10呎x10呎的房間裡，牆上有三個按鈕。\n\n你可以：
 SCRIPTSTRING_1029,Riddler,謎語人
 SCRIPTSTRING_1030,"A man appears in a puff of smoke, and speaks to you:\n\n""Blue, red, green, brown, black, white, yellow; Colors cast in the artist's pot, name the false while canst be caught...""",一陣煙霧中出現一名男子，對你說道：\n\n「藍、紅、綠、棕、黑、白、黃；藝術家調色盤中的色彩，說出虛假者，趁你被逮到之前…」
-SCRIPTSTRING_1031,Der,德爾
+SCRIPTSTRING_1031,Der,Der
 SCRIPTSTRING_1032,"""Sorry!"" He mumbles, and then disappears.",「抱歉！」他咕噥了一聲，然後消失了。
 SCRIPTSTRING_1033,"""Correct!"" He exclaims.",「正確！」他驚呼道。
 SCRIPTSTRING_1034,The Riddler suddenly disappears.,謎語人突然消失了。
@@ -2135,7 +2135,7 @@ SCRIPTSTRING_1058,"A man appears before you, saying:\n\n""I am the Master Alchem
 SCRIPTSTRING_1059,A Master Alchemist gave out a 'Vial'.,一位煉金大師給出了一個「小瓶」。
 SCRIPTSTRING_1060,"A voice says:\n\n""Keep the faith, kid.""",一個聲音說道：\n\n「保持信念，小子。」
 SCRIPTSTRING_1061,"A magic mouth on the wall speaks to you saying this:\n\n""Say to me the value of rote actions.""",牆上的一個魔法之口對你說道：\n\n「告訴我，機械式行動的價值何在。」
-SCRIPTSTRING_1062,ENDURABLE,可持久
+SCRIPTSTRING_1062,ENDURABLE,ENDURABLE
 SCRIPTSTRING_1063,"""You are an endurable bunch after all...""",「你們這群人還真能撐啊……」
 SCRIPTSTRING_1064,"""Sorry!"" it says.\n""I'm thirsty,"" whines the mouth.",「抱歉！」它說道。\n「我好渴。」那張嘴哀怨地說。
 SCRIPTSTRING_1065,"""\nSorry!"" it says.\n\nIt takes a vial from the party.\n\n""Get me another!"" it screams.",「\n抱歉！」它說道。\n\n它從隊伍中拿走了一瓶藥水。\n\n「再給我拿一瓶來！」它尖叫道。
@@ -2155,13 +2155,13 @@ SCRIPTSTRING_1078,Oscon's Fort,奧斯康堡壘
 SCRIPTSTRING_1079,"A magic mouth says:\n\n""The fortress of Oscon challenges all who brave its chambers. But its tripwires are treacherous; if you should hit one, and the message TRIPWIRE! appears;",魔法之口說道：\n\n「奧斯康的堡壘向所有膽敢踏入其廳室之人發出挑戰。但此處的絆線陷阱極為險惡；若你不慎觸發，螢幕上將出現『絆線！』的訊息；
 SCRIPTSTRING_1080,"You have but scant moments to continue through the passage you are in, or you will die. Turning back at that point will ensure your deaths -- you must head forward...\n\nGood luck.""",你只有極短的時間繼續穿過當前所在的通道，否則必死無疑。此時回頭只會確保你的滅亡——你必須向前邁進……\n\n祝你好運。」
 SCRIPTSTRING_1081,"A magic mouth on the wall speaks to you saying this:\nPits of ....""",牆上的魔法之口對你說道：\n「深坑……」
-SCRIPTSTRING_1082,Fire,火焰
+SCRIPTSTRING_1082,Fire,Fire
 SCRIPTSTRING_1083,"""The land of ...""",「這片土地……」
 SCRIPTSTRING_1084,"A magic mouth on the wall speaks to you saying this:\n""Pits of Fire.""\n""The land of .....""",牆上的魔法之口對你說道：\n「火焰深坑。」\n「這片土地……」
 SCRIPTSTRING_1085,Krill,Krill
 SCRIPTSTRING_1086,"""Sword of ...""",「……之劍」
 SCRIPTSTRING_1087,"A magic mouth on the wall speaks to you saying this:\n""Pits of Fire.""\n""The land of Krill.""\n""Sword of .......""",牆上的魔法之口對你說道：\n「火焰深坑。」\n「Krill 之地。」\n「……之劍。」
-SCRIPTSTRING_1088,Silence,寂靜
+SCRIPTSTRING_1088,Silence,Silence
 SCRIPTSTRING_1089,"""... and the word is still...""",「……而話語依然靜止……」
 SCRIPTSTRING_1090,"A magic mouth on the wall speaks to you saying this:\n""Pits of Fire.""\n""The land of Krill.""\n""Sword of Silence.""\n""And the word is still.""",牆上的一個魔法之口對你說道：\n「火焰深坑。」\n「克瑞爾之地。」\n「寂靜之劍。」\n「而話語依然靜止。」
 SCRIPTSTRING_1091,"A magic mouth on the wall speaks to you saying this:\n""Pits of Fire.""\n""The land of Krill.""\n""Sword of Silence.""\n""The word remains still.""",牆上的一個魔法之口對你說道：\n「火焰深坑。」\n「克瑞爾之地。」\n「寂靜之劍。」\n「話語依然靜止不動。」
@@ -2199,7 +2199,7 @@ SCRIPTSTRING_1122,"A magic mouth appears and says:\n\n""Sword or mace or axe or 
 SCRIPTSTRING_1123,TRIPWIRE!,絆索！
 SCRIPTSTRING_1124,OSCON'S FUNHOUSE,奧斯康的歡樂屋
 SCRIPTSTRING_1125,"A magic mouth on the wall speaks to you saying this:\n""Say it to ascend:""",牆上的魔法嘴對你說道：\n「說出此語以登高：」
-SCRIPTSTRING_1126,STILL,靜止
+SCRIPTSTRING_1126,STILL,STILL
 SCRIPTSTRING_1127,"""Correct. Your way is assured.""",「正確。你的前路已獲確保。」
 SCRIPTSTRING_1128,"""The word remains... Your way is assured, yet again.""",「話語猶存……你的道路再次獲得確保。」
 SCRIPTSTRING_1129,You hear a faint but familiar sound in the near distance.,你聽到近處傳來微弱但熟悉的聲音。
@@ -2220,12 +2220,12 @@ SCRIPTSTRING_1143,There is a strange statue here.\n\nYou can:,這裡有一座奇
 SCRIPTSTRING_1144,Say his name,說出他的名字
 SCRIPTSTRING_1145,Walk away,轉身離開
 SCRIPTSTRING_1146,What is it?,這是什麼？
-SCRIPTSTRING_1147,Rock,岩石
+SCRIPTSTRING_1147,Rock,Rock
 SCRIPTSTRING_1148,Your party is full.,你的隊伍已滿。
 SCRIPTSTRING_1149,Who do you wish to get rid of?,你想趕走誰？
 SCRIPTSTRING_1150,Cancel,取消
-SCRIPTSTRING_1151,SCISSOR,剪刀
-SCRIPTSTRING_1152,PAPER,布
+SCRIPTSTRING_1151,SCISSOR,SCISSOR
+SCRIPTSTRING_1152,PAPER,PAPER
 SCRIPTSTRING_1153,"A magic mouth on the wall speaks to you saying this:\n\n""That which flame can defeat can win over the one which leads to life. Your travels converge on this or death. Time's a wasting...""",牆上的魔法嘴對你說道：\n\n「凡火焰能擊敗之物，便能勝過那引領生命之物。你的旅程在此匯聚，或生或死。時不我予…」
 SCRIPTSTRING_1154,"A magic mouth on the wall speaks to you saying this:\n\n""Not yet, mortals. Until the 3 of paradox fill the top of your ranks, ye must return...""",牆上的魔法嘴對你說道：\n\n「時機未到，凡人。直到三位悖論者填滿你隊伍的頂層，你們必須返回…」
 SCRIPTSTRING_1155,"A voice says:\n\n""Lucky ones, and yet I'll crush the life from you! Your pain is my strength, and your despair my laughter...""",一個聲音說道：\n\n「幸運兒，但我仍會將你們的生命碾碎！你們的痛苦是我的力量，你們的絕望是我的笑聲…」
@@ -2277,7 +2277,7 @@ SCRIPTSTRING_1200,"There are stairs here, going up.\nDo you wish to take them?",
 SCRIPTSTRING_1201,Yes,是
 SCRIPTSTRING_1202,No,否
 SCRIPTSTRING_1203,"A mage stands in this chamber, tossing a fiery sphere. He snarls at you, saying:\n\n""Okay, scumbags, tell me what the plan is, or you're going nowhere.""",一名法師佇立於此室中，手中拋擲著一顆火球。他對你咆哮道：\n\n「好了，人渣們，告訴我計畫是什麼，否則你們哪兒也別想去。」
-SCRIPTSTRING_1204,Near,附近
+SCRIPTSTRING_1204,Near,Near
 SCRIPTSTRING_1205,"""You blew it, turkeys!""",「你們搞砸了，蠢貨們！」
 SCRIPTSTRING_1206,"""Okay, you know it. Now get out of here.""",「好了，你們知道了。現在給我滾出去。」
 SCRIPTSTRING_1207,"The mage tossing a fiery sphere, still stands in this chamber.\n\n""The scumbags return? Surely you can't have forgotten the plan. Get out of here.""",那名拋擲火球的法師仍站在此室中。\n\n「人渣們又回來了？你們肯定沒忘記計畫吧。滾出去。」
@@ -2330,7 +2330,7 @@ SCRIPTSTRING_1253,"A voice whispers:\n\n""The calm are always the ones who shine
 SCRIPTSTRING_1254,"A voice whispers:\n\n""A calm head lets you see true change...""",一個聲音低語：\n\n「冷靜的頭腦，方能看清真正的變化……」
 SCRIPTSTRING_1255,"A voice whispers:\n\n""Seems like you could use some bling.""",一個聲音低語：\n\n「看來你需要一些閃亮的玩意兒。」
 SCRIPTSTRING_1256,"A magic mouth on the wall speaks to you saying this:\n\n""The ancient scribe had said it all: name to where went evil's call.""",牆上的一個魔法之口對你說道：\n\n「古代抄寫員早已道盡一切：說出邪惡呼喚所至之處的名字。」
-SCRIPTSTRING_1257,GALE,蓋爾
+SCRIPTSTRING_1257,GALE,GALE
 SCRIPTSTRING_1258,"""Wrong, bud."" he says.",「錯啦，老兄。」他說道。
 SCRIPTSTRING_1259,"""Correct!""\n\n",「正確！」\n\n
 SCRIPTSTRING_1260,Found 'The Ring'.,找到了「戒指」。
@@ -2342,7 +2342,7 @@ SCRIPTSTRING_1265,"""Past shuttered door and fractured glass, the Dark one calle
 SCRIPTSTRING_1266,"""As storm fists scored his broken back, and steel whirled in his bloody hand, the Bold one screamed and then, alack, his sword became as brittle as sand.""",「當暴風之拳擊碎他的脊背，鋼鐵在他血手中旋轉，勇者尖嘯，唉，他的劍碎如沙塵。」
 SCRIPTSTRING_1267,"""The one of pure and solid creed - was gone and bent to evil's task. Until by good he shall be freed his name is all I truly ask:""",「那純粹堅定之人——已墮落屈服於邪惡之務。直到善行將他解放，我唯一所求的是其名：」
 SCRIPTSTRING_1268,A Magic Mouth that tells a rather long story.,一個會講述相當長故事的魔法之嘴。
-SCRIPTSTRING_1269,ZEN MASTER,禪宗大師
+SCRIPTSTRING_1269,ZEN MASTER,ZEN MASTER
 SCRIPTSTRING_1270,"""Correct.""",「正確。」
 SCRIPTSTRING_1271,Your party is full...,你的隊伍已滿……
 SCRIPTSTRING_1272,"""Curses! I'll see you soon, foolish ones!""\n\n""Seek me at the hut of the Sage, and meet your destiny.""",「可惡！我們很快就會再見面，愚蠢的傢伙們！」\n\n「到賢者小屋來找我吧，迎接你的命運。」
@@ -3232,7 +3232,7 @@ BESTIARY_ONE_KILL_LEFT,Need 1 more kill to unlock this information.,還需要再
 BESTIARY_MORE_KILLS_LEFT,Need {0} more kills to unlock this information.,還需要再擊殺 {0} 次才能解鎖此資訊。
 ITEM_Acorn,Acorn,橡實
 ITEM_Adamant Bracers,Adamant Bracers,精金護腕
-ITEM_Adamant Chain,Adamant Chain,精金鎖鏈
+ITEM_Adamant Chain,Adamant Chain,精金鎖甲
 ITEM_Adamant Dagger,Adamant Dagger,精金匕首
 ITEM_Adamant Gloves,Adamant Gloves,精金手套
 ITEM_Adamant Helm,Adamant Helm,精金頭盔
@@ -3350,7 +3350,7 @@ ITEM_Heal Harp,Heal Harp,治癒豎琴
 ITEM_Heartseeker,Heartseeker,尋心者
 ITEM_Helm,Helm,頭盔
 ITEM_Helm of Justice,Helm of Justice,正義頭盔
-ITEM_Herb Figure,Herb Figurine,藥草雕像
+ITEM_Herb Figure,Herb Figurine,赫伯雕像
 ITEM_Holy Avenger,Holy Avenger,神聖復仇者
 ITEM_Holy Handgrenade,Holy Handgrenade,神聖手榴彈
 ITEM_Holy Missile,Holy Missile,神聖飛彈
@@ -3431,7 +3431,7 @@ ITEM_Pureblade,Pureblade,純淨之刃
 ITEM_Purple Heart,Purple Heart,紫心勳章
 ITEM_Rainbow Rose,Rainbow Rose,彩虹玫瑰
 ITEM_Red Rose,Red Rose,紅玫瑰
-ITEM_Red's Stiletto,Red's Stiletto,紅色的細劍
+ITEM_Red's Stiletto,Red's Stiletto,雷德的細劍
 ITEM_Right Key,Right Key,右鑰匙
 ITEM_Ring of Power,Ring of Power,力量戒指
 ITEM_Ring of Return,Ring of Return,歸返戒指
@@ -3532,7 +3532,7 @@ ITEM_Wand Segment 7,Wand Segment 7,魔杖片段 7
 ITEM_War Axe,War Axe,戰斧
 ITEM_War Staff,War Staff,戰爭法杖
 ITEM_WardStone,WardStone,守護石
-ITEM_Wargloves,Wargloves,戰術手套
+ITEM_Wargloves,Wargloves,戰鬥護手
 ITEM_Water,Water,水
 ITEM_Water of Life,Water of Life,生命之水
 ITEM_Werra's Shield,Werra's Shield,維拉的盾牌
@@ -3603,7 +3603,7 @@ PORTRAIT_Air Giant,Air Giant,空氣巨人
 PORTRAIT_Hobgoblin,Hobgoblin,熊地精
 PORTRAIT_Guard,Guard,守衛
 PORTRAIT_Guard Bald,Guard Bald,禿頭守衛
-PORTRAIT_Gnome Warrior,Gnome Warrior,地精戰士
+PORTRAIT_Gnome Warrior,Gnome Warrior,地侏戰士
 PORTRAIT_Shade Giant,Shade Giant,幽影巨人
 PORTRAIT_Warrior,Warrior,戰士
 PORTRAIT_Undead Thief,Undead Thief,亡靈盜賊
@@ -3706,13 +3706,13 @@ BT1_Fire Elemental_SINGULAR,Fire Elemental,火元素
 BT1_Fire Elemental_PLURAL,Fire Elementals,火元素群
 BT1_Fire Giant_SINGULAR,Fire Giant,火焰巨人
 BT1_Fire Giant_PLURAL,Fire Giants,火焰巨人群
-BT1_Fred_SINGULAR,Fred,Fred
+BT1_Fred_SINGULAR,Fred,佛瑞德
 BT1_Fred_PLURAL,Freds,Fred群
 BT1_Ghost_SINGULAR,Ghost,幽靈
 BT1_Ghost_PLURAL,Ghosts,幽靈群
 BT1_Ghoul_SINGULAR,Ghoul,食屍鬼
 BT1_Ghoul_PLURAL,Ghouls,食屍鬼群
-BT1_Gimp_SINGULAR,Gimp,Gimp
+BT1_Gimp_SINGULAR,Gimp,金普
 BT1_Gimp_PLURAL,Gimps,Gimp群
 BT1_Gnome_SINGULAR,Gnome,地侏
 BT1_Gnome_PLURAL,Gnomes,地侏群
@@ -4026,7 +4026,7 @@ BT2_Bonzai_SINGULAR,Bonzai,盆栽
 BT2_Bonzai_PLURAL,Bonzais,盆栽群
 BT2_Bosco Giant_SINGULAR,Bosco Giant,Bosco巨人
 BT2_Bosco Giant_PLURAL,Bosco Giants,Bosco巨人群
-BT2_Bradakus_SINGULAR,Bradakus,Bradakus
+BT2_Bradakus_SINGULAR,Bradakus,布拉達庫斯
 BT2_Bradakus_PLURAL,Bradakuses,Bradakus群
 BT2_Braggart_SINGULAR,Braggart,吹牛者
 BT2_Braggart_PLURAL,Braggarts,吹牛者群
@@ -4151,9 +4151,9 @@ BT2_Devil Dog_PLURAL,Devil Dogs,魔犬
 BT2_Devourer_SINGULAR,Devourer,吞噬者
 BT2_Devourer_PLURAL,Devourers,吞噬者
 BT2_Dexter_SINGULAR,Dexter,德克斯特
-BT2_Dexter_PLURAL,Dexter,Dexter
-BT2_Dezer Mage_SINGULAR,Dezer Mage,Dezer Mage
-BT2_Dezer Mage_PLURAL,Dezer Mages,Dezer Mages
+BT2_Dexter_PLURAL,Dexter,德克斯特
+BT2_Dezer Mage_SINGULAR,Dezer Mage,迪澤法師
+BT2_Dezer Mage_PLURAL,Dezer Mages,迪澤法師群
 BT2_Diamond Dog_SINGULAR,Diamond Dog,鑽石犬
 BT2_Diamond Dog_PLURAL,Diamond Dogs,鑽石犬群
 BT2_Dick The Brick_SINGULAR,Dick The Brick,磚頭迪克
@@ -4166,8 +4166,8 @@ BT2_Doppleganger1_SINGULAR,Crafty Doppelganger,狡猾分身怪
 BT2_Doppleganger1_PLURAL,Crafty Doppelgangers,狡猾分身怪群
 BT2_Doppleganger2_SINGULAR,Shady Doppelganger,陰影分身怪
 BT2_Doppleganger2_PLURAL,Shady Doppelgangers,陰影分身怪群
-BT2_Drach_SINGULAR,Drach,Drach
-BT2_Drach_PLURAL,Drachs,Drachs
+BT2_Drach_SINGULAR,Drach,德拉赫
+BT2_Drach_PLURAL,Drachs,德拉赫群
 BT2_Drain Dragon_SINGULAR,Drain Dragon,吸取龍
 BT2_Drain Dragon_PLURAL,Drain Dragons,吸取龍群
 BT2_Dread Giant_SINGULAR,Dread Giant,恐懼巨人
@@ -4178,8 +4178,8 @@ BT2_Dreadnought1_SINGULAR,Crazed Dreadnought,瘋狂無畏戰艦
 BT2_Dreadnought1_PLURAL,Crazed Dreadnoughts,瘋狂無畏戰艦群
 BT2_Dream Mage_SINGULAR,Dream Mage,夢魘法師
 BT2_Dream Mage_PLURAL,Dream Mages,夢魘法師群
-BT2_Dren_SINGULAR,Dren,Dren
-BT2_Dren_PLURAL,Drens,Drens
+BT2_Dren_SINGULAR,Dren,德倫
+BT2_Dren_PLURAL,Drens,德倫群
 BT2_Druid_SINGULAR,Druid,德魯伊
 BT2_Druid_PLURAL,Druids,德魯伊
 BT2_Dust Dragon_SINGULAR,Dust Dragon,塵龍
@@ -4211,7 +4211,7 @@ BT2_Evil Mage_PLURAL,Evil Mages,邪惡法師群
 BT2_Extramage_SINGULAR,Extramage,超維法師
 BT2_Extramage_PLURAL,Extramage,超維法師
 BT2_Fanskar_SINGULAR,Fanskar,凡斯卡
-BT2_Fanskar_PLURAL,Fanskar,Fanskar
+BT2_Fanskar_PLURAL,Fanskar,凡斯卡
 BT2_Far Archer_SINGULAR,Far Archer,遠程弓箭手
 BT2_Far Archer_PLURAL,Far Archers,遠程弓箭手群
 BT2_Far Archer1_SINGULAR,Journeyman Far Archer,熟練遠程弓箭手
@@ -4272,8 +4272,8 @@ BT2_Fred The Dop_SINGULAR,Fred The Dop,呆子弗雷德
 BT2_Fred The Dop_PLURAL,Fred The Dop,呆子弗雷德
 BT2_Fright_SINGULAR,Fright,驚懼怪
 BT2_Fright_PLURAL,Frights,驚駭
-BT2_Gandravalk_SINGULAR,Gandravalk,Gandravalk
-BT2_Gandravalk_PLURAL,Gandravalk,Gandravalk
+BT2_Gandravalk_SINGULAR,Gandravalk,甘德拉瓦爾克
+BT2_Gandravalk_PLURAL,Gandravalk,甘德拉瓦爾克
 BT2_Gard Dragon_SINGULAR,Gard Dragon,花園巨龍
 BT2_Gard Dragon_PLURAL,Gard Dragons,花園巨龍群
 BT2_Garslayer_SINGULAR,Garslayer,屠魚者
@@ -4300,7 +4300,7 @@ BT2_Golem_SINGULAR,Golem,魔像
 BT2_Golem_PLURAL,Golem,魔像
 BT2_Gore Ghost_SINGULAR,Gore Ghost,血污幽靈
 BT2_Gore Ghost_PLURAL,Gore Ghosts,血污幽靈群
-BT2_Gozman_SINGULAR,Gozman,Gozman
+BT2_Gozman_SINGULAR,Gozman,戈茲曼
 BT2_Gozman_PLURAL,Gozmen,哥茲曼
 BT2_Graphnar Lord_SINGULAR,Graphnar Lord,格拉夫納領主
 BT2_Graphnar Lord_PLURAL,Graphnar Lord,格拉夫納領主
@@ -4392,8 +4392,8 @@ BT2_King Giant_SINGULAR,King Giant,巨人王
 BT2_King Giant_PLURAL,King Giants,巨人王群
 BT2_King Of Clubs_SINGULAR,King Of Clubs,梅花王
 BT2_King Of Clubs_PLURAL,King Of Clubs,梅花王
-BT2_Kinstral_SINGULAR,Kinstral,Kinstral
-BT2_Kinstral_PLURAL,Kinstrals,Kinstrals
+BT2_Kinstral_SINGULAR,Kinstral,金斯特拉爾
+BT2_Kinstral_PLURAL,Kinstrals,金斯特拉爾群
 BT2_Knave Of Swords_SINGULAR,Knave Of Swords,劍侍從
 BT2_Knave Of Swords_PLURAL,Knave Of Swords,劍侍從
 BT2_Kner Drone_SINGULAR,Kner Drone,Kner 無人機
@@ -4408,22 +4408,22 @@ BT2_Kobold1_SINGULAR,Mammoth Kobold,巨型狗頭人
 BT2_Kobold1_PLURAL,Mammoth Kobolds,巨型狗頭人群
 BT2_Krae Dragon_SINGULAR,Krae Dragon,Krae 龍
 BT2_Krae Dragon_PLURAL,Krae Dragons,Krae 龍群
-BT2_Krakatoa_SINGULAR,Krakatoa,Krakatoa
-BT2_Krakatoa_PLURAL,Krakatoa,Krakatoa
+BT2_Krakatoa_SINGULAR,Krakatoa,喀拉喀托
+BT2_Krakatoa_PLURAL,Krakatoa,喀拉喀托
 BT2_Kringle Brother_SINGULAR,Kringle Brother,Kringle 兄弟
 BT2_Kringle Brother_PLURAL,Kringle Brothers,Kringle 兄弟們
 BT2_Kryll Mage_SINGULAR,Kryll Mage,Kryll 法師
 BT2_Kryll Mage_PLURAL,Kryll Mages,Kryll 法師們
-BT2_Kwi Chang_SINGULAR,Kwi Chang,Kwi Chang
-BT2_Kwi Chang_PLURAL,Kwi Chang,Kwi Chang
+BT2_Kwi Chang_SINGULAR,Kwi Chang,桂昌
+BT2_Kwi Chang_PLURAL,Kwi Chang,桂昌
 BT2_Kwon Dragon_SINGULAR,Kwon Dragon,Kwon 龍
 BT2_Kwon Dragon_PLURAL,Kwon Dragons,Kwon 龍群
-BT2_Lagoth Zanta_SINGULAR,Lagoth Zanta,Lagoth Zanta
-BT2_Lagoth Zanta_PLURAL,Lagoth Zanta,Lagoth Zanta
+BT2_Lagoth Zanta_SINGULAR,Lagoth Zanta,拉戈斯·贊塔
+BT2_Lagoth Zanta_PLURAL,Lagoth Zanta,拉戈斯·贊塔
 BT2_Land Titan_SINGULAR,Land Titan,陸行泰坦
 BT2_Land Titan_PLURAL,Land Titans,陸地泰坦
-BT2_Larry_SINGULAR,Larry,Larry
-BT2_Larry_PLURAL,Larry,Larry
+BT2_Larry_SINGULAR,Larry,賴瑞
+BT2_Larry_PLURAL,Larry,賴瑞
 BT2_Last Destroyer_SINGULAR,Last Destroyer,終末毀滅者
 BT2_Last Destroyer_PLURAL,Last Destroyer,終末毀滅者
 BT2_Leaper_SINGULAR,Leaper,跳躍者
@@ -4572,8 +4572,8 @@ BT2_Orc_SINGULAR,Orc,半獸人
 BT2_Orc_PLURAL,Orcs,半獸人們
 BT2_Orc Warrior_SINGULAR,Orc Warrior,半獸人戰士
 BT2_Orc Warrior_PLURAL,Orc Warriors,獸人戰士
-BT2_Oscon_SINGULAR,Oscon,Oscon
-BT2_Oscon_PLURAL,Oscon,Oscon
+BT2_Oscon_SINGULAR,Oscon,奧斯康
+BT2_Oscon_PLURAL,Oscon,奧斯康
 BT2_PAPER_SINGULAR,PAPER,紙張
 BT2_PAPER_PLURAL,PAPER,紙張
 BT2_Pet Dragon_SINGULAR,Pet Dragon,寵物龍
@@ -4632,10 +4632,10 @@ BT2_Sahar Guard_SINGULAR,Sahar Guard,薩哈爾衛兵
 BT2_Sahar Guard_PLURAL,Sahar Guards,薩哈爾衛兵群
 BT2_Samurai_SINGULAR,Samurai,武士
 BT2_Samurai_PLURAL,Samurai,武士
-BT2_Sancrilar_SINGULAR,Sancrilar,Sancrilar
-BT2_Sancrilar_PLURAL,Sancrilars,Sancrilars
-BT2_Sargon_SINGULAR,Sargon,Sargon
-BT2_Sargon_PLURAL,Sargon,Sargon
+BT2_Sancrilar_SINGULAR,Sancrilar,桑克里拉爾
+BT2_Sancrilar_PLURAL,Sancrilars,桑克里拉爾群
+BT2_Sargon_SINGULAR,Sargon,薩爾貢
+BT2_Sargon_PLURAL,Sargon,薩爾貢
 BT2_Sauron_SINGULAR,Corrupt Wizard,墮落巫師
 BT2_Sauron_PLURAL,Corrupt Wizard,墮落巫師
 BT2_Scalord_SINGULAR,Scalord,海龍兵
@@ -5111,17 +5111,17 @@ BT3_Crazy Eddie_PLURAL,Crazy Eddies,瘋狂艾迪群
 BT3_Cursed Nuisance_SINGULAR,Cursed Nuisance,受詛咒的麻煩精
 BT3_Cursed Nuisance_PLURAL,Cursed Nuisances,受詛咒的麻煩精群
 BT3_Cyanis_SINGULAR,Cyanis,賽亞尼斯
-BT3_Cyanis_PLURAL,Cyanis,Cyanis
+BT3_Cyanis_PLURAL,Cyanis,賽亞尼斯
 BT3_Cyborg Squid_SINGULAR,Cyborg Squid,生化烏賊
 BT3_Cyborg Squid_PLURAL,Cyborg Squids,生化烏賊群
-BT3_Daemongar_SINGULAR,Daemongar,Daemongar
-BT3_Daemongar_PLURAL,Daemongari,Daemongari
-BT3_Daemongari_SINGULAR,Daemongari,Daemongari
-BT3_Daemongari_PLURAL,Daemongaris,Daemongaris
+BT3_Daemongar_SINGULAR,Daemongar,惡魔加爾
+BT3_Daemongar_PLURAL,Daemongari,惡魔加爾群
+BT3_Daemongari_SINGULAR,Daemongari,惡魔加里
+BT3_Daemongari_PLURAL,Daemongaris,惡魔加里群
 BT3_Daemongari Lord_SINGULAR,Daemongari Lord,Daemongari 領主
 BT3_Daemongari Lord_PLURAL,Daemongari Lord,Daemongari 領主
-BT3_Daemonscion_SINGULAR,Daemonscion,Daemonscion
-BT3_Daemonscion_PLURAL,Daemonscions,Daemonscions
+BT3_Daemonscion_SINGULAR,Daemonscion,惡魔之嗣
+BT3_Daemonscion_PLURAL,Daemonscions,惡魔之嗣群
 BT3_Dark Gnome_SINGULAR,Dark Gnome,黑暗地精
 BT3_Dark Gnome_PLURAL,Dark Gnomes,黑暗地精群
 BT3_Dark Guard_SINGULAR,Dark Guard,黑暗衛兵
@@ -5471,21 +5471,21 @@ BT3_Kringle Cuz_PLURAL,Kringle Cuz's,克林格爾·卡茲群
 BT3_Kura-okami_SINGULAR,Kura-okami,暗神
 BT3_Kura-okami_PLURAL,Kura-okamis,暗神群
 BT3_Kura-yama-tsumi_SINGULAR,Kura-yama-tsumi,暗山神
-BT3_Kura-yama-tsumi_PLURAL,Kura-yama-tsumi,Kura-yama-tsumi
-BT3_La Machine_SINGULAR,La Machine,La Machine
-BT3_La Machine_PLURAL,La Machines,La Machines
+BT3_Kura-yama-tsumi_PLURAL,Kura-yama-tsumi,暗山津見
+BT3_La Machine_SINGULAR,La Machine,機械怪
+BT3_La Machine_PLURAL,La Machines,機械怪群
 BT3_Lamprey_SINGULAR,Lamprey,七鰓鰻
 BT3_Lamprey_PLURAL,Lampreys,七鰓鰻群
 BT3_Land Reaver_SINGULAR,Land Reaver,掠地者
 BT3_Land Reaver_PLURAL,Land Reavers,掠地者群
 BT3_Legionnaire_SINGULAR,Legionnaire,軍團兵
 BT3_Legionnaire_PLURAL,Legionnaires,軍團兵群
-BT3_Lestat_SINGULAR,Lestat,Lestat
-BT3_Lestat_PLURAL,Lestat,Lestat
-BT3_Lochlich_SINGULAR,Lochlich,Lochlich
-BT3_Lochlich_PLURAL,Lochliches,Lochliches
-BT3_Lorini_SINGULAR,Lorini,Lorini
-BT3_Lorini_PLURAL,Lorini,Lorini
+BT3_Lestat_SINGULAR,Lestat,萊斯特
+BT3_Lestat_PLURAL,Lestat,萊斯特
+BT3_Lochlich_SINGULAR,Lochlich,洛克巫妖
+BT3_Lochlich_PLURAL,Lochliches,洛克巫妖群
+BT3_Lorini_SINGULAR,Lorini,洛里尼
+BT3_Lorini_PLURAL,Lorini,洛里尼
 BT3_Low-life_SINGULAR,Low-life,賤民
 BT3_Low-life_PLURAL,Low-lifes,賤民群
 BT3_Mad Eye1_SINGULAR,Mad Eye,邪眼
@@ -6070,14 +6070,14 @@ Summoned_Wolf_SINGULAR,Wolf,狼
 Summoned_Wolf_PLURAL,Wolves,狼群
 Summoned_Bulldozer_SINGULAR,Bulldozer,推土機
 Summoned_Bulldozer_PLURAL,Bulldozers,推土機群
-Summoned_Blast Dragon_SINGULAR,Blast Dragon,爆破龍
+Summoned_Blast Dragon_SINGULAR,Blast Dragon,爆裂龍
 Summoned_Blast Dragon_PLURAL,Blast Dragons,爆裂龍
 Summoned_Storm Giant_SINGULAR,Storm Giant,風暴巨人
 Summoned_Storm Giant_PLURAL,Storm Giants,風暴巨人
 Summoned_Golem_SINGULAR,Golem,魔像
 Summoned_Golem_PLURAL,Golems,魔像
-Summoned_Herb_SINGULAR,Herb,藥草
-Summoned_Herb_PLURAL,Herbs,藥草
+Summoned_Herb_SINGULAR,Herb,赫伯
+Summoned_Herb_PLURAL,Herbs,赫伯
 Summoned_Lich_SINGULAR,Lich,巫妖
 Summoned_Lich_PLURAL,Liches,巫妖
 Summoned_Master Wizard_SINGULAR,Master Wizard,大師巫師
@@ -6100,8 +6100,8 @@ Summoned_Vanquisher_SINGULAR,Vanquisher,征服者
 Summoned_Vanquisher_PLURAL,Vanquishers,征服者
 Summoned_Familiar_SINGULAR,Familiar,魔寵
 Summoned_Familiar_PLURAL,Familiars,魔寵
-Summoned_Black Death_SINGULAR,Black Death,黑死病
-Summoned_Black Death_PLURAL,Black Deaths,黑死
+Summoned_Black Death_SINGULAR,Black Death,黑死魔
+Summoned_Black Death_PLURAL,Black Deaths,黑死魔
 Summoned_One-eyed Angra_SINGULAR,One-eyed Angra,獨眼安格拉
 Summoned_One-eyed Angra_PLURAL,One-eyed Angras,獨眼安格拉群
 Summoned_Black Slayer_SINGULAR,Black Slayer,黑色殺手
@@ -6532,7 +6532,7 @@ GUILD_PARTY_FULL,Your party is full. Try removing some members before you add a 
 GUILD_ROSTER_EMPTY,The roster of heroes is empty. So sad...\n\nYou should go and create some new characters right away!,英雄名冊空空如也。真是令人傷心……\n\n你應該立刻去創建一些新角色！
 GUILD_NOBODY_IN_PARTY,"There is nobody in your party, and so you cannot remove a member. Have a good day!",你的隊伍中沒有人，因此無法移除成員。祝你有美好的一天！
 GUILD_DELETE_CONFIRM,Did you mean to delete everyone in the heroes roster? Because they are all gone... forever!,你確定要刪除英雄名冊中的所有角色嗎？因為他們將全部消失……永遠消失！
-GUILD_PARTY_NOT_WORTH_SAVING,That's not a party worth saving!,這支隊伍根本不值得拯救！
+GUILD_PARTY_NOT_WORTH_SAVING,That's not a party worth saving!,這支隊伍不值得儲存！
 GUILD_NEED_PARTY_FOR_WILDERNESS,You need some active party members before you can enter the wilderness!,你必須先有活躍的隊伍成員，才能進入荒野！
 GUILD_NEED_PARTY_FOR_CITY,You need some active party members before you can enter the city!,你必須先有活躍的隊伍成員，才能進入城市！
 GUILD_ADD_MEMBER_TO_PARTY,Add member to your party\n,將成員加入你的隊伍\n
@@ -6720,7 +6720,7 @@ ROSCOES_CHAR_NEEDS_REST,{0} has some definite spell point problems. It will cost
 ROSCOES_YES_RECHARGE,"""Yes, I want the recharge.""",「是的，我要充能。」
 ROSCOES_NO_RECHARGE,"""No, maybe later.""",「不，也許下次吧。」
 ROSCOES_NO_CHAR_HAS_MONEY,"""I am sorry, but no character has enough gold to pay!""",「抱歉，沒有任何角色有足夠的金幣可以支付！」
-ROSCOES_ENERGIZES_CHAR,Roscoes re-energizes {0}.,Roscoes 為 {0} 重新充能。
+ROSCOES_ENERGIZES_CHAR,Roscoes re-energizes {0}.,羅斯柯為 {0} 重新充能。
 ROSCOES_MAGES_NEED_RECHARGE,Your mages do indeed have need of my spell point recharge service. My price is {0} gold.,你的法師們確實需要我的法術點數充能服務。我的價格是 {0} 金幣。
 ROSCOES_COME_AGAIN_WITH_GOLD,Come back when you can afford my services.,等你付得起我的服務費時再回來吧。
 ROSCOES_YES_RECHARGE_ALL,"""Yes, recharge all my mages.""",「是的，為我所有法師充能。」
@@ -6995,9 +6995,9 @@ SETTINGS_FULLSCREEN_TOOLTIP,Toggles Fullscreen. Fullscreen maximises the game wi
 SETTINGS_SSAO_TOOLTIP,Toggles SSAO. SSAO (Screen Space Ambient Occlusion) creates advanced lighting effects for each point and how exposed it is to ambient lighting. Turning SSAO off may improve performance.,切換SSAO。SSAO（螢幕空間環境光遮蔽）能為每個點及其受環境光照射的程度建立進階光影效果。關閉SSAO可提升效能。
 SETTINGS_SHADOWS_TOOLTIP,Toggles Shadows. Cast shadows from sunlight or moonlight.,切換陰影。投射來自陽光或月光的陰影。
 SETTINGS_BLOOM_TOOLTIP,"Toggles Bloom. Bloom produces edges of light extending from the borders of bright areas, making lights brighter than what they actually appear.",切換泛光效果。泛光效果會讓明亮區域的邊緣產生光暈，使光線比實際看起來更亮。
-SETTINGS_GRASS_TOOLTIP,Toggles Grass. Grass is nature's carpet.,切雜草。雜草是大自然的地毯。
+SETTINGS_GRASS_TOOLTIP,Toggles Grass. Grass is nature's carpet.,切換草地顯示。草地是大自然的地毯。
 SETTINGS_GAMMA_TOOLTIP,Adjusts in game brightness levels.,調整遊戲內的亮度等級。
-SETTINGS_TEXTSCROLLSPEED_TOOLTIP,"Text scroll speed changes the speed that scroll text in combat gets presented and shifted up. Scroll speed can also be adjusted by its <l=""MAN_COMBAT_COMMANDS"",""shortcut keys""/>.","文字捲動速度會改變戰鬥中文字捲動與上移的速度。捲動速度也可透過其<l=""MAN_COMBAT_COMMANDS"",""shortcut keys""/>調整。"
+SETTINGS_TEXTSCROLLSPEED_TOOLTIP,"Text scroll speed changes the speed that scroll text in combat gets presented and shifted up. Scroll speed can also be adjusted by its <l=""MAN_COMBAT_COMMANDS"",""shortcut keys""/>.","文字捲動速度會改變戰鬥中文字捲動與上移的速度。捲動速度也可透過其<l=""MAN_COMBAT_COMMANDS"",""快捷鍵""/>調整。"
 SETTINGS_MINIMAPALPHA_TOOLTIP,"Minimap alpha controls the visibility of the minimap in the <l=""MAN_3D_GAME_VIEW"",""3D game view""/>.","小地圖透明度控制<l=""MAN_3D_GAME_VIEW"",""3D game view""/>中小地圖的可見度。"
 CREDITS_COPYRIGHT,"© 2019 inXile entertainment. All rights reserved.
 
@@ -7049,15 +7049,15 @@ Damage Dealt:,Damage Dealt:,造成傷害：
 Items Sold:,Items Sold:,售出物品：
 Disarmed Chests:,Disarmed Chests:,解除陷阱寶箱：
 Ranged Attacks:,Ranged Attacks:,遠程攻擊：
-Blackjack Wins:,BlackJack Wins:,黑傑克勝利次數：
+Blackjack Wins:,BlackJack Wins:,二十一點勝場：
 Steps:,Steps:,步數：
-Battles Run:,Battles Run:,戰鬥次數：
+Battles Run:,Battles Run:,逃跑次數：
 Spells Cast:,Spells Cast:,施法次數：
 Damage Taken:,Damage Taken:,承受傷害：
 Items Identified:,Items Identified:,鑑定物品：
 Disarmed Traps:,Disarmed Traps:,解除陷阱：
 Levels Attained:,Levels Attained:,升級次數：
-Black Jack Loses:,BlackJack Losses:,二十一點輸局：
+Black Jack Loses:,BlackJack Losses:,二十一點敗場：
 Turns:,Turns:,回合數：
 Monsters Killed:,Monsters Killed:,擊殺怪物：
 Points Used:,Points Used:,使用點數：
@@ -7139,21 +7139,21 @@ The main game screen consists of 3 main sections. Each serving different but spe
 
 </line-height><size=50%><pos=11.5f%><sprite=35/></pos></pos><pos=15%><sprite=37/></pos><pos=20%><sprite=38/></pos><pos=25.5f%><sprite=39/></pos><pos=30f%><sprite=40/></pos><pos=34f%><sprite=42/></pos></size><line-height=105%>
 
-</line-height><size=80%><pos=40f%>@#AC#</pos><pos=55.5f%><color=#141414>@#HP#</color></pos><pos=78f%>@#SP#</pos><pos=95.5f%>@#CL#</pos>
+</line-height><size=80%><pos=35f%>@#AC#</pos><pos=48f%><color=#141414>@#HP#</color></pos><pos=65f%>@#SP#</pos><pos=84f%>@#CL#</pos>
 
-XTAGX42<sprite=55/>43XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=40f%>-10</pos><pos=53f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=75f%></pos><pos=95f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=36f%>-10</pos><pos=47f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=65f%></pos><pos=84f%>@#WA#</pos>
 
-XTAGX58</pos>59XTAGX<pos=2.5f%>@#El Cid#</pos><pos=40f%>-8</pos><pos=53f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=75f%></pos><pos=95f%>@#PA#</pos>
+<pos=0f%>2</pos><pos=3f%>@#El Cid#</pos><pos=36f%>-8</pos><pos=47f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=65f%></pos><pos=84f%>@#PA#</pos>
 
-XTAGX74<pos=47.5f%>75XTAGX<pos=2.5f%>@#Markus#</pos><pos=40f%>-4</pos><pos=53f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=75f%></pos><pos=95f%>@#BA#</pos>
+<pos=0f%>3</pos><pos=3f%>@#Markus#</pos><pos=36f%>-4</pos><pos=47f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=65f%></pos><pos=84f%>@#BA#</pos>
 
-XTAGX90<sprite=56/>91XTAGX<pos=2.5f%>@#Sir Grady#</pos><pos=40f%>-5</pos><pos=53f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=75f%></pos><pos=95f%>@#RO#</pos>
+<pos=0f%>4</pos><pos=3f%>@#Sir Grady#</pos><pos=36f%>-5</pos><pos=47f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=65f%></pos><pos=84f%>@#RO#</pos>
 
-XTAGX106</pos>107XTAGX<pos=2.5f%>@#Merlin#</pos><pos=40f%>-1</pos><pos=53f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=75f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=95f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=36f%>-1</pos><pos=47f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=65f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=84f%>@#CO#</pos>
 
-XTAGX126<line-height=1150%>127XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX130</pos>131XTAGX<pos=53f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=75f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=95f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=3f%>@#Omar#</pos><pos=36.5f%>2</pos><pos=47f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=65f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=84f%>@#MA#</pos>
 
-XTAGX146</line-height>147XTAGX</size>
+<pos=0f%>7</pos></size>
 
 主遊戲畫面由三個主要區塊構成。每個區塊各自服務不同但特定的用途。
 
@@ -7271,11 +7271,11 @@ This ribbon in the top right holds the buttons for actions -<line-height=130%>
 
 <color=@#SubHeading#><b>3D 視野</b></color>
 
-位於畫面中央，由大石塊框住，這是顯示隊伍正在探索的 3D 世界的視窗。所有角色、非玩家角色客串以及視覺效果都會出現在此視窗中。滑鼠游標可在這個視窗內使用，以 <l=""MAN_MOVEMENT"",""move""/> 隊伍。
+位於畫面中央，由大石塊框住，這是顯示隊伍正在探索的 3D 世界的視窗。所有角色、非玩家角色客串以及視覺效果都會出現在此視窗中。滑鼠游標可在這個視窗內使用，以 <l=""MAN_MOVEMENT"",""移動""/> 隊伍。
 
 <color=@#SubHeading#><b>魔法偵測骷髏</b></color>
 
-位於石框頂部中央的是 <l=""MAN_MAGIC_DETECTION_SKULL"",""skull""/>。它會根據偵測到的魔法改變外觀。它有助於追蹤對隊伍有益或有害的重要資訊。
+位於石框頂部中央的是 <l=""MAN_MAGIC_DETECTION_SKULL"",""偵測骷髏""/>。它會根據偵測到的魔法改變外觀。它有助於追蹤對隊伍有益或有害的重要資訊。
 
 <color=@#SubHeading#><b>金幣與庫存</b></color>
 
@@ -7287,7 +7287,7 @@ This ribbon in the top right holds the buttons for actions -<line-height=130%>
 
 <color=@#SubHeading#><b>小地圖</b></color>
 
-小地圖位於 3D 視野的右下角（<l=""MAN_ACTIONS"",""when active""/>）。小地圖是一張協助導航的小型地圖，類似於日記中的地圖。小地圖和玩家的方位會根據當前啟用的法術和效果而改變。
+小地圖位於 3D 視野的右下角（<l=""MAN_ACTIONS"",""啟用時""/>）。小地圖是一張協助導航的小型地圖，類似於日記中的地圖。小地圖和玩家的方位會根據當前啟用的法術和效果而改變。
 
 <color=@#SubHeading#><b>左側功能列動作按鈕</b></color>
 
@@ -7413,27 +7413,27 @@ Party slots and party slot numbers, all party members and their names, party mem
 
 Hovering the mouse cursor over any magical effect icon display a tooltip that details the source and the time remaining on the effect.","隊伍狀態包含了關於隊伍的所有資訊，其中包括：
 
-隊伍欄位與隊伍欄位編號、所有隊伍成員及其姓名、隊伍成員的 <l=""MAN_ARMOR_CLASS"",@#AC#/>、<l=""MAN_HIT_POINTS"",@#HP#/>、<l=""MAN_SPELL_POINTS"",@#SP#/>、<l=""MAN_CLASS"",@#class#/>、<l=""MAN_CHARACTER_CONDITIONS"",""conditions""/> 以及任何生效中的魔法效果。
+隊伍欄位與隊伍欄位編號、所有隊伍成員及其姓名、隊伍成員的 <l=""MAN_ARMOR_CLASS"",@#AC#/>、<l=""MAN_HIT_POINTS"",@#HP#/>、<l=""MAN_SPELL_POINTS"",@#SP#/>、<l=""MAN_CLASS"",@#class#/>、<l=""MAN_CHARACTER_CONDITIONS"",""狀態""/> 以及任何生效中的魔法效果。
 
 <pos=15%><sprite=35/></pos></pos><pos=23%><sprite=37/></pos><pos=33%><sprite=38/></pos><pos=44%><sprite=39/></pos><pos=53%><sprite=40/></pos><pos=62%><sprite=42/></pos>
 
 <line-height=200%>
 
-</line-height><pos=40f%>@#AC#</pos><pos=55.5f%><color=#141414>@#HP#</color></pos><pos=78f%>@#SP#</pos><pos=95.5f%>@#CL#</pos>
+</line-height><pos=35f%>@#AC#</pos><pos=48f%><color=#141414>@#HP#</color></pos><pos=65f%>@#SP#</pos><pos=84f%>@#CL#</pos>
 
-XTAGX36<l=""MAN_HIT_POINTS"",@#HP#/>37XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=40f%>-10</pos><pos=53f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=75f%></pos><pos=95f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=36f%>-10</pos><pos=47f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=65f%></pos><pos=84f%>@#WA#</pos>
 
-XTAGX52<l=""MAN_SPELL_POINTS"",@#SP#/>53XTAGX<pos=2.5f%>@#El Cid#</pos><pos=40f%>-8</pos><pos=53f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=75f%></pos><pos=95f%>@#PA#</pos>
+<pos=0f%>2</pos><pos=3f%>@#El Cid#</pos><pos=36f%>-8</pos><pos=47f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=65f%></pos><pos=84f%>@#PA#</pos>
 
-XTAGX68<l=""MAN_CLASS"",@#class#/>69XTAGX<pos=2.5f%>@#Markus#</pos><pos=40f%>-4</pos><pos=53f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=75f%></pos><pos=95f%>@#BA#</pos>
+<pos=0f%>3</pos><pos=3f%>@#Markus#</pos><pos=36f%>-4</pos><pos=47f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=65f%></pos><pos=84f%>@#BA#</pos>
 
-XTAGX84<l=""MAN_CHARACTER_CONDITIONS"",""conditions""/>85XTAGX<pos=2.5f%>@#Sir Grady#</pos><pos=40f%>-5</pos><pos=53f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=75f%></pos><pos=95f%>@#RO#</pos>
+<pos=0f%>4</pos><pos=3f%>@#Sir Grady#</pos><pos=36f%>-5</pos><pos=47f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=65f%></pos><pos=84f%>@#RO#</pos>
 
-XTAGX100<pos=15%>101XTAGX<pos=2.5f%>@#Merlin#</pos><pos=40f%>-1</pos><pos=53f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=75f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=95f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=36f%>-1</pos><pos=47f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=65f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=84f%>@#CO#</pos>
 
-XTAGX120<sprite=35/>121XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX124<l=""MAN_SPELL_POINTS"",@#SP#/>125XTAGX<pos=53f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=75f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=95f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=3f%>@#Omar#</pos><pos=36.5f%>2</pos><pos=47f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=65f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=84f%>@#MA#</pos>
 
-XTAGX140</pos>141XTAGX
+<pos=0f%>7</pos>
 
 
 
@@ -7667,7 +7667,7 @@ MAN_ACTIONS_TEXT,"Clicking a character name plate in <l=""MAN_PARTY_STATUS"",""p
 
 <line-height=130%><sprite=24/> @#BUTTON_ToggleJournal#.
 
-</line-height><indent=1.2f%>Opens the journal.</indent>","在 <l=""MAN_PARTY_STATUS"",""party status""/> 中點擊角色名牌，或按下 (<b>XTAGX2<b>3XTAGX</b> - <b><color=@#InteractionCommand#>7</color></b>) 可在 <l=""MAN_SCROLL"",""scroll""/> 中開啟角色資訊。<line-height=130%>
+</line-height><indent=1.2f%>Opens the journal.</indent>","在 <l=""MAN_PARTY_STATUS"",""隊伍狀態""/> 中點擊角色名牌，或按下 (<b><color=@#InteractionCommand#>1</color></b> - <b><color=@#InteractionCommand#>7</color></b>) 可在 <l=""MAN_SCROLL"",""卷軸""/> 中開啟角色資訊。<line-height=130%>
 
 </line-height><sprite=10/>  <b><color=@#InteractionCommand#>F10</color></b> - 開啟選單。
 
@@ -7703,7 +7703,7 @@ MAN_ACTIONS_TEXT,"Clicking a character name plate in <l=""MAN_PARTY_STATUS"",""p
 
 <line-height=130%><sprite=16/> @#BUTTON_CastSpell#。
 
-</line-height><indent=1.2f%>從選定的法師施展法術。也可按下魔法使用者的隊伍欄位編號 (<b>XTAGX52<b>53XTAGX</b> - <b>XTAGX56</color>57XTAGX</b>) 鍵，或點擊隊伍狀態中魔法使用者的名字並按下 (<b><color=@#InteractionCommand#>S</color></b>) 來開啟法術列表。</indent>
+</line-height><indent=1.2f%>從選定的法師施展法術。也可按下魔法使用者的隊伍欄位編號 (<b><color=@#InteractionCommand#>1</color></b> - <b><color=@#InteractionCommand#>7</color></b>) 鍵，或點擊隊伍狀態中魔法使用者的名字並按下 (<b><color=@#InteractionCommand#>S</color></b>) 來開啟法術列表。</indent>
 
 
 
@@ -7739,7 +7739,7 @@ MAN_ACTIONS_TEXT,"Clicking a character name plate in <l=""MAN_PARTY_STATUS"",""p
 
 <line-height=130%><sprite=22/> @#BUTTON_PartyOrder#。
 
-</line-height><indent=1.2f%>設定新的隊伍順序 (<b>XTAGX98<b>99XTAGX</b> - <b>XTAGX102</color>103XTAGX</b>)。也可透過在隊伍狀態中拖放角色名稱來完成。</size></indent>
+</line-height><indent=1.2f%>設定新的隊伍順序 (<b><color=@#InteractionCommand#>1</color></b> - <b><color=@#InteractionCommand#>7</color></b>)。也可透過在隊伍狀態中拖放角色名稱來完成。</size></indent>
 
 
 
@@ -7789,33 +7789,33 @@ MAN_COMBAT_COMMANDS_TEXT,"During battle, the actions and options characters can 
 
 <sprite=26/> - increase message scrolling rate.
 
-<sprite=27/> - decrease message scrolling rate.","戰鬥期間，角色可採取的動作與選項會顯示在 <l=""MAN_SCROLL"",""scroll""/> 中。
+<sprite=27/> - decrease message scrolling rate.","戰鬥期間，角色可採取的動作與選項會顯示在 <l=""MAN_SCROLL"",""卷軸""/> 中。
 
 
 
-<color=@#SubHeading#>@#向前推進#</color> - 讓隊伍靠近最近的敵人群組。
+<color=@#SubHeading#>@#Advance ahead#</color> - 讓隊伍靠近最近的敵人群組。
 
-<color=@#SubHeading#>@#勇敢戰鬥#</color> - 進入戰鬥。
+<color=@#SubHeading#>@#Fight bravely#</color> - 進入戰鬥。
 
-<color=@#SubHeading#>@#逃跑#</color> - 嘗試安全逃離戰鬥，無需交戰。
+<color=@#SubHeading#>@#Run away#</color> - 嘗試安全逃離戰鬥，無需交戰。
 
 
 
-<color=@#SubHeading#>@#攻擊#</color> - 對10呎內前4組怪物進行物理攻擊。
+<color=@#SubHeading#>@#Attack#</color> - 對10呎內前4組怪物進行物理攻擊。
 
-<color=@#SubHeading#>@#防禦#</color> - 此回合不行動，降低被擊中機率。
+<color=@#SubHeading#>@#Defend#</color> - 此回合不行動，降低被擊中機率。
 
-<color=@#SubHeading#>@#吟遊詩人之歌#</color> - 演奏吟遊詩人之歌以影響隊伍或敵人群組。
+<color=@#SubHeading#>@#Bard song#</color> - 演奏吟遊詩人之歌以影響隊伍或敵人群組。
 
-<color=@#SubHeading#>@#躲入陰影#</color> - 嘗試躲藏以避開戰鬥。若成功，在接下來的戰鬥回合中不會成為攻擊目標。
+<color=@#SubHeading#>@#Hide in the shadows#</color> - 嘗試躲藏以避開戰鬥。若成功，在接下來的戰鬥回合中不會成為攻擊目標。
 
-<color=@#SubHeading#>@#施展法術#</color> - 對敵人或隊伍施展法術。
+<color=@#SubHeading#>@#Cast a spell#</color> - 對敵人或隊伍施展法術。
 
-<color=@#SubHeading#>@#使用已裝備物品#</color> - 使用物品或當前裝備的物品。
+<color=@#SubHeading#>@#Use an equipped item#</color> - 使用物品或當前裝備的物品。
 
-<color=@#SubHeading#>@#遠程攻擊#</color> - 從遠處射擊或投擲投射物。
+<color=@#SubHeading#>@#Ranged attack#</color> - 從遠處射擊或投擲投射物。
 
-<color=@#SubHeading#>@#攻擊隊友#</color> - 攻擊隊伍中的另一名成員，包括特殊成員。
+<color=@#SubHeading#>@#Party attack#</color> - 攻擊隊伍中的另一名成員，包括特殊成員。
 
 <color=@#SubHeading#>@#EQUIP_OR_UNEQUIP#</color> - 隊伍成員將裝備或卸下單一物品。
 
@@ -7829,8 +7829,8 @@ MAN_COMBAT_COMMANDS_TEXT,"During battle, the actions and options characters can 
 MAN_CHARACTER,Character,角色
 MAN_CHARACTER_TEXT,"Characters can be created at the <b><l=""MAN_ADVENTURERS_GUILD"",""Adventurer's Guild""/></b> in the
 
-<b>Tales of the Unknown (BT1)</b>, <b>The Destiny Knight (BT2)</b>, and in the <b><l=""MAN_REFUGEE_CAMP"",""refugee camp""/></b> in the <b>Thief of Fate (BT3)</b>.","角色可在 <b><l=""MAN_ADVENTURERS_GUILD"",""Adventurer's Guild""/></b> 處創建，位於
-<b>《未知傳奇》（BT1）</b>、<b>《天命勇士》（BT2）</b>，以及在 <b><l=""MAN_REFUGEE_CAMP"",""refugee camp""/></b> 處創建，位於 <b>《命運之賊》（BT3）</b>。"
+<b>Tales of the Unknown (BT1)</b>, <b>The Destiny Knight (BT2)</b>, and in the <b><l=""MAN_REFUGEE_CAMP"",""refugee camp""/></b> in the <b>Thief of Fate (BT3)</b>.","角色可在 <b><l=""MAN_ADVENTURERS_GUILD"",""冒險者公會""/></b> 處創建，位於
+<b>《未知傳奇》（BT1）</b>、<b>《天命勇士》（BT2）</b>，以及在 <b><l=""MAN_REFUGEE_CAMP"",""難民營""/></b> 處創建，位於 <b>《命運之賊》（BT3）</b>。"
 MAN_RACE,Race,種族
 MAN_RACE_TEXT,"Humans are not the only race in the world of The Bard's Tale. There is no single best race, each has its own strengths. Some are more magically inclined, some are stronger and some are smarter. There are 7 races:
 
@@ -8204,7 +8204,7 @@ Warriors are fighters. They can use nearly every weapon there is. For every 4 le
 
 Capable of becoming a <l=""MAN_GEOMANCER""/>.","<color=@#Fighter#>戰士</color>
 
-戰士就是戰鬥者。他們幾乎能使用所有武器。每當經驗等級超過第一級後，每提升四級，戰士就會在戰鬥中獲得一次<l=""MAN_MELEE_COMBAT"",""extra attack""/>能力。
+戰士就是戰鬥者。他們幾乎能使用所有武器。每當經驗等級超過第一級後，每提升四級，戰士就會在戰鬥中獲得一次<l=""MAN_MELEE_COMBAT"",""額外攻擊""/>能力。
 
 
 可晉升為<l=""MAN_GEOMANCER""/>。"
@@ -8217,7 +8217,7 @@ Paladins are fighters who have sworn to fight all evil and uphold honor and puri
 
 Capable of becoming a <l=""MAN_GEOMANCER""/>.","<color=@#Fighter#>戰士</color>
 
-聖騎士是發誓對抗一切邪惡，並在任何地方與情況下維護榮譽與純潔的戰士。聖騎士能使用大多數武器，包括許多其他戰士無法使用的。聖騎士在高等級時會獲得<l=""MAN_MELEE_COMBAT"",""multiple attacks""/>，並且對邪惡魔法有更強的抵抗力。
+聖騎士是發誓對抗一切邪惡，並在任何地方與情況下維護榮譽與純潔的戰士。聖騎士能使用大多數武器，包括許多其他戰士無法使用的。聖騎士在高等級時會獲得<l=""MAN_MELEE_COMBAT"",""多次攻擊""/>，並且對邪惡魔法有更強的抵抗力。
 
 
 
@@ -8231,11 +8231,11 @@ Rogues are professional thieves with mediocre combat skills. However, rogues are
 
 When rogues successfully slip into the shadows to avoid combat, they advance 10 feet. If they are already cloaked in the shadows, they can continue to advance further and further. An attack from the shadows have a good chance of getting a <l=""MAN_MELEE_COMBAT"",""critical hit""/> because they are striking the monster from behind.","<color=@#Fighter#>戰士</color>
 
-盜賊是戰鬥技巧平庸的專業竊賊。然而，盜賊是潛行陰影以及搜尋<l=""MAN_CHEST_TRAPS"",""chest traps""/>並解除它們的專家。冒險隊伍中若沒有盜賊，戰利品將付出異常高昂的代價。
+盜賊是戰鬥技巧平庸的專業竊賊。然而，盜賊是潛行陰影以及搜尋<l=""MAN_CHEST_TRAPS"",""寶箱陷阱""/>並解除它們的專家。冒險隊伍中若沒有盜賊，戰利品將付出異常高昂的代價。
 
 
 
-當盜賊成功潛入陰影以避免戰鬥時，他們會前進10英尺。如果他們已隱蔽在陰影中，則可以繼續前進得更遠。從陰影發動的攻擊有很高機率造成<l=""MAN_MELEE_COMBAT"",""critical hit""/>，因為他們是從怪物背後發動襲擊。"
+當盜賊成功潛入陰影以避免戰鬥時，他們會前進10英尺。如果他們已隱蔽在陰影中，則可以繼續前進得更遠。從陰影發動的攻擊有很高機率造成<l=""MAN_MELEE_COMBAT"",""暴擊""/>，因為他們是從怪物背後發動襲擊。"
 MAN_BARD,Bard,吟遊詩人
 MAN_BARD_TEXT,"<color=@#Fighter#>Fighter</color><sprite=4/>
 
@@ -8259,7 +8259,7 @@ Capable of becoming a <l=""MAN_GEOMANCER""/>.","<color=@#Fighter#>戰士</color>
 
 
 
-大多數吟遊詩人是放棄了戰爭藝術，轉而投入<l=""MAN_BARD_SONGS"",""magical music""/>藝術的戰士。這並不代表他們忘記了如何使用戰士的武器。</width>
+大多數吟遊詩人是放棄了戰爭藝術，轉而投入<l=""MAN_BARD_SONGS"",""魔法樂曲""/>藝術的戰士。這並不代表他們忘記了如何使用戰士的武器。</width>
 
 但因為他們並非真正的戰士，吟遊詩人在戰鬥中無法獲得額外攻擊的優勢。他們的魔法如此獨特，以至於隊伍中幾乎不可能沒有吟遊詩人而存活。
 
@@ -8279,7 +8279,7 @@ The Hunter is an assassin, a mercenary, but also a ninja. The hunter can use mos
 
 Capable of becoming a <l=""MAN_GEOMANCER""/>.","<color=@#Fighter#>戰士</color>
 
-獵人是刺客、傭兵，同時也是忍者。獵人能使用大多數武器，並擁有在戰鬥中造成<l=""MAN_MELEE_COMBAT"",""critical hits""/>的能力。隨著獵人升級，增加暴擊機率的技能也會提升。
+獵人是刺客、傭兵，同時也是忍者。獵人能使用大多數武器，並擁有在戰鬥中造成<l=""MAN_MELEE_COMBAT"",""暴擊""/>的能力。隨著獵人升級，增加暴擊機率的技能也會提升。
 
 
 
@@ -8293,7 +8293,7 @@ The monk is a martial artist. An almost inhuman fighting machine trained to figh
 
 Capable of becoming a <l=""MAN_GEOMANCER""/>.","<color=@#Fighter#>戰士</color>
 
-武僧是名武術家。一個幾乎非人的戰鬥機器，受訓成不靠武器或護甲戰鬥。武僧可以使用它們，但在高等級時，尤其是不使用時表現更佳。武僧在戰鬥中表現出色，因為他們有能力進行<l=""MAN_MELEE_COMBAT"",""multiple times""/>攻擊。
+武僧是名武術家。一個幾乎非人的戰鬥機器，受訓成不靠武器或護甲戰鬥。武僧可以使用它們，但在高等級時，尤其是不使用時表現更佳。武僧在戰鬥中表現出色，因為他們有能力進行<l=""MAN_MELEE_COMBAT"",""多次""/>攻擊。
 
 
 
@@ -8315,9 +8315,9 @@ Casting spells uses <l=""MAN_SPELL_POINTS"",""spell points""/> and spells requir
 
 
 
-<b>Thief of Fate (BT3)</b> adds the - <l=""MAN_CHRONOMANCER""/> and <l=""MAN_GEOMANCER""/> classes.","法師是適合以施放<l=""MAN_SPELLS"",""spells""/>進行魔法戰鬥的職業類型。
+<b>Thief of Fate (BT3)</b> adds the - <l=""MAN_CHRONOMANCER""/> and <l=""MAN_GEOMANCER""/> classes.","法師是適合以施放<l=""MAN_SPELLS"",""法術""/>進行魔法戰鬥的職業類型。
 
-施放法術會消耗<l=""MAN_SPELL_POINTS"",""spell points""/>，且不同法術需要不同數量的法術點數。法師在達到符合資格的<l=""MAN_LEVEL"",""level""/>時，便有資格學習下一個<l=""MAN_SPELL_LEVEL"",""spell level""/>中的法術。實際學習新法術需要花費<l=""MAN_GOLD"",""gold""/>。一旦法師離開某個法師職業，就永遠無法再回到該職業。請務必在轉職前精通每個職業，才能充分發揮法師的效能。
+施放法術會消耗<l=""MAN_SPELL_POINTS"",""法術點數""/>，且不同法術需要不同數量的法術點數。法師在達到符合資格的<l=""MAN_LEVEL"",""等級""/>時，便有資格學習下一個<l=""MAN_SPELL_LEVEL"",""法術等級""/>中的法術。實際學習新法術需要花費<l=""MAN_GOLD"",""金幣""/>。一旦法師離開某個法師職業，就永遠無法再回到該職業。請務必在轉職前精通每個職業，才能充分發揮法師的效能。
 
 <b>《未知傳奇》（BT1）</b> 起始職業為：<l=""MAN_CONJURER""/>、<l=""MAN_MAGICIAN""/>、<l=""MAN_SORCERER""/>、<l=""MAN_WIZARD""/>。
 
@@ -8397,7 +8397,7 @@ Archmage's are masters of magic. They are the most powerful form of mage because
 
 Archmages possess the knowledge to cast all of the spells learnt from their previous classes.","<color=@#MagicUser#>法師</color> (<l=""MAN_ARCHMAGE_SPELLS"",""@#MAN_SPELLS#""/>)
 
-大法師是魔法的宗師。他們是最強大的法師型態，因為大法師幾乎無所不能。這些魔法宗師至少在前四個魔法職業中，每個職業都達到了<l=""MAN_SPELL_LEVEL"",""spell levels""/>以上的等級——分別是<b><l=""MAN_CONJURER""/></b>、<b><l=""MAN_MAGICIAN""/></b>、<b><l=""MAN_SORCERER""/></b>，以及<b><l=""MAN_WIZARD""/></b>。
+大法師是魔法的宗師。他們是最強大的法師型態，因為大法師幾乎無所不能。這些魔法宗師至少在前四個魔法職業中，每個職業都達到了<l=""MAN_SPELL_LEVEL"",""法術等級""/>以上的等級——分別是<b><l=""MAN_CONJURER""/></b>、<b><l=""MAN_MAGICIAN""/></b>、<b><l=""MAN_SORCERER""/></b>，以及<b><l=""MAN_WIZARD""/></b>。
 
 大法師擁有施展先前所有職業習得法術的知識。"
 MAN_CHRONOMANCER,Chronomancer,時空術士
@@ -8441,15 +8441,15 @@ It is a part of the trade off. To become a geomancer, a special location must be
 
 在所有施法者中體能最為出色的，大地術士能夠使用大多數戰士能用的武器。他們好戰的本性體現在以攻擊法術為主的法術庫中。大地術士是想要轉向魔法生活的戰士。一旦他們選擇轉變，仍然可以使用戰士職業能用的護甲、武器和魔法物品。不幸的是，當戰士成為大地術士時，他們會失去一些職業特有的特性。
 
-<l=""MAN_WARRIOR"",""Warriors""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""multiple attacks""/>。
+<l=""MAN_WARRIOR"",""戰士""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""多次攻擊""/>。
 
-<l=""MAN_PALADIN"",""Paladins""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""multiple attacks""/>。
+<l=""MAN_PALADIN"",""聖騎士""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""多次攻擊""/>。
 
-<l=""MAN_MONK"",""Monks""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""multiple attacks""/> 和 <l=""MAN_ARMOR_CLASS"",""armor class""/> 加成。
+<l=""MAN_MONK"",""武僧""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""多次攻擊""/> 和 <l=""MAN_ARMOR_CLASS"",""防禦等級""/> 加成。
 
-<l=""MAN_BARD"",""Bards""/> 失去他們的 <l=""MAN_BARD_SONGS"",""songs""/>。
+<l=""MAN_BARD"",""吟遊詩人""/> 失去他們的 <l=""MAN_BARD_SONGS"",""歌曲""/>。
 
-<l=""MAN_HUNTER"",""Hunters""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""critical hit""/> 能力。
+<l=""MAN_HUNTER"",""獵人""/> 失去他們的 <l=""MAN_MELEE_COMBAT"",""暴擊""/> 能力。
 
 這是取捨的一部分。要成為大地術士，必須找到一個特殊地點。那是唯一能進行成為大地術士入門儀式的地方。"
 MAN_ATTRIBUTES,Attributes,屬性
@@ -8483,9 +8483,9 @@ When a character is created, each attribute is randomly assigned a value from a 
 
 <b><l=""MAN_LUCK""/></b>
 
-每個角色還有其他<b><l=""MAN_STATISTICS"",""statistics""/></b>。
+每個角色還有其他<b><l=""MAN_STATISTICS"",""統計資料""/></b>。
 
-當角色創建時，每項屬性會從<l=""MAN_RACE"",""races'""/>基礎<l=""MAN_BASE_RACIAL_ATTRIBUTES"",""racial attribute""/>值開始隨機分配，最高可達18。數值越高代表能力越強。在確認並套用這些數值到角色之前，可以重新擲骰。"
+當角色創建時，每項屬性會從<l=""MAN_RACE"",""種族""/>基礎<l=""MAN_BASE_RACIAL_ATTRIBUTES"",""種族屬性""/>值開始隨機分配，最高可達18。數值越高代表能力越強。在確認並套用這些數值到角色之前，可以重新擲骰。"
 MAN_BASE_RACIAL_ATTRIBUTES,Base Racial Attributes,種族基礎屬性
 MAN_BASE_RACIAL_ATTRIBUTES_TEXT,"Each <l=""MAN_RACE"",""race""/> has base value <l=""MAN_ATTRIBUTES"",""attributes""/>. These values act as a minimum value for an attribute roll and will never be less than the base value. Consider making characters races which have high base attributes that best benefit their <l=""MAN_CLASS"",""class""/>.
 
@@ -8507,35 +8507,35 @@ MAN_BASE_RACIAL_ATTRIBUTES_TEXT,"Each <l=""MAN_RACE"",""race""/> has base value 
 
 <b>Half-Orc</b><pos=18%>11</pos><pos=35%>3</pos><pos=56f%>8</pos><pos=72.5f%>11</pos><pos=87.5f%>4</pos>
 
-<b>Gnome</b><pos=18%>9</pos><pos=35%>10</pos><pos=56f%>7</pos><pos=72.5f%>3</pos><pos=87.5f%>4</pos>","每個<l=""MAN_RACE"",""race""/>都有基礎值<l=""MAN_ATTRIBUTES"",""attributes""/>。這些數值作為屬性擲骰的最低值，永遠不會低於基礎值。考慮讓角色選擇基礎屬性較高、最能增益其<l=""MAN_CLASS"",""class""/>的種族。
+<b>Gnome</b><pos=18%>9</pos><pos=35%>10</pos><pos=56f%>7</pos><pos=72.5f%>3</pos><pos=87.5f%>4</pos>","每個<l=""MAN_RACE"",""種族""/>都有基礎值<l=""MAN_ATTRIBUTES"",""屬性""/>。這些數值作為屬性擲骰的最低值，永遠不會低於基礎值。考慮讓角色選擇基礎屬性較高、最能增益其<l=""MAN_CLASS"",""職業""/>的種族。
 
 <size=125%><color=@#Heading#><align=""center""><b>基礎值</b></align></color></size>
 
-<pos=14.5f%>力量</pos><pos=30%>智力</pos><pos=52%>敏捷</pos><pos=67%>體質</pos><pos=85%>幸運</pos>
+<pos=18%>力量</pos><pos=35%>智力</pos><pos=52%>敏捷</pos><pos=69%>體質</pos><pos=86%>幸運</pos>
 
-<b>人類</b>XTAGX23</size>24XTAGXXTAGX25<b>26XTAGXXTAGX27</align>28XTAGXXTAGX29</align>30XTAGXXTAGX31<align=""center"">32XTAGX
+<b>人類</b><pos=19%>10</pos><pos=36.5%>6</pos><pos=53.5%>8</pos><pos=70.5%>8</pos><pos=87.5%>5</pos>
 
-<b>精靈</b>XTAGX35</align>36XTAGXXTAGX37</color>38XTAGXXTAGX39</color>40XTAGXXTAGX41<b>42XTAGXXTAGX43<b>44XTAGX
+<b>精靈</b><pos=19.5%>8</pos><pos=36.5%>9</pos><pos=53.5%>9</pos><pos=70.5%>6</pos><pos=87.5%>6</pos>
 
-<b>矮人</b>XTAGX47</pos>48XTAGXXTAGX49<b>50XTAGXXTAGX51</b>52XTAGXXTAGX53</size>54XTAGXXTAGX55<size=125%>56XTAGX
+<b>矮人</b><pos=19%>12</pos><pos=36.5%>6</pos><pos=53.5%>7</pos><pos=70%>10</pos><pos=87.5%>3</pos>
 
-<b>哈比人</b>XTAGX59<color=@#Heading#>60XTAGXXTAGX61<b>62XTAGXXTAGX63</pos>64XTAGXXTAGX65<align=""center"">66XTAGXXTAGX67</size>68XTAGX
+<b>哈比人</b><pos=19.5%>4</pos><pos=36.5%>6</pos><pos=53%>12</pos><pos=70.5%>5</pos><pos=87%>10</pos>
 
-<b>半精靈</b>XTAGX71</color>72XTAGXXTAGX73</align>74XTAGXXTAGX75</color>76XTAGXXTAGX77</b>78XTAGXXTAGX79<b>80XTAGX
+<b>半精靈</b><pos=19.5%>9</pos><pos=36.5%>8</pos><pos=53.5%>9</pos><pos=70.5%>7</pos><pos=87.5%>6</pos>
 
-<b>半獸人</b>XTAGX83<pos=14.5f%>84XTAGXXTAGX85<size=125%>86XTAGXXTAGX87</align>88XTAGXXTAGX89<pos=14.5f%>90XTAGXXTAGX91<color=@#Heading#>92XTAGX
+<b>半獸人</b><pos=19%>11</pos><pos=36.5%>3</pos><pos=53.5%>8</pos><pos=70%>11</pos><pos=87.5%>4</pos>
 
-<b>地精</b>XTAGX95</color>96XTAGXXTAGX97</size>98XTAGXXTAGX99</b>100XTAGXXTAGX101<size=125%>102XTAGXXTAGX103<color=@#Heading#>104XTAGX"
+<b>地侏</b><pos=19.5%>9</pos><pos=36%>10</pos><pos=53.5%>7</pos><pos=70.5%>3</pos><pos=87.5%>4</pos>"
 MAN_STRENGTH,Strength,力量
-MAN_STRENGTH_TEXT,"Strength is physical power and chiefly affects the amount of damage a character can do to an opponent in <l=""MAN_MELEE_COMBAT"",""melee combat""/>. Make sure <color=@#Fighter#>fighters</color> are strong.","力量代表物理強度，主要影響角色在<l=""MAN_MELEE_COMBAT"",""melee combat""/>中對敵人造成的傷害量。請確保<color=@#Fighter#>戰士</color>擁有足夠的力量。"
+MAN_STRENGTH_TEXT,"Strength is physical power and chiefly affects the amount of damage a character can do to an opponent in <l=""MAN_MELEE_COMBAT"",""melee combat""/>. Make sure <color=@#Fighter#>fighters</color> are strong.","力量代表物理強度，主要影響角色在<l=""MAN_MELEE_COMBAT"",""近戰""/>中對敵人造成的傷害量。請確保<color=@#Fighter#>戰士</color>擁有足夠的力量。"
 MAN_INTELLIGENCE,Intelligence,智力
-MAN_INTELLIGENCE_TEXT,"Intelligence is mental power. A high intelligence rating will enable <color=@#MagicUser#>magic users</color> to get bonus <l=""MAN_SPELL_POINTS"",""spell points""/>.","智力代表心智力量。高智力值能讓<color=@#MagicUser#>法師</color>獲得額外的<l=""MAN_SPELL_POINTS"",""spell points""/>。"
+MAN_INTELLIGENCE_TEXT,"Intelligence is mental power. A high intelligence rating will enable <color=@#MagicUser#>magic users</color> to get bonus <l=""MAN_SPELL_POINTS"",""spell points""/>.","智力代表心智力量。高智力值能讓<color=@#MagicUser#>法師</color>獲得額外的<l=""MAN_SPELL_POINTS"",""法術點數""/>。"
 MAN_DEXTERITY,Dexterity,敏捷
-MAN_DEXTERITY_TEXT,"Dexterity measures agility and nimbleness. A high Dexterity makes characters harder to hit and helps them strike the first blow in <l=""MAN_COMBAT"",""combat""/>.","敏捷衡量靈巧與反應速度。高敏捷值能讓角色更難被擊中，並有助於他們在<l=""MAN_COMBAT"",""combat""/>中搶先發動攻擊。"
+MAN_DEXTERITY_TEXT,"Dexterity measures agility and nimbleness. A high Dexterity makes characters harder to hit and helps them strike the first blow in <l=""MAN_COMBAT"",""combat""/>.","敏捷衡量靈巧與反應速度。高敏捷值能讓角色更難被擊中，並有助於他們在<l=""MAN_COMBAT"",""戰鬥""/>中搶先發動攻擊。"
 MAN_CONSTITUTION,Constitution,體質
-MAN_CONSTITUTION_TEXT,"Constitution measures healthiness and survivability. It takes more damage to kill a character with a high constitution. Constitution is reflected with bonus <b><l=""MAN_HIT_POINTS"",""hit points""/></b>.","體質衡量健康與生存能力。體質高的角色需要承受更多傷害才會死亡。體質會反映在額外的<b><l=""MAN_HIT_POINTS"",""hit points""/></b>上。"
+MAN_CONSTITUTION_TEXT,"Constitution measures healthiness and survivability. It takes more damage to kill a character with a high constitution. Constitution is reflected with bonus <b><l=""MAN_HIT_POINTS"",""hit points""/></b>.","體質衡量健康與生存能力。體質高的角色需要承受更多傷害才會死亡。體質會反映在額外的<b><l=""MAN_HIT_POINTS"",""生命值""/></b>上。"
 MAN_LUCK,Luck,幸運
-MAN_LUCK_TEXT,"Luck is ambiguous, unpredictable, and has a number of unforeseen effects on characters' lives. Lucky characters are more likely to resist evil magic and avoid <l=""MAN_TRAPS"",""traps""/> and <l=""MAN_CHEST_TRAPS"",""chest traps""/>.","幸運難以捉摸、無法預測，並對角色的命運有許多難以預見的影響。幸運值高的角色更容易抵抗邪惡魔法，並避開<l=""MAN_TRAPS"",""traps""/>與<l=""MAN_CHEST_TRAPS"",""chest traps""/>。"
+MAN_LUCK_TEXT,"Luck is ambiguous, unpredictable, and has a number of unforeseen effects on characters' lives. Lucky characters are more likely to resist evil magic and avoid <l=""MAN_TRAPS"",""traps""/> and <l=""MAN_CHEST_TRAPS"",""chest traps""/>.","幸運難以捉摸、無法預測，並對角色的命運有許多難以預見的影響。幸運值高的角色更容易抵抗邪惡魔法，並避開<l=""MAN_TRAPS"",""陷阱""/>與<l=""MAN_CHEST_TRAPS"",""寶箱陷阱""/>。"
 MAN_STATISTICS,Statistics,數值
 MAN_STATISTICS_TEXT,"Each character also has statistics dependant on <b><l=""MAN_CLASS"",""class""/></b>.
 
@@ -8547,7 +8547,7 @@ MAN_STATISTICS_TEXT,"Each character also has statistics dependant on <b><l=""MAN
 
 <b><l=""MAN_EXPERIENCE""/></b>
 
-<b><l=""MAN_ARMOR_CLASS""/></b>","每個角色還擁有取決於<b><l=""MAN_CLASS"",""class""/></b>的數值。
+<b><l=""MAN_ARMOR_CLASS""/></b>","每個角色還擁有取決於<b><l=""MAN_CLASS"",""職業""/></b>的數值。
 
 <b><l=""MAN_LEVEL""/></b>
 
@@ -8759,43 +8759,43 @@ Mages who have learnt at least 3 spell levels (<l=""MAN_LEVEL"",""level""/> 5+) 
 
 
 
-Once a magic user leaves a mage class, they can never return to it. Make sure to master each class before changing, to get full effectiveness out of a mage.","法術等級是角色在任何特定魔法學派中能使用的最高階法術層級。每個 <l=""MAN_MAGES"",""mage class""/> 共有 7 個法術等級。要符合學習新法術等級的資格，魔法使用者必須提升兩級 <l=""MAN_LEVEL"",""levels""/>。<line-height=120%>
+Once a magic user leaves a mage class, they can never return to it. Make sure to master each class before changing, to get full effectiveness out of a mage.","法術等級是角色在任何特定魔法學派中能使用的最高階法術層級。每個 <l=""MAN_MAGES"",""法師職業""/> 共有 7 個法術等級。要符合學習新法術等級的資格，魔法使用者必須提升兩級 <l=""MAN_LEVEL"",""等級""/>。<line-height=120%>
 
 </line-height><margin=15fem>等級<pos=42%>法術等級</pos></margin>
 
-XTAGX8<l=""MAN_LEVEL"",""levels""/>9XTAGX</pos>1
+<margin=17em>1<pos=45.5%></pos>1
 
 2<pos=45.5%></pos>1
 
-3<pos=45.5%>XTAGX14<line-height=120%>15XTAGX
+3<pos=45.5%></pos>2<sprite=64/>
 
 4<pos=45.5%></pos>2
 
-5<pos=45.5%>XTAGX19</line-height>20XTAGX
+5<pos=45.5%></pos>3<sprite=64/>
 
 6<pos=45.5%></pos>3
 
-7<pos=45.5%>XTAGX24<margin=15fem>25XTAGX
+7<pos=45.5%></pos>4<sprite=64/>
 
 8<pos=45.5%></pos>4
 
-9<pos=45.5%>XTAGX29<pos=42%>30XTAGX
+9<pos=45.5%></pos>5<sprite=64/>
 
 10<pos=45.5%></pos>5
 
-11<pos=45.5%>XTAGX34</pos>35XTAGX
+11<pos=45.5%></pos>6<sprite=64/>
 
 12<pos=45.5%></pos>6
 
-13+<pos=45.5%>XTAGX39</margin>40XTAGX</margin><line-height=120%>
+13+<pos=45.5%></pos>7<sprite=64/></margin><line-height=120%>
 
-</line-height>當角色達到可提升法術等級的等級時，角色名稱左側會出現一顆星星，顯示於 <l=""MAN_PARTY_STATUS"",""party status""/>。
+</line-height>當角色達到可提升法術等級的等級時，角色名稱左側會出現一顆星星，顯示於 <l=""MAN_PARTY_STATUS"",""隊伍狀態""/>。
 
-XTAGX45<pos=42%>46XTAGX<pos=2%><sprite=64/></pos><pos=5.5f%>@#Merlin#</pos><pos=40f%>-1</pos><pos=53f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=75f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=95f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=2.5%><sprite=64/></pos><pos=6f%>@#Merlin#</pos><pos=36f%>-1</pos><pos=47f%><color=#141414>145/</color><color=#F0F0F0FF>145</color></pos><pos=65f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=84f%>@#CO#</pos>
 
-XTAGX68</pos>69XTAGX<pos=2%><sprite=64/></pos><pos=5.5f%>@#Omar#</pos>XTAGX75<line-height=120%>76XTAGX<pos=53f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=75f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=95f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=2.5%><sprite=64/></pos><pos=6f%>@#Omar#</pos><pos=36.5f%>2</pos><pos=47f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=65f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=84f%>@#MA#</pos>
 
-已學會至少 3 個法術等級（<l=""MAN_LEVEL"",""level""/> 5+）的法師，可隨時選擇轉換為其他法師職業。轉換職業的法師對新職業僅有非常基礎的知識，但仍保留所有現有的 <l=""MAN_ATTRIBUTES"",""attributes""/>、<l=""MAN_STATISTICS"",""statistics""/>，以及先前所有職業中練習過的法術知識。
+已學會至少 3 個法術等級（<l=""MAN_LEVEL"",""等級""/> 5+）的法師，可隨時選擇轉換為其他法師職業。轉換職業的法師對新職業僅有非常基礎的知識，但仍保留所有現有的 <l=""MAN_ATTRIBUTES"",""屬性""/>、<l=""MAN_STATISTICS"",""統計資料""/>，以及先前所有職業中練習過的法術知識。
 
 一旦魔法使用者離開某個法師職業，便永遠無法回到該職業。請務必在轉換前精通每個職業，以充分發揮法師的效能。"
 MAN_CHARACTER_CONDITIONS,Conditions,狀態
@@ -8865,11 +8865,11 @@ Stunned party members miss a round in combat and perform no actions. Cured by - 
 
 <smallcaps>Hidden in Shadows</smallcaps> - <color=#F0F0F0FF>HIDE</color>
 
-Party members hidden in shadows are cloaked and practically invisible, they can not be targeted for attack. Cancelled by - <u>Performing an attack</u>.","狀態會影響角色與怪物。狀態會妨礙戰鬥內外的能力。狀態由特殊攻擊、法術或 <l=""MAN_TRAPS"",""traps""/> 造成。每種狀態都有其效果，通常會持續存在，直到在 <l=""MAN_TEMPLE"",""temple""/> 或透過 <l=""MAN_SPELLS"",""magic spells""/> 治癒。這些狀態會覆蓋隊伍名冊中角色的最大生命值文字，並以不超過 5 個字母的代碼縮寫表示。（<color=#141414>目前生命值</color>）/（<color=#F0F0F0FF><uppercase>狀態</uppercase></color>）
+Party members hidden in shadows are cloaked and practically invisible, they can not be targeted for attack. Cancelled by - <u>Performing an attack</u>.","狀態會影響角色與怪物。狀態會妨礙戰鬥內外的能力。狀態由特殊攻擊、法術或 <l=""MAN_TRAPS"",""陷阱""/> 造成。每種狀態都有其效果，通常會持續存在，直到在 <l=""MAN_TEMPLE"",""神廟""/> 或透過 <l=""MAN_SPELLS"",""魔法法術""/> 治癒。這些狀態會覆蓋隊伍名冊中角色的最大生命值文字，並以不超過 5 個字母的代碼縮寫表示。（<color=#141414>目前生命值</color>）/（<color=#F0F0F0FF><uppercase>狀態</uppercase></color>）
 
-XTAGX9<l=""MAN_TEMPLE"",""temple""/>10XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=25f%>-10</pos><pos=35f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=50f%></pos><pos=65f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=30f%>-10</pos><pos=42f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=60f%></pos><pos=78f%>@#WA#</pos>
 
-XTAGX25<color=#F0F0F0FF>26XTAGX<pos=2.5f%>@#Merlin#</pos><pos=25f%>-1</pos><pos=35f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=50f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=50f%></pos><pos=65f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=30f%>-1</pos><pos=42f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=60f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=60f%></pos><pos=78f%>@#CO#</pos>
 
 <smallcaps>死亡</smallcaps> - <color=#F0F0F0FF>DEAD</color>
 
@@ -8931,13 +8931,13 @@ A spell consists of - a code, cost (<l=""MAN_SPELL_POINTS"",""spell points""/>),
 
 <color=@#SPELL_HEADER_COL#><pos=0%/>@#CODE_ARFI#<pos=@#COL_COST#/>3 @#SP#<pos=@#COL_RANGE#/>1 @#FOE# (10')<pos=@#COL_DURATION#/>@#COMBAT#</pos></color>
 
-<b>@#SPELL_ArcFire#:</b> @#SPELL_ArcFire_DESC,1,4#","法術用於多種用途，包括：造成傷害、治療、召喚、強化、導航、防禦、探索與解除陷阱。法術是 <l=""MAN_MAGES"",""mages""/> 在 <l=""MAN_COMBAT"",""combat""/> 中造成傷害的主要方式。為了在 <l=""MAN_SPELL_LEVEL"",""spell level""/> 中提升，法師必須達到適當的 <l=""MAN_LEVEL"",""level""/>。
+<b>@#SPELL_ArcFire#:</b> @#SPELL_ArcFire_DESC,1,4#","法術用於多種用途，包括：造成傷害、治療、召喚、強化、導航、防禦、探索與解除陷阱。法術是 <l=""MAN_MAGES"",""法師""/> 在 <l=""MAN_COMBAT"",""戰鬥""/> 中造成傷害的主要方式。為了在 <l=""MAN_SPELL_LEVEL"",""法術等級""/> 中提升，法師必須達到適當的 <l=""MAN_LEVEL"",""等級""/>。
 
 法術可透過法術代碼、篩選條件，或使用滑鼠瀏覽與選取來搜尋。
 
 法術有可能失效。失效是指施放法術時，法術點數已從法師身上扣除，但法術效果並未發揮。法術失效的原因有多種。
 
-一個法術包含：代碼、消耗（<l=""MAN_SPELL_POINTS"",""spell points""/>）、目標群組、範圍、持續時間與效果。
+一個法術包含：代碼、消耗（<l=""MAN_SPELL_POINTS"",""法術點數""/>）、目標群組、範圍、持續時間與效果。
 
 <color=@#SPELL_HEADER_COL#><pos=0%/>代碼<pos=@#COL_COST#/>消耗<pos=@#COL_RANGE#/>目標群組/範圍<pos=@#COL_DURATION#/>持續時間</pos></color><line-height=130%>
 
@@ -8961,9 +8961,9 @@ Only one Bard tune can be played at a time outside of combat. If a second one is
 
 
 
-@#BARD_STARTING_SONGS#","吟遊詩人透過演奏音樂來施展魔法。他們當然需要裝備一件樂器。他們可以在戰鬥中或探索時演奏，產生不同的 <l=""MAN_BARD_SONG_EFFECTS"",""effect""/>。吟遊詩人可以在喉嚨乾燥前，演奏與其經驗 <l=""MAN_LEVEL"",""levels""/> 相同數量的曲子。之後他們需要從附近的任何 <l=""MAN_TAVERN"",""tavern""/> 喝點東西來恢復嗓音。任務艱鉅，但總得有人來做。
+@#BARD_STARTING_SONGS#","吟遊詩人透過演奏音樂來施展魔法。他們當然需要裝備一件樂器。他們可以在戰鬥中或探索時演奏，產生不同的 <l=""MAN_BARD_SONG_EFFECTS"",""效果""/>。吟遊詩人可以在喉嚨乾燥前，演奏與其經驗 <l=""MAN_LEVEL"",""等級""/> 相同數量的曲子。之後他們需要從附近的任何 <l=""MAN_TAVERN"",""酒館""/> 喝點東西來恢復嗓音。任務艱鉅，但總得有人來做。
 
-當隊伍在探索時演奏的歌曲效果持久，會延續到 <b><l=""MAN_COMBAT"",""combat""/></b>，並在隊伍返回後仍然存在，即使期間演奏了其他歌曲。戰鬥結束後，戰鬥中演奏所獲得的任何歌曲與效果都會消失。
+當隊伍在探索時演奏的歌曲效果持久，會延續到 <b><l=""MAN_COMBAT"",""戰鬥""/></b>，並在隊伍返回後仍然存在，即使期間演奏了其他歌曲。戰鬥結束後，戰鬥中演奏所獲得的任何歌曲與效果都會消失。
 
 戰鬥中演奏的歌曲效果會縮減，產生與非戰鬥完整版本不同的魔法效果。部分吟遊詩人之歌可在戰鬥中多次演奏，疊加效果。吟遊詩人之歌的強度隨吟遊詩人的等級而變化。
 
@@ -9004,7 +9004,7 @@ An item which has been equipped is marked in white and is above the party invent
 
 <color=@#CantEquip#>Unidentified Weapon</color>","隊伍擁有共用的道具欄空間，共 <u>40</u> 格。當道具欄滿時，將無法再放入任何物品，直到有空位為止。前往 <l=""MAN_GARTHS_SHOPPE""/> 出售一些貨物，清出道具欄空間，同時賺點金幣。
 
-已裝備的物品以白色標示，位於隊伍道具欄文字上方。隊伍道具欄線下方的物品則未裝備。部分物品僅能由特定角色使用。<l=""MAN_ITEMS"",""Unidentified items""/> 而角色永遠無法使用的物品會以紅色標示。<pos=75%><sprite=30/></pos>
+已裝備的物品以白色標示，位於隊伍道具欄文字上方。隊伍道具欄線下方的物品則未裝備。部分物品僅能由特定角色使用。<l=""MAN_ITEMS"",""未鑑定物品""/> 而角色永遠無法使用的物品會以紅色標示。<pos=75%><sprite=30/></pos>
 
 <color=""white"">物品</color> - 已裝備物品。
 
@@ -9100,11 +9100,11 @@ Keep a decent portion set aside for learning new <l=""MAN_SPELL_LEVEL"",""spell 
 
 The amount of gold that the party has can be seen at the bottom of the <l=""MAN_3D_GAME_VIEW"",""3D game view""/>.<line-height=250%>
 
-</line-height><sprite=31/>","金幣是所有領域通用的貨幣。主要透過<l=""MAN_CHESTS"",""rewards""/>成功的戰鬥來累積。也可以透過在<l=""MAN_GARTHS_SHOPPE""/>販賣商品或在<l=""MAN_CASINO"",""casino""/>賭博來獲得。金幣可以存放在<l=""MAN_BANK"",""bank""/>，並在各領域的各種<l=""MAN_LOCATIONS"",""locations""/>消費。
+</line-height><sprite=31/>","金幣是所有領域通用的貨幣。主要透過<l=""MAN_CHESTS"",""獎勵""/>成功的戰鬥來累積。也可以透過在<l=""MAN_GARTHS_SHOPPE""/>販賣商品或在<l=""MAN_CASINO"",""賭場""/>賭博來獲得。金幣可以存放在<l=""MAN_BANK"",""銀行""/>，並在各領域的各種<l=""MAN_LOCATIONS"",""地點""/>消費。
 
 
 
-記得保留相當一部分金幣，用於在<l=""MAN_REVIEW_BOARD"",""review board""/>學習新的<l=""MAN_SPELL_LEVEL"",""spell levels""/>、在<l=""MAN_TEMPLE"",""temple""/>復活和治療角色，以及在<l=""MAN_ROSCOES_ENERGY_EMPORIUM""/>恢復<l=""MAN_SPELL_POINTS"",""spell points""/>。
+記得保留相當一部分金幣，用於在<l=""MAN_REVIEW_BOARD"",""仲裁委員會""/>學習新的<l=""MAN_SPELL_LEVEL"",""法術等級""/>、在<l=""MAN_TEMPLE"",""神廟""/>復活和治療角色，以及在<l=""MAN_ROSCOES_ENERGY_EMPORIUM""/>恢復<l=""MAN_SPELL_POINTS"",""法術點數""/>。
 
 
 
@@ -9128,7 +9128,7 @@ Time is extremely important to keep in mind for <l=""MAN_TIMED_TRAPS"",""timed t
 
 
 
-對於<l=""MAN_TIMED_TRAPS"",""timed traps""/>來說，牢記時間極其重要。"
+對於<l=""MAN_TIMED_TRAPS"",""定時陷阱""/>來說，牢記時間極其重要。"
 MAN_COMBAT,Combat,戰鬥
 MAN_COMBAT_TEXT,"Like a boxing match, combat is divided into a series of rounds. At the beginning of each round, a decision must be made for what action each character will perform in the upcoming fight. At the beginning of the round a menu of battle options will appear in the <l=""MAN_SCROLL"",""scroll""/>, displaying the actions each character can perform the following round. There are several <b><l=""MAN_COMBAT_COMMANDS"",""combat commands""/></b>, some are <b><l=""MAN_CLASS"",""class""/></b> specific.
 
@@ -9162,11 +9162,11 @@ Combat with enemies occurs both randomly and at set locations. Intra-party comba
 
 
 
-The rate of scrolling of the combat messages can be <l=""MAN_COMBAT_COMMANDS"",""sped up or slowed down""/>.","就像拳擊比賽一樣，戰鬥分為一系列回合。在每個回合開始時，必須決定每個角色在即將到來的戰鬥中將採取什麼行動。回合開始時，<l=""MAN_SCROLL"",""scroll""/>會出現一個戰鬥選項選單，顯示每個角色在下個回合可以執行的行動。有幾種<b><l=""MAN_COMBAT_COMMANDS"",""combat commands""/></b>，有些是<b><l=""MAN_CLASS"",""class""/></b>專屬的。
+The rate of scrolling of the combat messages can be <l=""MAN_COMBAT_COMMANDS"",""sped up or slowed down""/>.","就像拳擊比賽一樣，戰鬥分為一系列回合。在每個回合開始時，必須決定每個角色在即將到來的戰鬥中將採取什麼行動。回合開始時，<l=""MAN_SCROLL"",""卷軸""/>會出現一個戰鬥選項選單，顯示每個角色在下個回合可以執行的行動。有幾種<b><l=""MAN_COMBAT_COMMANDS"",""戰鬥指令""/></b>，有些是<b><l=""MAN_CLASS"",""職業""/></b>專屬的。
 
 
 
-敵人的出現範圍在距離隊伍10呎到90呎之間。近戰範圍是10呎。距離10呎的敵人處於近戰範圍內，可以使用手持武器攻擊或被攻擊。<l=""MAN_ROGUE"",""Rogues""/>可以選擇隱入陰影，如果成功，每個戰鬥回合可以增加10呎的距離，直到他們發動攻擊。
+敵人的出現範圍在距離隊伍10呎到90呎之間。近戰範圍是10呎。距離10呎的敵人處於近戰範圍內，可以使用手持武器攻擊或被攻擊。<l=""MAN_ROGUE"",""盜賊""/>可以選擇隱入陰影，如果成功，每個戰鬥回合可以增加10呎的距離，直到他們發動攻擊。
 
 
 
@@ -9174,7 +9174,7 @@ The rate of scrolling of the combat messages can be <l=""MAN_COMBAT_COMMANDS"","
 
 
 
-一旦所有角色的選擇都輸入完畢，回合就開始了。最<l=""MAN_DEXTERITY"",""dexterous""/>的角色或怪物通常會先出手，但<l=""MAN_LUCK"",""luck""/>、<l=""MAN_LEVEL"",""character level""/>和<l=""MAN_CLASS"",""character class""/>也會影響這一點。在勢均力敵的戰鬥中，結果往往取決於哪一方先出手。
+一旦所有角色的選擇都輸入完畢，回合就開始了。最<l=""MAN_DEXTERITY"",""敏捷""/>的角色或怪物通常會先出手，但<l=""MAN_LUCK"",""幸運""/>、<l=""MAN_LEVEL"",""角色等級""/>和<l=""MAN_CLASS"",""角色職業""/>也會影響這一點。在勢均力敵的戰鬥中，結果往往取決於哪一方先出手。
 
 
 
@@ -9186,7 +9186,7 @@ The rate of scrolling of the combat messages can be <l=""MAN_COMBAT_COMMANDS"","
 
 
 
-當戰鬥中的所有敵人或隊伍成員都死亡時（以先發生者為準）——戰鬥結束。成功擊敗戰鬥中的敵人，會獎勵每個隊伍成員（僅限角色）<l=""MAN_EXPERIENCE"",@#XP#/>。獲得的經驗值數量根據戰鬥的難度、擊敗的敵人數量和存活下來的角色數量而變化。在戰鬥中存活下來也提供了隊伍找到<l=""MAN_CHESTS"",""chest""/>的可能性。
+當戰鬥中的所有敵人或隊伍成員都死亡時（以先發生者為準）——戰鬥結束。成功擊敗戰鬥中的敵人，會獎勵每個隊伍成員（僅限角色）<l=""MAN_EXPERIENCE"",@#XP#/>。獲得的經驗值數量根據戰鬥的難度、擊敗的敵人數量和存活下來的角色數量而變化。在戰鬥中存活下來也提供了隊伍找到<l=""MAN_CHESTS"",""寶箱""/>的可能性。
 
 
 
@@ -9194,7 +9194,7 @@ The rate of scrolling of the combat messages can be <l=""MAN_COMBAT_COMMANDS"","
 
 
 
-戰鬥訊息的滾動速度可以<l=""MAN_COMBAT_COMMANDS"",""sped up or slowed down""/>。"
+戰鬥訊息的滾動速度可以<l=""MAN_COMBAT_COMMANDS"",""加快或減慢""/>。"
 MAN_MELEE_COMBAT,Melee Combat,近戰
 MAN_MELEE_COMBAT_TEXT,"Melee combat is the act of physically assaulting enemies. Melee combat always takes place within 10' feet. Only the first 4 characters and the first 4 groups of monsters can be attacked physically. Melee damage can only be inflicted on enemies if they are in within melee range. Anything further than that, and the party members out of range will have to advance, throw a weapon or use an item to inflict damage. Weapons that have a range and the ability to be thrown, although they might not return. Weapons that can be thrown can still be used in melee combat (without throwing them).
 
@@ -9214,13 +9214,13 @@ Multiple attacks is the ability to attack the enemy with multiple hits within a 
 
 <color=@#SubHeading#><b>暴擊</b></color>
 
-暴擊是一種擊中神經中樞或其他要害部位的攻擊，能立即殺死對手。<l=""MAN_HUNTER"",""Hunters""/>和<l=""MAN_ROGUE"",""Rogues""/>有能力造成暴擊。盜賊只有在隱入陰影時才能做到這一點。
+暴擊是一種擊中神經中樞或其他要害部位的攻擊，能立即殺死對手。<l=""MAN_HUNTER"",""獵人""/>和<l=""MAN_ROGUE"",""盜賊""/>有能力造成暴擊。盜賊只有在隱入陰影時才能做到這一點。
 
 
 
 <color=@#SubHeading#><b>多重攻擊</b></color>
 
-多重攻擊是指在單個戰鬥回合內對敵人進行多次攻擊的能力。<l=""MAN_WARRIOR"",""Warriors""/>、<l=""MAN_PALADIN"",""Paladins""/>和<l=""MAN_MONK"",""Monks""/>有能力進行多重攻擊。"
+多重攻擊是指在單個戰鬥回合內對敵人進行多次攻擊的能力。<l=""MAN_WARRIOR"",""戰士""/>、<l=""MAN_PALADIN"",""聖騎士""/>和<l=""MAN_MONK"",""武僧""/>有能力進行多重攻擊。"
 MAN_RANGED_COMBAT,Ranged Combat,遠程戰鬥
 MAN_RANGED_COMBAT_TEXT,"Ranged combat is the act of attacking enemies from a distance.
 
@@ -9238,13 +9238,13 @@ Weapons that are thrown or shot are known as missile weapons and have a range in
 
 投擲或射出的武器稱為投射武器，並有其有效射程。要使用箭矢，必須裝備弓。投射武器通常無法回收——只能使用一次。當然，此規則也有例外。某些魔法投射武器（如禪箭）可以重複使用，而至少有一種非魔法投射武器——迴力鏢——因為會回到投擲者手中，所以也能重複使用。
 
-<l=""MAN_ITEMS"",""Weapons and items""/> 永遠會顯示其最大射程。"
+<l=""MAN_ITEMS"",""武器與物品""/> 永遠會顯示其最大射程。"
 MAN_CHESTS,Chests,寶箱
 MAN_CHESTS_TEXT,"<pos=77.5f%><sprite=29/></pos><width=75%><pos=0.0%>After defeating a group of enemies in <l=""MAN_COMBAT"",""combat""/> the party may find a chest. Chests can contain <l=""MAN_GOLD"",""gold""/> and <l=""MAN_ITEMS"",""items""/>. A chest can also be armed with a <l=""MAN_CHEST_TRAPS"",""trap""/> and may need to be disarmed, in order to retrieve its glorious plunder.</width>
 
 
 
-Monitor how much free inventory space the party has. If the inventory is full, no items will be found in chests until there is space. Consider discarding unwanted items or selling them to <l=""MAN_GARTHS_SHOPPE""/>. It is wise to have a clean inventory before proceeding into a new dungeon.","<pos=77.5f%><sprite=29/></pos><width=75%><pos=0.0%>在 <l=""MAN_COMBAT"",""combat""/> 擊敗一群敵人後，隊伍可能會找到一個寶箱。寶箱內可能含有 <l=""MAN_GOLD"",""gold""/> 和 <l=""MAN_ITEMS"",""items""/>。寶箱也可能設有 <l=""MAN_CHEST_TRAPS"",""trap""/>，需要先解除陷阱才能取得其中的輝煌戰利品。</width>
+Monitor how much free inventory space the party has. If the inventory is full, no items will be found in chests until there is space. Consider discarding unwanted items or selling them to <l=""MAN_GARTHS_SHOPPE""/>. It is wise to have a clean inventory before proceeding into a new dungeon.","<pos=77.5f%><sprite=29/></pos><width=75%><pos=0.0%>在 <l=""MAN_COMBAT"",""戰鬥""/> 擊敗一群敵人後，隊伍可能會找到一個寶箱。寶箱內可能含有 <l=""MAN_GOLD"",""金幣""/> 和 <l=""MAN_ITEMS"",""物品""/>。寶箱也可能設有 <l=""MAN_CHEST_TRAPS"",""陷阱""/>，需要先解除陷阱才能取得其中的輝煌戰利品。</width>
 
 請留意隊伍剩餘的道具欄空間。如果道具欄已滿，在清出空間之前，寶箱中將不會出現任何物品。考慮丟棄不需要的物品，或將它們賣給 <l=""MAN_GARTHS_SHOPPE""/>。在進入新的地下城之前，保持道具欄整潔是明智之舉。"
 MAN_CHEST_TRAPS,Chest Traps,寶箱陷阱
@@ -9256,9 +9256,9 @@ In the event that a trap has not been disarmed and the party continues to try an
 
 
 
-Beware<size=100%>.<size=90%>.<size=80%>. <size=100%>traps can be extremely dangerous and potentially deadly. The party can always walk away from a chest. The loot retrieved may be less than what it costs to revive or heal those unfortunate enough to be subject to the traps effect.","側邊寶箱中的陷阱與一般 <l=""MAN_TRAPS"",""traps""/> 相同。寶箱陷阱可由熟練的 <l=""MAN_ROGUE""/> 解除，也可由 <l=""MAN_CONJURER_SPELLS"",""trap zapped""/>（<smallcaps><color=@#SPELL_HEADER_COL#>TRZP</color></smallcaps>）透過 <l=""MAN_MAGES"",""mage""/> 來解除。盜賊的解除陷阱機率取決於其等級以及地下城中陷阱的難度。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。
+Beware<size=100%>.<size=90%>.<size=80%>. <size=100%>traps can be extremely dangerous and potentially deadly. The party can always walk away from a chest. The loot retrieved may be less than what it costs to revive or heal those unfortunate enough to be subject to the traps effect.","側邊寶箱中的陷阱與一般 <l=""MAN_TRAPS"",""陷阱""/> 相同。寶箱陷阱可由熟練的 <l=""MAN_ROGUE""/> 解除，也可由 <l=""MAN_CONJURER_SPELLS"",""陷阱電擊""/>（<smallcaps><color=@#SPELL_HEADER_COL#>TRZP</color></smallcaps>）透過 <l=""MAN_MAGES"",""法師""/> 來解除。盜賊的解除陷阱機率取決於其等級以及地下城中陷阱的難度。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。
 
-如果陷阱未被解除，而隊伍仍試圖取出內容物，陷阱便會對隊伍發動攻擊。若開啟寶箱的角色夠 <l=""MAN_LUCK"",""lucky""/>，或許能避開陷阱的影響。
+如果陷阱未被解除，而隊伍仍試圖取出內容物，陷阱便會對隊伍發動攻擊。若開啟寶箱的角色夠 <l=""MAN_LUCK"",""幸運""/>，或許能避開陷阱的影響。
 
 小心 <size=100%>。<size=90%>。<size=80%>。<size=100%>陷阱可能極度危險，甚至致命。隊伍隨時可以放棄寶箱。取得的戰利品，可能還比不上復活或治療那些不幸中招者的代價。"
 MAN_LOCATIONS,Locations,地點
@@ -9290,13 +9290,13 @@ Visiting an Adventurer's Guild makes time seem like it's flying by. When exiting
 
 The Adventurer's Guild is <u>always open</u>.","公會就像冒險者聚集的工會大廳，他們在此等待加入隊伍。這裡是組成隊伍的地方，也是所有冒險的起點。
 
-一支隊伍最多可容納 7 名角色。角色可以新增、移除、重新命名、更換肖像，或永久刪除。整個隊伍也可以儲存或刪除。遊戲內建了一支預設隊伍——<b>A 小隊</b>，準備好直接投入遊戲。他們或許不是 <l=""MAN_ATTRIBUTES"",""attributes""/> 或 <l=""MAN_STATISTICS"",""statistics""/> 最強的，但足以完成任務。
+一支隊伍最多可容納 7 名角色。角色可以新增、移除、重新命名、更換肖像，或永久刪除。整個隊伍也可以儲存或刪除。遊戲內建了一支預設隊伍——<b>A 小隊</b>，準備好直接投入遊戲。他們或許不是 <l=""MAN_ATTRIBUTES"",""屬性""/> 或 <l=""MAN_STATISTICS"",""統計資料""/> 最強的，但足以完成任務。
 
-在 <b>《未知傳奇》（BT1）</b> 和 <b>《天命勇士》（BT2）</b> 中，遊戲從 <b>冒險者公會</b> 開始。在 <b>《命運之賊》（BT3）</b> 中，遊戲則從 <b><l=""MAN_REFUGEE_CAMP"",""refugee camp""/></b> 開始。
+在 <b>《未知傳奇》（BT1）</b> 和 <b>《天命勇士》（BT2）</b> 中，遊戲從 <b>冒險者公會</b> 開始。在 <b>《命運之賊》（BT3）</b> 中，遊戲則從 <b><l=""MAN_REFUGEE_CAMP"",""難民營""/></b> 開始。
 
 冒險者公會和難民營是 <u>唯一</u> 可以組成隊伍、創建角色以及儲存隊伍的地點。
 
-如果整支隊伍在外出時全滅，他們會被傳送回公會，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l=""MAN_TEMPLE"",""temple""/> 進行復活，或者直接移除或刪除他們，再創建新角色。
+如果整支隊伍在外出時全滅，他們會被傳送回公會，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l=""MAN_TEMPLE"",""神廟""/> 進行復活，或者直接移除或刪除他們，再創建新角色。
 
 造訪冒險者公會會讓時間飛逝。離開時，總是會從夜晚轉為白天。
 
@@ -9318,11 +9318,11 @@ Visiting the refugee camp, it will make time seem like it's flying by. When exit
 
 
 
-The refugee camp is <u>always open</u>.","從前，有一個名為 <b><l=""MAN_ADVENTURERS_GUILD"",""Adventurer's Guild""/></b> 的旅者之家。旅人們會在口渴時、想尋歡作樂時，或只是為了讓疲憊的雙腳休息時，在此停留。如今瘟疫降臨，斯卡拉布雷城已支離破碎，難民營成了旅人們的聚集點。
+The refugee camp is <u>always open</u>.","從前，有一個名為 <b><l=""MAN_ADVENTURERS_GUILD"",""冒險者公會""/></b> 的旅者之家。旅人們會在口渴時、想尋歡作樂時，或只是為了讓疲憊的雙腳休息時，在此停留。如今瘟疫降臨，斯卡拉布雷城已支離破碎，難民營成了旅人們的聚集點。
 
 難民營與冒險者公會功能相同，雖然缺乏桌子、暖氣和沒有蟲子的床鋪等舒適設施，但能做的事情都一樣。
 
-如果整支隊伍在外出時全滅，他們會被傳送回營地，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l=""MAN_TEMPLE"",""temple""/> 進行復活，或者直接移除或刪除他們，再創建新角色。
+如果整支隊伍在外出時全滅，他們會被傳送回營地，<u>仍然死亡</u>。透過創建並加入一名存活角色，這個活蹦亂跳的新角色就能將死者運送到 <l=""MAN_TEMPLE"",""神廟""/> 進行復活，或者直接移除或刪除他們，再創建新角色。
 
 造訪難民營會讓時間飛逝。離開時，總是會從夜晚轉為白天。
 
@@ -9462,7 +9462,7 @@ Levels higher or lower than the parties current level, can be navigated to by us
 All noteworthy tiles are marked in the journal and have a respective icon.","地下城有多種形式，例如地下墓穴、陵墓、水下宮殿和深坑。高塔也有多種形式，例如堡壘、城堡和塔樓。地下城和高塔都可能擁有不同數量的樓層。
 
 
-可以使用<b><l=""MAN_STAIRS"",""stairways""/></b>、<b><l=""MAN_PORTAL"",""portals""/></b>或<l=""MAN_TELEPORTATION"",""teleportation""/>——視哪一種更方便或更容易取得——來前往比冒險隊伍當前樓層更高或更低的樓層。
+可以使用<b><l=""MAN_STAIRS"",""階梯""/></b>、<b><l=""MAN_PORTAL"",""傳送門""/></b>或<l=""MAN_TELEPORTATION"",""傳送""/>——視哪一種更方便或更容易取得——來前往比冒險隊伍當前樓層更高或更低的樓層。
 
 
 所有值得注意的地磚都會標記在日誌中，並帶有相應的圖示。"
@@ -9471,7 +9471,7 @@ MAN_STAIRS_TEXT,"Stairways are not visible from a distance. But when the party m
 
 
 
-Each <u>succeeding</u> level goes <u><b><smallcaps>up</smallcaps></b></u> in a tower, and <u><b><smallcaps>down</smallcaps></b></u> in a dungeon.","樓梯在遠處無法看見。但當冒險隊伍移動到樓梯上時，<l=""MAN_SCROLL"",""scroll""/>中會出現提示，詢問是要向上還是向下。
+Each <u>succeeding</u> level goes <u><b><smallcaps>up</smallcaps></b></u> in a tower, and <u><b><smallcaps>down</smallcaps></b></u> in a dungeon.","樓梯在遠處無法看見。但當冒險隊伍移動到樓梯上時，<l=""MAN_SCROLL"",""卷軸""/>中會出現提示，詢問是要向上還是向下。
 
 
 在高塔中，每<u>往後</u>的樓層是<u><b><smallcaps>向上</smallcaps></b></u>；在地下城中，則是<u><b><smallcaps>向下</smallcaps></b></u>。"
@@ -9498,7 +9498,7 @@ A basic levitation (<color=@#SPELL_HEADER_COL#>LEVI</color>) spell is learnt by 
 
 Each <u>succeeding</u> level goes <u><b><smallcaps>up</smallcaps></b></u> in a tower, and <u><b><smallcaps>down</smallcaps></b></u> in a dungeon.","傳送門是地板和天花板上的洞口，從遠處就能看見。冒險隊伍不會因為站在傳送門上就通過它。他們必須先下達指令才行。如果他們從傳送門跳下去，除非有漂浮法術生效，或是有能產生同等魔法效果的物品，否則會因墜落而受傷。唯一能<smallcaps><b><u>向上</u></b></smallcaps>通過傳送門的方法就是漂浮。
 
-一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l=""MAN_CONJURER""/></b>且<b><l=""MAN_SPELL_LEVEL"",""spell level""/></b>達到3或以上者習得。
+一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l=""MAN_CONJURER""/></b>且<b><l=""MAN_SPELL_LEVEL"",""法術等級""/></b>達到3或以上者習得。
 
 <line-height=130%><sprite=19/> <b><color=@#InteractionCommand#>Q</color></b> - 傳送門向上。
 
@@ -9520,7 +9520,7 @@ A basic levitation (<color=@#SPELL_HEADER_COL#>LEVI</color>) spell is learnt by 
 
 Each <u>succeeding</u> level goes <u><b><smallcaps>up</smallcaps></b></u> in a tower, and <u><b><smallcaps>down</smallcaps></b></u> in a dungeon.","傳送門是地板和天花板上的洞口，從遠處就能看見。冒險隊伍不會因為站在傳送門上就通過它。他們必須先下達指令才行。如果他們從傳送門跳下去，除非有漂浮法術生效，或是有能產生同等魔法效果的物品，否則會因墜落而受傷。唯一能<smallcaps><b><u>向上</u></b></smallcaps>通過傳送門的方法就是漂浮。
 
-一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l=""MAN_CONJURER""/></b>且<b><l=""MAN_SPELL_LEVEL"",""spell level""/></b>達到3或以上者習得。
+一個基本的漂浮（<color=@#SPELL_HEADER_COL#>LEVI</color>）法術，可由一位<b><l=""MAN_CONJURER""/></b>且<b><l=""MAN_SPELL_LEVEL"",""法術等級""/></b>達到3或以上者習得。
 
 每一層<u>後續</u>的樓層，在塔中會<u><b><smallcaps>向上</smallcaps></b></u>，而在地下城中則會<u><b><smallcaps>向下</smallcaps></b></u>。"
 MAN_MAGIC_DETECTION_SKULL,Magic Detection Skull,魔法偵測頭骨
@@ -9590,11 +9590,11 @@ Sometimes the party gets into a bit of trouble, the magic detection skull also s
 
 <color=@#SubHeading#><b>詛咒</b></color>
 
-詛咒是一種施加在隊伍身上以妨礙其導航能力的魔法效果。詛咒會削弱視力、停止吟遊詩人之歌，甚至阻止魔法的使用。詛咒通常被記錄為<l=""MAN_DUNGEON_HAZARDS"",""hazardous""/>地點。
+詛咒是一種施加在隊伍身上以妨礙其導航能力的魔法效果。詛咒會削弱視力、停止吟遊詩人之歌，甚至阻止魔法的使用。詛咒通常被記錄為<l=""MAN_DUNGEON_HAZARDS"",""危險""/>地點。
 
 <color=@#SubHeading#><b>祝福</b></color>
 
-祝福是一種有益於隊伍成員的魔法效果。祝福通常被記錄為<l=""MAN_DUNGEON_REGENERATION"",""regeneration""/>的地點。
+祝福是一種有益於隊伍成員的魔法效果。祝福通常被記錄為<l=""MAN_DUNGEON_REGENERATION"",""再生""/>的地點。
 
 <color=@#SubHeading#><b>活躍靈氣</b></color>
 
@@ -9602,7 +9602,7 @@ Sometimes the party gets into a bit of trouble, the magic detection skull also s
 
 <color=@#SubHeading#><b>事件計時器</b></color>
 
-<l=""MAN_TIMED_TRAPS"",""Timed traps""/>是基於時間的事件。魔法偵測骷髏頭會追蹤這些事件剩餘的時間。
+<l=""MAN_TIMED_TRAPS"",""定時陷阱""/>是基於時間的事件。魔法偵測骷髏頭會追蹤這些事件剩餘的時間。
 
 <color=@#SubHeading#><b>一般傷害</b></color>
 
@@ -9620,11 +9620,11 @@ MAN_TELEPORTATION_TEXT,"Teleportation requires the Apport Arcane (<color=@#SPELL
 
 Scry Sight (<color=@#SPELL_HEADER_COL#>SCSI</color>) is a helpful spell to identify which direction the party is facing. The direction is also pointed out in the journal, minimap and <l=""MAN_PARTY_STATUS"",""party status""/> compass if the appropriate spells are active.","傳送需要傳送奧術（<color=@#SPELL_HEADER_COL#>APAR</color>）法術。
 
-<color=@#SPELL_HEADER_COL#>APAR</color>可由一位曾經是或現在是<b><l=""MAN_CONJURER""/></b>且<b><l=""MAN_SPELL_LEVEL"",""spell level""/></b>達到7或以上的法師施放。
+<color=@#SPELL_HEADER_COL#>APAR</color>可由一位曾經是或現在是<b><l=""MAN_CONJURER""/></b>且<b><l=""MAN_SPELL_LEVEL"",""法術等級""/></b>達到7或以上的法師施放。
 
 <color=@#SPELL_HEADER_COL#>APAR</color>會從隊伍<u><smallcaps>當前</smallcaps></u>的位置進行傳送。<color=@#SPELL_HEADER_COL#>APAR</color>總是沿著世界的北、東、南、西方向移動，而非隊伍的相對方向。
 
-千里眼（<color=@#SPELL_HEADER_COL#>SCSI</color>）是一個有助於辨識隊伍面向方向的法術。如果適當的法術已生效，該方向也會在日誌、小地圖和<l=""MAN_PARTY_STATUS"",""party status""/>指南針中標示出來。"
+千里眼（<color=@#SPELL_HEADER_COL#>SCSI</color>）是一個有助於辨識隊伍面向方向的法術。如果適當的法術已生效，該方向也會在日誌、小地圖和<l=""MAN_PARTY_STATUS"",""隊伍狀態""/>指南針中標示出來。"
 MAN_DUNGEON_HAZARDS,Hazards,危險
 MAN_DUNGEON_HAZARDS_TEXT,"Hazards come in many shapes and forms. They are scattered throughout <l=""MAN_DUNGEONS"",""dungeons & towers""/> in 'The Bard’s Tale'. All of these tiles have a corresponding icon within the journal.
 
@@ -9704,47 +9704,47 @@ Stops any attempt to <l=""MAN_TELEPORTATION"",""teleport""/> to or from this til
 
 <color=@#TrapHazard#><smallcaps>Magic Chains</smallcaps></color>
 
-Temporarily immobilizes the party from moving forward. Moving lots might break the effects of magic chains.","危險有許多不同的形狀和形式。它們散佈在《冰城傳奇》的<l=""MAN_DUNGEONS"",""dungeons & towers""/>各處。所有這些方格在日誌中都有對應的圖示。
+Temporarily immobilizes the party from moving forward. Moving lots might break the effects of magic chains.","危險有許多不同的形狀和形式。它們散佈在《冰城傳奇》的<l=""MAN_DUNGEONS"",""地下城與高塔""/>各處。所有這些方格在日誌中都有對應的圖示。
 
 <color=@#TrapHazard#><smallcaps>黑暗</smallcaps></color>
 
-取消隊伍的所有光源。包括由<l=""MAN_SPELLS"",""spells""/>、<l=""MAN_ITEMS"",""items""/>和<l=""MAN_BARD_SONGS"",""Bard songs""/>產生的光線或視覺強化效果。
+取消隊伍的所有光源。包括由<l=""MAN_SPELLS"",""法術""/>、<l=""MAN_ITEMS"",""物品""/>和<l=""MAN_BARD_SONGS"",""吟遊詩人之歌""/>產生的光線或視覺強化效果。
 
 <color=@#TrapHazard#><smallcaps>陷阱</smallcaps></color>
 
-陷阱方格可能包含任何隨機的<l=""MAN_TRAPS"",""trap""/>。
+陷阱方格可能包含任何隨機的<l=""MAN_TRAPS"",""陷阱""/>。
 
 <color=@#TrapHazard#><smallcaps>遭遇</smallcaps></color>
 
-強迫隊伍與一群隨機敵人進入<l=""MAN_COMBAT"",""combat""/>。
+強迫隊伍與一群隨機敵人進入<l=""MAN_COMBAT"",""戰鬥""/>。
 
 <color=@#TrapHazard#><smallcaps>迷向器</smallcaps></color>
 
-當踏上陷阱時，以及在執行一個動作後，會將隊伍旋轉至一個隨機方向。某些<l=""MAN_ITEMS"",""items""/>、<l=""MAN_SPELLS"",""spells""/>或<l=""MAN_BARD_SONGS"",""Bard songs""/>可能有助於降低被旋轉的可能性。
+當踏上陷阱時，以及在執行一個動作後，會將隊伍旋轉至一個隨機方向。某些<l=""MAN_ITEMS"",""物品""/>、<l=""MAN_SPELLS"",""法術""/>或<l=""MAN_BARD_SONGS"",""吟遊詩人之歌""/>可能有助於降低被旋轉的可能性。
 
 <color=@#TrapHazard#><smallcaps>反魔法</smallcaps></color>
 
-一個會導致<b><u>所有</u></b>正在施放的魔法<l=""MAN_SPELLS"",""spells""/>失效的力場。在此力場中仍可使用<l=""MAN_ITEMS""/>。
+一個會導致<b><u>所有</u></b>正在施放的魔法<l=""MAN_SPELLS"",""法術""/>失效的力場。在此力場中仍可使用<l=""MAN_ITEMS""/>。
 
 <pos=80%><sprite=33/></pos>
 
 <width=77.5f%><color=@#TrapHazard#><smallcaps>生命值吸取</smallcaps></color>
 
-在一段短時間後，從每個隊伍成員身上吸取一定量的<l=""MAN_HIT_POINTS"",""hit points""/>（@#HP#）。</width>
+在一段短時間後，從每個隊伍成員身上吸取一定量的<l=""MAN_HIT_POINTS"",""生命值""/>（@#HP#）。</width>
 
 <pos=80%><sprite=32/></pos>
 
 <width=77.5f%><color=@#TrapHazard#><smallcaps>法術點數吸取</smallcaps></color>
 
-在一段短時間後，從每個隊伍成員身上吸取一定量的<l=""MAN_SPELL_POINTS"",""spell points""/>（@#SP#）。</width>
+在一段短時間後，從每個隊伍成員身上吸取一定量的<l=""MAN_SPELL_POINTS"",""法術點數""/>（@#SP#）。</width>
 
 <color=@#TrapHazard#><smallcaps>沉默</smallcaps></color>
 
-停止所有正在演奏的<l=""MAN_BARD_SONGS"",""Bard songs""/>，並阻止任何吟遊詩人之歌被唱出。
+停止所有正在演奏的<l=""MAN_BARD_SONGS"",""吟遊詩人之歌""/>，並阻止任何吟遊詩人之歌被唱出。
 
 <color=@#TrapHazard#><smallcaps>叛變</smallcaps></color>
 
-將隊伍中的一個隨機怪物轉而對抗團隊。引發隊伍內部的<l=""MAN_COMBAT"",""combat""/>。
+將隊伍中的一個隨機怪物轉而對抗團隊。引發隊伍內部的<l=""MAN_COMBAT"",""戰鬥""/>。
 
 <color=@#TrapHazard#><smallcaps>煙霧</smallcaps></color>
 
@@ -9752,11 +9752,11 @@ Temporarily immobilizes the party from moving forward. Moving lots might break t
 
 <color=@#TrapHazard#><smallcaps>爆炸性氣體</smallcaps></color>
 
-接觸到任何明火時會爆炸，對每個隊伍成員造成傷害，就像<l=""MAN_TRAPS"",""trap""/>一樣。
+接觸到任何明火時會爆炸，對每個隊伍成員造成傷害，就像<l=""MAN_TRAPS"",""陷阱""/>一樣。
 
 <color=@#TrapHazard#><smallcaps>反傳送奧術</smallcaps></color>
 
-阻止任何從此方格<l=""MAN_TELEPORTATION"",""teleport""/>進出或傳送至該方格的嘗試。
+阻止任何從此方格<l=""MAN_TELEPORTATION"",""傳送""/>進出或傳送至該方格的嘗試。
 
 <color=@#TrapHazard#><smallcaps>魔法鎖鏈</smallcaps></color>
 
@@ -9766,7 +9766,7 @@ MAN_TRAPS_TEXT,"Beware<size=100%>.<size=90%>.<size=80%>. <size=100%>traps can be
 
 
 
-Traps can affect a <smallcaps>single party member</smallcaps> or the <smallcaps>entire party</smallcaps>. Traps can inflict <smallcaps>damage</smallcaps>, <smallcaps>conditions</smallcaps>, or both. Characters get a saving roll to avoid the trap.","請小心，<size=100%><size=90%><size=80%>。<size=100%>陷阱極度危險，可能致命。陷阱可由 <l=""MAN_CONJURER_SPELLS"",""trap zapping""/>（<color=@#SPELL_HEADER_COL#>TRZP</color>）解除。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。若領隊角色擁有較高的 <l=""MAN_LUCK"",""luck""/> 等級，可能使隊伍避開陷阱釋放的影響。
+Traps can affect a <smallcaps>single party member</smallcaps> or the <smallcaps>entire party</smallcaps>. Traps can inflict <smallcaps>damage</smallcaps>, <smallcaps>conditions</smallcaps>, or both. Characters get a saving roll to avoid the trap.","請小心，<size=100%><size=90%><size=80%>。<size=100%>陷阱極度危險，可能致命。陷阱可由 <l=""MAN_CONJURER_SPELLS"",""陷阱電擊""/>（<color=@#SPELL_HEADER_COL#>TRZP</color>）解除。<color=@#SPELL_HEADER_COL#>TRZP</color> 有 <u>100%</u> 的機率解除陷阱。若領隊角色擁有較高的 <l=""MAN_LUCK"",""幸運""/> 等級，可能使隊伍避開陷阱釋放的影響。
 
 陷阱可能影響 <smallcaps>單一隊員</smallcaps> 或 <smallcaps>整個隊伍</smallcaps>。陷阱可能造成 <smallcaps>傷害</smallcaps>、<smallcaps>狀態效果</smallcaps>，或兩者兼具。角色可進行豁免擲骰以避免陷阱。"
 MAN_DUNGEON_REGENERATION,Regeneration,再生
@@ -9782,19 +9782,19 @@ Regenerates an amount of Hit Points (@#HP#) to every party member after a short 
 
 <margin-left=16fem><color=@#TrapHazard#><smallcaps>Magic Regeneration</smallcaps></color>
 
-Regenerates an amount of Spell Points (@#SP#) to every party member after a short period of time. The amount of @#SP# regenerated will benefit from <l=""MAN_ITEMS"",""items""/> and <l=""MAN_BARD_SONGS"",""Bard songs""/>.</margin>","<l=""MAN_DUNGEONS"",""dungeons & towers""/> 各處散落著再生地磚。所有此類地磚在日誌中都有對應的圖示。
+Regenerates an amount of Spell Points (@#SP#) to every party member after a short period of time. The amount of @#SP# regenerated will benefit from <l=""MAN_ITEMS"",""items""/> and <l=""MAN_BARD_SONGS"",""Bard songs""/>.</margin>","<l=""MAN_DUNGEONS"",""地下城與高塔""/> 各處散落著再生地磚。所有此類地磚在日誌中都有對應的圖示。
 
 <sprite=33/>
 
 <margin-left=16fem><color=@#TrapHazard#><smallcaps>生命值再生</smallcaps></color>
 
-每隔一小段時間，為每位隊員恢復一定數量的生命值（@#HP#）。恢復的 @#HP# 量將受益於 <l=""MAN_ITEMS"",""items""/> 和 <l=""MAN_BARD_SONGS"",""Bard songs""/>。</margin>
+每隔一小段時間，為每位隊員恢復一定數量的生命值（@#HP#）。恢復的 @#HP# 量將受益於 <l=""MAN_ITEMS"",""物品""/> 和 <l=""MAN_BARD_SONGS"",""吟遊詩人之歌""/>。</margin>
 
 <sprite=32/>
 
 <margin-left=16fem><color=@#TrapHazard#><smallcaps>法術點數再生</smallcaps></color>
 
-每隔一小段時間，為每位隊員恢復一定數量的法術點數（@#SP#）。恢復的 @#SP# 量將受益於 <l=""MAN_ITEMS"",""items""/> 和 <l=""MAN_BARD_SONGS"",""Bard songs""/>。</margin>"
+每隔一小段時間，為每位隊員恢復一定數量的法術點數（@#SP#）。恢復的 @#SP# 量將受益於 <l=""MAN_ITEMS"",""物品""/> 和 <l=""MAN_BARD_SONGS"",""吟遊詩人之歌""/>。</margin>"
 MAN_TIMED_TRAPS,Timed Traps,計時陷阱
 MAN_TIMED_TRAPS_TEXT,"Dungeons can contain timed traps which operate in real world seconds. Pausing the game will not stop these timers and the game can not be saved whilst in one.
 
@@ -9822,7 +9822,7 @@ Time remaining for death snares and tripwires can be monitored by the <l=""MAN_M
 
 絆索是特殊的陷阱，一旦觸發，就是一場盡快逃離的競賽。解除絆索需要隊伍移動到一個特定但隱藏的地點。一旦陷阱觸發，附近的人下場都不會太好。
 
-死亡陷阱和絆索的剩餘時間可透過 <l=""MAN_MAGIC_DETECTION_SKULL"",""magic detection skull""/> 監控。"
+死亡陷阱和絆索的剩餘時間可透過 <l=""MAN_MAGIC_DETECTION_SKULL"",""魔法偵測骷髏""/> 監控。"
 MAN_LEGACY_MODE,Legacy Mode,經典模式
 MAN_LEGACY_MODE_TEXT,"Legacy Mode will revert new features in the remaster and try to behave more like the original 1980's titles. This includes things such as changing how features have been merged across the three games.
 
@@ -10030,11 +10030,11 @@ Item identification through a Rogues abilities becomes restricted to the Thief o
 
 - 無物品使用次數。物品每次使用時有低機率消失。
 
-- 個人道具欄提供每位角色 XTAGX17</b>18XTAGX 格道具欄位。</size>
+- 個人道具欄提供每位角色 <u>8</u> 格道具欄位。</size>
 
 <smallcaps><b>天命勇士（BT2）</b></smallcaps><size=85%>
 
-- 個人道具欄提供每位角色 XTAGX25<size=85%>26XTAGX 格道具欄位。</size>
+- 個人道具欄提供每位角色 <u>10</u> 格道具欄位。</size>
 
 <smallcaps><b>命運之賊（BT3）</b></smallcaps><size=85%>
 
@@ -10058,23 +10058,23 @@ Item identification through a Rogues abilities becomes restricted to the Thief o
 
 
 
-<pos=0f%>S</pos><pos=2.5f%>召喚狼</pos>XTAGX55<b>56XTAGX<pos=37.25f%><color=#141414>11/</color>XTAGX60<b>61XTAGX</pos><pos=53f%></pos><color=#141414>?/</color><color=#F0F0F0FF>?</color><pos=65f%>IL</pos>
+<pos=0f%>S</pos><pos=3f%>召喚狼</pos><pos=30.5f%>2</pos><pos=42f%><color=#141414>11/</color><color=#F0F0F0FF>13</color></pos><pos=60f%></pos><color=#141414>?/</color><color=#F0F0F0FF>?</color><pos=78f%>IL</pos>
 
-XTAGX71<color=@#Heading#>72XTAGX<pos=2.5f%>@#Brian the Fist#</pos><pos=25f%>-10</pos><pos=35f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=50f%></pos><pos=65f%>@#WA#</pos>
+<pos=0.25f%>1</pos><pos=3f%>@#Brian the Fist#</pos><pos=30f%>-10</pos><pos=42f%><color=#141414>108/</color><color=#F0F0F0FF>258</color></pos><pos=60f%></pos><pos=78f%>@#WA#</pos>
 
-XTAGX87<b>88XTAGX<pos=2.5f%>@#El Cid#</pos><pos=25f%>-8</pos><pos=35f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=50f%></pos><pos=65f%>@#PA#</pos>
+<pos=0f%>2</pos><pos=3f%>@#El Cid#</pos><pos=30f%>-8</pos><pos=42f%><color=#141414>215/</color><color=#F0F0F0FF>226</color></pos><pos=60f%></pos><pos=78f%>@#PA#</pos>
 
-XTAGX103</b>104XTAGX<pos=2.5f%>@#Markus#</pos><pos=25f%>-4</pos><pos=35f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=50f%></pos><pos=65f%>@#BA#</pos>
+<pos=0f%>3</pos><pos=3f%>@#Markus#</pos><pos=30f%>-4</pos><pos=42f%><color=#141414>176/</color><color=#F0F0F0FF>198</color></pos><pos=60f%></pos><pos=78f%>@#BA#</pos>
 
-XTAGX119</color>120XTAGX<pos=2.5f%>@#Sir Grady#</pos><pos=25f%>-5</pos><pos=35f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=50f%></pos><pos=65f%>@#RO#</pos>
+<pos=0f%>4</pos><pos=3f%>@#Sir Grady#</pos><pos=30f%>-5</pos><pos=42f%><color=#141414>178/</color><color=#F0F0F0FF>215</color></pos><pos=60f%></pos><pos=78f%>@#RO#</pos>
 
-XTAGX135</align>136XTAGX<pos=2.5f%>@#Merlin#</pos><pos=25f%>-1</pos><pos=35f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=50f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=50f%></pos><pos=65f%>@#CO#</pos>
+<pos=0f%>5</pos><pos=3f%>@#Merlin#</pos><pos=30f%>-1</pos><pos=42f%><color=#141414>145/</color><color=#F0F0F0FF>145</color><pos=60f%></pos><color=#141414>409/</color><color=#F0F0F0FF>512</color><pos=60f%></pos><pos=78f%>@#CO#</pos>
 
-XTAGX156<smallcaps>157XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX160<b>161XTAGX<pos=35f%><color=#141414>163/</color>XTAGX165<color=#141414>166XTAGX</pos><pos=50f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=65f%>@#MA#</pos>
+<pos=0f%>6</pos><pos=3f%>@#Omar#</pos><pos=30.5f%>2</pos><pos=42f%><color=#141414>163/</color><color=#F0F0F0FF>163</color></pos><pos=60f%></pos><color=#141414>367/</color><color=#F0F0F0FF>571</color><pos=78f%>@#MA#</pos>
 
 
 
-特殊單位無法在戰鬥中控制。它們會自行選擇攻擊模式，通常會攻擊隊伍正在面對的主要怪物群。特殊單位被殺死時會從 S 欄位移除。幻象特殊單位（由 <l=""MAN_MAGES"",""mage""/> 創造）若被任何敵人識破則會被移除。若非幻象的特殊單位因任何原因受到隊伍其他成員攻擊，它會立即轉為敵對並戰鬥至被擊敗。
+特殊單位無法在戰鬥中控制。它們會自行選擇攻擊模式，通常會攻擊隊伍正在面對的主要怪物群。特殊單位被殺死時會從 S 欄位移除。幻象特殊單位（由 <l=""MAN_MAGES"",""法師""/> 創造）若被任何敵人識破則會被移除。若非幻象的特殊單位因任何原因受到隊伍其他成員攻擊，它會立即轉為敵對並戰鬥至被擊敗。
 
 
 
@@ -10092,15 +10092,15 @@ XTAGX156<smallcaps>157XTAGX<pos=2.5f%>@#Omar#</pos>XTAGX160<b>161XTAGX<pos=35f%>
 
 <color=@#SubHeading#><b>不同遊戲尺寸的道具欄</b></color>
 
-每位角色擁有自己的道具欄並持有自己的金幣，與 <l=""MAN_INDIVIDUAL_INVENTORY"",""individual inventory""/> 相同。但每款遊戲的道具欄尺寸不同，而非三部曲中統一的 16 格。
+每位角色擁有自己的道具欄並持有自己的金幣，與 <l=""MAN_INDIVIDUAL_INVENTORY"",""個人道具欄""/> 相同。但每款遊戲的道具欄尺寸不同，而非三部曲中統一的 16 格。
 
 
 
-<color=@#Heading#><b>未知傳奇（BT1）</b></color> - 每位成員有 XTAGX194</b>195XTAGX 格道具欄位。
+<color=@#Heading#><b>未知傳奇（BT1）</b></color> - 每位成員有 <u>8</u> 格道具欄位。
 
-<color=@#Heading#><b>天命勇士（BT2）</b></color> - 每位成員有 XTAGX200<size=85%>201XTAGX 格道具欄位。
+<color=@#Heading#><b>天命勇士（BT2）</b></color> - 每位成員有 <u>10</u> 格道具欄位。
 
-<color=@#Heading#><b>命運之賊（BT3）</b></color> - 每位成員有 XTAGX206<size=85%>207XTAGX 格道具欄位。
+<color=@#Heading#><b>命運之賊（BT3）</b></color> - 每位成員有 <u>16</u> 格道具欄位。
 
 
 
@@ -10128,7 +10128,7 @@ MAN_GAME_SPECIFIC_SONGS_TEXT,"@#SONGS_HINT#
 
 
 
-來自 <l=""MAN_THE_DESTINY_KNIGHT"",""The Destiny Knight (BT2)""/> 的 3 首歌曲還原為原始效果。
+來自 <l=""MAN_THE_DESTINY_KNIGHT"",""《天命勇士》（BT2）""/> 的 3 首歌曲還原為原始效果。
 
 <color=@#SPELL_HEADER_COL#><smallcaps><b>@#SONG_SpellSong#</b></smallcaps></color>
 
@@ -10456,7 +10456,7 @@ Characters can always be left behind at a guild and new ones created to take the
 
 
 
-It is recommended to create a save file before transferring to a new volume.","當三部曲中的某一卷完成，且沒有其他有價值的事情可做時，前往任何一座 <l=""MAN_ADVENTURERS_GUILD"",""Adventurer's Guild""/>。將會出現一個新選項，讓遊戲推進至三部曲的下一卷。此選項僅會出現在 <b>《未知傳奇》（BT1）</b> 與 <b>《天命勇士》（BT2）</b> 中。
+It is recommended to create a save file before transferring to a new volume.","當三部曲中的某一卷完成，且沒有其他有價值的事情可做時，前往任何一座 <l=""MAN_ADVENTURERS_GUILD"",""冒險者公會""/>。將會出現一個新選項，讓遊戲推進至三部曲的下一卷。此選項僅會出現在 <b>《未知傳奇》（BT1）</b> 與 <b>《天命勇士》（BT2）</b> 中。
 
 完成 <b>《未知傳奇》</b> 將會出現——
 
@@ -10466,7 +10466,7 @@ It is recommended to create a save file before transferring to a new volume.","�
 
 開始第三卷——命運之賊。
 
-完成一卷並不需要重新組建隊伍、損失所有金幣或清空所有道具欄。有 <l=""MAN_CHARACTER_TRANSFER"",""character transfer""/> 選項可供使用。
+完成一卷並不需要重新組建隊伍、損失所有金幣或清空所有道具欄。有 <l=""MAN_CHARACTER_TRANSFER"",""角色轉移""/> 選項可供使用。
 
 角色隨時可以留在公會中，並創建新角色來取代他們的位置，如果隊伍需要稍微不同的組成。或者，退出到主選單，為新卷從頭開始全新的存檔。
 
@@ -10555,7 +10555,7 @@ COMMAND_Manual,Bard's Tale Trilogy Manual,冰城傳奇三部曲手冊
 COMMAND_ClothMap,Original Cloth Map,原版布質地圖
 COMMAND_Bestiary,Bestiary,怪物圖鑑
 COMMAND_Stats,Statistics,統計資料
-COMMAND_Controls,View Controls,視角控制
+COMMAND_Controls,View Controls,查看操作
 Accept,Accept,接受
 TRANSFER_FULL_DESC,"Bring over your characters exactly as they are with all experience and items.
 
@@ -10604,7 +10604,7 @@ MAP_Pit,pit!,陷阱坑！
 MAP_Spiked Pit,spiked pit!,尖刺陷阱坑！
 MAP_Warstrike,timed Warstrike spell!,定時戰爭法術！
 MAP_Gas Cloud,poison gas cloud!,毒氣雲！
-MAP_Darts,"tripwire, which caused poison darts to shoot!",絆線觸發，毒鏽齊射！
+MAP_Darts,"tripwire, which caused poison darts to shoot!",絆線觸發，毒鏢齊射！
 MAP_Stone Block,"tripwire, which caused a stone block to fall!",絆線觸發，巨石墜落！
 MAP_Crossbows,"tripwire, which caused several crossbows to fire at you!",絆線觸發，數把十字弓朝你射擊！
 MAP_Basilisk Snare,Basilisk snare!,蛇妖陷阱！
